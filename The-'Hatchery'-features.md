@@ -6,6 +6,9 @@ This page is about the following features of the 'Automation' panel:<br>
 Enabling this feature will automatically put pokemon at max level (100) to the hatchery.<br>
 The pokemon with the best breeding efficiency are added first.
 
+To avoid unnecessary pokemon attack reduction, the in-game hatechy queue feature is not used ny the automation.<br>
+This allows the player to add some pokemons manually into it. Those will be added to the hatchery first.
+
 ### :large_orange_diamond: The 'Not shiny 1st' feature
 
 Enabling this feature will not put shinies pokemons in the hatchery, unless there are no non-shiny pokemon left.<br>
