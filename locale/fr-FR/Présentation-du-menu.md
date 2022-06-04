@@ -11,26 +11,26 @@ Le menu principal est composé de deux panneaux :<br>
 #### :large_blue_diamond: Le panneau 'Automation'
 
 Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur les liens pour vous rendre sur la page du wiki qui leur est dédiée) :
-  - [Les fonctionalités 'Auto attack' et 'Best route'](Les-fonctionalités-'Auto attack'-et-'Best route')
-  - [La fonctionalité 'Hatchery'](La-fonctionalité-'Hatchery') (uniquement visible une fois la fonctionalité en jeu débloquée)
-  - [La fonctionalité 'Mining'](La-fonctionalité-'Mining') (uniquement visible une fois la fonctionalité en jeu débloquée)
-  - [La fonctionalité 'Farming'](La-fonctionalité-'Farming') (uniquement visible une fois la fonctionalité en jeu débloquée)
-  - [Les fonctionalités 'Upgrades'](Les-fonctionalités-'Upgrades') (uniquement visible une fois la fonctionalité en jeu débloquée)
-  - [Les fonctionalités 'Daily quests'](Les-fonctionalités-'Daily quests') (uniquement visible une fois la fonctionalité en jeu débloquée)
+  - [Les fonctionnalités 'Auto attack' et 'Best route'](Les-fonctionnalités-'Auto attack'-et-'Best route')
+  - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [La fonctionnalité 'Farming'](La-fonctionnalité-'Farming') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [Les fonctionnalités 'Daily quests'](Les-fonctionnalités-'Daily quests') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - The automation notification (used to enable/disable automation in-game notifications)
 
 #### :large_blue_diamond: Le panneau 'Trivia'
 
 Le panneau 'Trivia' présente les informations suivantes :
-  - 'Roamers' indique la route sur laquelle les pokémons érrants ont le plus de chance d'apparaitre (n'est affiché que lorsqu'au moins un pokémon érrant est présent)<br>
-    Passer la souris sur le texte quelques seconde affichera un panneau d'aide affichant quels sont les pokémons érrants présents.<bt>
+  - 'Roamers' indique la route sur laquelle les pokémons errants ont le plus de chance d'apparaitre (n'est affiché que lorsqu'au moins un pokémon errant est présent)<br>
+    Passer la souris sur le texte quelques seconde affichera un panneau d'aide affichant quels sont les pokémons errants présents.<bt>
     ![Roamers tooltip](resx/roamers-tooltips.png)
 
   - 'Possible evolution' affiche la liste des pierres d'évolutions qui permettent de faire évoluer des pokémons possédés vers une forme non-possédée.<br>
     (n'est affiché que si au moins une pierre est concernée)<br>
     Il est possible de cliquer directement sur l'image de la pierre dans le menu pour être directement redirigé vers le menu associé.
 
-  - 'Go to' est un bouton qui permet de se déplacer directement à la position selectionnée (via la liste déroulante).<br>
+  - 'Go to' est un bouton qui permet de se déplacer directement à la position sélectionnée (via la liste déroulante).<br>
     La liste déroulante contient l'ensemble des destinations disponibles (et débloquées) sur la région actuelle.<br>
     Une destination préfixée ⚔ est un donjon<br>
     Une destination préfixée 🏫 est une ville
@@ -53,14 +53,14 @@ Ce menu ne présente qu'un seul panneau :<br>
 
 Ce dernier n'est affiché que lorsque le joueur se trouve à l'entré d'un donjon.<br>
 
-Activer le mode 'AutoFight' lancera automatiquement le donjon et le menera à bien.<br>
+Activer le mode 'AutoFight' lancera automatiquement le donjon et le mènera à bien.<br>
 Si vous désirez activer l'attaque au clic automatique, il faudra utiliser l'option présente dans le menu Automation.
 
-Activer le mode 'Stop on _pokeball colorée_' arrétera automatiquement le lancement de donjon lorsque tous les pokémons de ce dernier auront été attrapés.
+Activer le mode 'Stop on _pokeball colorée_' arrêtera automatiquement le lancement de donjon lorsque tous les pokémons de ce dernier auront été attrapés.
 
 Pour completer le donjon, la stratégie suivante est utilisée:<br>
 ![Dungeon strategy](resx/dungeon-strategy.png)
 
-L'intégralité des rencontres sera declanchée.<br>
+L'intégralité des rencontres sera déclenchée.<br>
 Les coffres et le boss seront ignorées tant que tout le donjon n'a pas été exploré.<br>
 Les coffres seront alors récupérés, juste avant d'aller affronter le boss.
