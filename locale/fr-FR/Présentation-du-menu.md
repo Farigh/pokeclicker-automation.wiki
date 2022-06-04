@@ -11,7 +11,7 @@ Le menu principal est composé de deux panneaux :<br>
 #### :large_blue_diamond: Le panneau 'Automation'
 
 Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur les liens pour vous rendre sur la page du wiki qui leur est dédiée) :
-  - [Les fonctionnalités 'Auto attack' et 'Best route'](Les-fonctionnalités-'Auto attack'-et-'Best route')
+  - [Les fonctionnalités 'Auto attack' et 'Best route'](Les-fonctionnalités-'Auto-attack'-et-'Best route')
   - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Farming'](La-fonctionnalité-'Farming') (uniquement visible une fois la fonctionnalité en jeu débloquée)
