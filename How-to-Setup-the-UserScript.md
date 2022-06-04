@@ -8,7 +8,7 @@ the most popular one being TamperMonkey:
 
 ### The Automation-UserScript.js script
 
-The [Automation-UserScript.js](../../blob/dev/Automation-UserScript.js) file is automatically
+The [Automation-UserScript.js](../blob/master/Automation-UserScript.js) file is automatically
 loading the most recent version of the script collection.
 
 This script is configured to run automatically on https://www.pokeclicker.com
