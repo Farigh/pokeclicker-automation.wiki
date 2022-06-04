@@ -12,8 +12,8 @@ De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de
   - Les quêtes de type `Gain <nombre> dungeon tokens.`
   - Les quêtes de type `Equip the <oak-item> and <objectif>`
   - Les quêtes de type `Gain <nombre> <type> gems.`
-  - Les quêtes de type `Defeat the <dungeon-name> dungeon in <nom-de-region> <nombre> times.`
-  - Les quêtes de type `Defeat <nom-d'arène> in <nom-de-region> <nombre> times.`
+  - Les quêtes de type `Defeat the <dungeon-name> dungeon in <nom-de-région> <nombre> times.`
+  - Les quêtes de type `Defeat <nom-d'arène> in <nom-de-région> <nombre> times.`
   - Les quêtes de type `Defeat <nombre> Pokémon on <nom-de-route>.`
   - Les quêtes de type `Gain <nombre> PokéDollars.`
   - Les quêtes de type `Hatch <nombre> Eggs.`
@@ -32,5 +32,5 @@ Leur bouton sera d'ailleurs grisé :<br>
 
 ### :large_orange_diamond: La fonctionnalité 'Use/buy _Petite recharge_'
 
-Activer cette fonctionnalité achetera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
+Activer cette fonctionnalité achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
 Ceci ne sera fait que lorsqu'un quête active concerne cette fonctionnalité.
