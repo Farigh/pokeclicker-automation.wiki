@@ -3,7 +3,7 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 
 ### :large_orange_diamond: La fonctionnalité 'Auto attack'
 
-Activer cette fonctionnalité attaquera automatiquement avec le clic, à la féquence maximum possible (un clic toutes les 50ms).<br>
+Activer cette fonctionnalité attaquera automatiquement avec le clic, à la fréquence maximum possible (un clic toutes les 50ms).<br>
 Ceci s'applique aux combats standards, aux arènes et aux combats dans les donjons.
 
 ### :large_orange_diamond: La fonctionnalité 'Best route'
