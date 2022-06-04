@@ -1,4 +1,10 @@
 [Home](Home)<br>
 ├── [How to Setup the UserScript](How-to-Setup-the-UserScript)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Hatchery' features](The-'Hatchery'-features)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Mining' feature](The-'Mining'-feature)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Farming' feature](The-'Farming'-feature)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Upgrades' features](The-'Upgrades'-features)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Daily quests' features](The-'Daily-quests'-features)<br>
 ├── [Menu presentation](Menu-presentation)<br>
 └── [Useful tips](Useful-tips)<br>
