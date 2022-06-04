@@ -29,7 +29,7 @@ Pokeballs will automatically be equipped and refilled for quests involving pokem
 Enabling this mode will automatically disable most of other modes, greying their button:<br>
 ![Disabled menus](resx/disabled-menu.png)
 
-### :large_orange_diamond: The 'Use/buy __Small Restore__' feature
+### :large_orange_diamond: The 'Use/buy _Small Restore_' feature
 
 Enabling this feature will automatically buy and use small restore to refill the underground energy.<br>
 This will only be used while an underground quest is active.

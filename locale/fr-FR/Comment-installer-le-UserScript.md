@@ -1,0 +1,16 @@
+### :large_orange_diamond: Charger le UserScript automatiquement
+
+Un UserScript peut être chargé automatiquement lors de l'affichage d'une page donnée.
+
+Plusieurs extension navigateur permettent de faire cela, une des plus populaire étant TamperMonkey:
+![TamperMonkey example](resx/TamperMonkey.png)
+
+### :large_orange_diamond: Le script Automation-UserScript.js
+
+Le fichier [Automation-UserScript.js](../blob/master/Automation-UserScript.js) s'occupe de charger l'ensemble
+de la collection de script nécessaires au bon fonctionnement de Pokeclicker-Automation.
+
+Si vous utiliser une extension navigateur, il est déjà configuré pour s'executer automatiquement pour le site https://www.pokeclicker.com
+
+Il est également concu pour charger la dernière version disponible.<br>
+Si vous ne désirez pas qu'il prenne automatiquement la dernière version, vous pouvez definir en valeur de `releaseLabel` un tag ou un sha1 de commit de ce référentiel git, au lieu de master.

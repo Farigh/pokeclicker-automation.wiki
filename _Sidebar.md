@@ -1,3 +1,5 @@
+Choose your language: [[EN]](Home) | [[FR]](Accueil)
+
 [Home](Home)<br>
 ├── [How to Setup the UserScript](How-to-Setup-the-UserScript)<br>
 ├── [Menu presentation](Menu-presentation)<br>

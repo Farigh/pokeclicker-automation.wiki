@@ -11,12 +11,12 @@ The main menu is composed of two panels:<br>
 #### :large_blue_diamond: The 'Automation' panel
 
 The 'Automation' panel is composed of the following features (click the links to go to their dedicated wiki page):
-  - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features) (only shown if the in-game feature is unlocked)
+  - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features)
   - [The 'Hatchery' features](The-'Hatchery'-features) (only shown if the in-game feature is unlocked)
   - [The 'Mining' feature](The-'Mining'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Farming' feature](The-'Farming'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Upgrades' features](The-'Upgrades'-features) (only shown if the in-game feature is unlocked)
-  - [The 'Daily quests' features](The-'Daily-quests'-features)
+  - [The 'Daily quests' features](The-'Daily-quests'-features) (only shown if the in-game feature is unlocked)
   - The automation notification (used to enable/disable automation in-game notifications)
 
 #### :large_blue_diamond: The 'Trivia' panel
@@ -29,23 +29,24 @@ The 'Trivia' panel presents the following information:
   - The possible evolution through stones (only shown if at least one pokemon can be caught this way)<br>
     You can click on a stone to open the corresponding item page directly
 
-  - The 'go to' location:<br>
+  - The 'Go to' location:<br>
     Clicking the button will move the player to the selected location.<br>
     The drop-down list shown all available (unlocked) location in the current region.<br>
     A ⚔-prefixed location is a dungeon<br>
     A 🏫-prefixed location is a town
 
-### :large_orange_diamond: The gym-fight menu
+### :large_orange_diamond: The 'Gym Fight' menu
 
 This menu ony has one panel:<br>
 ![Gym fight menu](resx/gym-fight-menu.png)
 
-This panel will only be shown if the player is currently in a town location that has at least one gym ulocked.
+This panel will only be shown if the player is currently in a town location that has at least one gym ulocked.<br>
+In case of multiple available gyms (the league for example), the drop-down list can be used to choose the contestant to fight.
 
 Turning on the 'AutoFight' feature will automatically enter the gym.<br>
 If you want an auto click-attack feature, use the one from the Automation panel.
 
-### :large_orange_diamond: The dungeon-fight menu
+### :large_orange_diamond: The 'Dungeon Fight' menu
 
 This menu only has one panel:<br>
 ![Dungeon fight menu](resx/dungeon-fight-menu.png)
@@ -55,7 +56,7 @@ This panel will only be shown if the player is currently in a dungeon location.
 Turning on the 'AutoFight' feature will automatically enter and complete the dungeon.<br>
 If you want an auto click-attack feature, use the one from the Automation panel.
 
-Turning on the 'Stop on __filled pokeball__' feature will automatically stop the automation once all pokemon in this dungeon are caught.
+Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokemon in this dungeon are caught.
 
 While completing the dungeon, the following stategy will be used:<br>
 ![Dungeon strategy](resx/dungeon-strategy.png)
@@ -63,4 +64,3 @@ While completing the dungeon, the following stategy will be used:<br>
 Every single encounters are fought.<br>
 Chests and the boss are ignored until all tiles are revealed.<br>
 Chests are all picked right before fighting the boss.
-
