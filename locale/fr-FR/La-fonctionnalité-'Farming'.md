@@ -4,4 +4,4 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 ### :large_orange_diamond: La fonctionnalité 'Farming'
 
 Activer cette fonctionnalité ramassera automatiquement les pousses qui sont mûres.<br>
-Si des emplacements sont disponibles, la baies sélectionnée (dans le menu du jeu) sera plantée automatiquement sur chacunes d'elles.
+Si des emplacements sont disponibles, la baies sélectionnée (dans le menu du jeu) sera plantée automatiquement sur chacune d'elles.
