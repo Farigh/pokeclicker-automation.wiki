@@ -10,22 +10,25 @@ The main menu is composed of two pannels:<br>
 
 #### :small_blue_diamond: The 'Automation' panel
 
-The 'Automation' panel is composed of the following features (click the links to go to the dedicated wiki page):
-  - The attack / Best route automation
-  - The hatchery automation (only shown if the in-game feature is unlocked)
-  - The mining automation (only shown if the in-game feature is unlocked)
-  - The farming automation (only shown if the in-game feature is unlocked)
-  - The upgrades automation (only shown if the in-game feature is unlocked)
-  - The daily quests automation (only shown if the in-game feature is unlocked)
+The 'Automation' panel is composed of the following features (click the links to go to their dedicated wiki page):
+  - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features) (only shown if the in-game feature is unlocked)
+  - [The 'Hatchery' features](The-'Hatchery'-features) (only shown if the in-game feature is unlocked)
+  - [The 'Mining' feature](The-'Mining'-feature) (only shown if the in-game feature is unlocked)
+  - [The 'Farming' feature](The-'Farming'-feature) (only shown if the in-game feature is unlocked)
+  - [The 'Upgrades' features](The-'Upgrades'-features) (only shown if the in-game feature is unlocked)
+  - [The 'Daily quests' features](The-'Daily-quests'-features)
   - The automation notification (used to enable/disable automation in-game notifications)
 
 #### :small_blue_diamond: The 'Trivia' panel
 
 The 'Trivia' panel presents the following information:
   - The roaming routes (only shown if at least one roaming pokemon is present)<br>
-    Hovering the text will display a tooltip showing the currently roaming pokemons:
+    Hovering the text will display a tooltip showing the currently roaming pokemons:<br>
     ![Roamers tooltip](resx/roamers-tooltips.png)
-  - The possible evolution through stones (only shown if at least one pokemon can be caught this way)
+
+  - The possible evolution through stones (only shown if at least one pokemon can be caught this way)<br>
+    You can click on a stone to open the corresponding item page directly
+
   - The 'go to' location:<br>
     Clicking the button will move the player to the selected location.<br>
     The drop-down list shown all available (unlocked) location in the current region.<br>

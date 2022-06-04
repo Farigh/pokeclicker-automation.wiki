@@ -1,0 +1,24 @@
+This page is about the following features of the 'Automation' panel:<br>
+![Hatchery buttons](resx/features-hatchery.png)
+
+### :large_orange_diamond: The 'Hatchery' feature
+
+Enabling this feature will automatically put pokemon at max level (100) to the hatchery.<br>
+The pokemon with the best breeding efficiency are added first.
+
+### :large_orange_diamond: The 'Not shiny 1st' feature
+
+Enabling this feature will not put shinies pokemons in the hatchery, unless there are no non-shiny pokemon left.<br>
+This can be a useful feature if you aim at unlocking new shinies.
+
+### :large_orange_diamond: The 'Fossil' feature
+
+Enabling this feature will put fossils to the hatchery before trying to put pokemons.<br>
+Only fossils that can hatch a not-caught pokemon are used.<br>
+Only one fossil of a given type will be used, since a fossil can only hatch one specific pokemon.
+
+### :large_orange_diamond: The 'Eggs' feature
+
+Enabling this feature will put eggs to the hatchery before trying to put pokemons or fossils.<br>
+Only eggs that can hatch a not-caught pokemon are used.<br>
+Only one egg of a given type will be used at once, to avoid wasting resources.

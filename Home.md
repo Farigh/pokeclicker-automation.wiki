@@ -9,4 +9,10 @@ It will never perform actions that the game would not allow.
 
 - [How to Setup the UserScript](How-to-Setup-the-UserScript)
 - [Menu presentation](Menu-presentation)
+  - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features)
+  - [The 'Hatchery' features](The-'Hatchery'-features)
+  - [The 'Mining' feature](The-'Mining'-feature)
+  - [The 'Farming' feature](The-'Farming'-feature)
+  - [The 'Upgrades' features](The-'Upgrades'-features)
+  - [The 'Daily quests' features](The-'Daily-quests'-features)
 - [Useful tips](Useful-tips)
