@@ -3,12 +3,12 @@ The features are only unlocked once the in-game related one is.
 
 ### :large_orange_diamond: The main menu
 
-The main menu is composed of two pannels:<br>
+The main menu is composed of two panels:<br>
 |         The 'Automation' panel         |          The 'Trivia' panel          |
 |----------------------------------------|--------------------------------------|
 | <p align="center">![Automation menu](resx/main-menu.png)</p> | <p align="center">![Trivia menu](resx/trivia-menu.png)</p> |
 
-#### :small_blue_diamond: The 'Automation' panel
+#### :large_blue_diamond: The 'Automation' panel
 
 The 'Automation' panel is composed of the following features (click the links to go to their dedicated wiki page):
   - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features) (only shown if the in-game feature is unlocked)
@@ -19,7 +19,7 @@ The 'Automation' panel is composed of the following features (click the links to
   - [The 'Daily quests' features](The-'Daily-quests'-features)
   - The automation notification (used to enable/disable automation in-game notifications)
 
-#### :small_blue_diamond: The 'Trivia' panel
+#### :large_blue_diamond: The 'Trivia' panel
 
 The 'Trivia' panel presents the following information:
   - The roaming routes (only shown if at least one roaming pokemon is present)<br>
@@ -47,7 +47,7 @@ If you want an auto click-attack feature, use the one from the Automation panel.
 
 ### :large_orange_diamond: The dungeon-fight menu
 
-This menu ony has one panel:<br>
+This menu only has one panel:<br>
 ![Dungeon fight menu](resx/dungeon-fight-menu.png)
 
 This panel will only be shown if the player is currently in a dungeon location.
