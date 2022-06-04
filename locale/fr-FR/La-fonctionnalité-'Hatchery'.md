@@ -22,6 +22,6 @@ Uniquement un seul fossile du même type sera utilisé, étant donné qu'un foss
 
 ### :large_orange_diamond: La fonctionnalité 'Eggs'
 
-Activer cette fonctionnalité ajoutera des oeufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
-Uniquement des oeufs dont au moins un pokémon associé n'a pas encore été capturé seront ajoutés.<br>
-Uniquement un seul oeuf du même type sera utilisé simultanément, afin d'éviter tout gaspillage de ressource.
+Activer cette fonctionnalité ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
+Uniquement des œufs dont au moins un pokémon associé n'a pas encore été capturé seront ajoutés.<br>
+Uniquement un seul œuf du même type sera utilisé simultanément, afin d'éviter tout gaspillage de ressource.
