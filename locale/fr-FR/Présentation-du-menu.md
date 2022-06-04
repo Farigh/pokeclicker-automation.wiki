@@ -16,7 +16,7 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Farming'](La-fonctionnalité-'Farming') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades') (uniquement visible une fois la fonctionnalité en jeu débloquée)
-  - [Les fonctionnalités 'Daily quests'](Les-fonctionnalités-'Daily quests') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [Les fonctionnalités 'Daily quests'](Les-fonctionnalités-'Daily-quests') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - The automation notification (used to enable/disable automation in-game notifications)
 
 #### :large_blue_diamond: Le panneau 'Trivia'
