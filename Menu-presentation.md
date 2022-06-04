@@ -6,7 +6,7 @@ The features are only unlocked once the in-game related one is.
 The main menu is composed of two pannels:<br>
 |         The 'Automation' panel         |          The 'Trivia' panel          |
 |----------------------------------------|--------------------------------------|
-| ![Automation menu](resx/main-menu.png) | ![Trivia menu](resx/trivia-menu.png) |
+| <p align="center">![Automation menu](resx/main-menu.png)</p> | <p align="center">![Trivia menu](resx/trivia-menu.png)</p> |
 
 #### The 'Automation' panel
 
@@ -32,7 +32,7 @@ The 'Trivia' panel presents the following information:
 
 ### The gym-fight menu
 
-This menu ony has one panel:
+This menu ony has one panel:<br>
 ![Gym fight menu](resx/gym-fight-menu.png)
 
 This panel will only be shown if the player is currently in a town location that has at least one gym ulocked.
@@ -42,7 +42,7 @@ If you want an auto click-attack feature, use the one from the Automation panel.
 
 ### The dungeon-fight menu
 
-This menu ony has one panel:
+This menu ony has one panel:<br>
 ![Dungeon fight menu](resx/dungeon-fight-menu.png)
 
 This panel will only be shown if the player is currently in a dungeon location.
@@ -52,7 +52,7 @@ If you want an auto click-attack feature, use the one from the Automation panel.
 
 Turning on the 'Stop on __filled pokeball__' feature will automatically stop the automation once all pokemon in this dungeon are caught.
 
-While completing the dungeon, the following stategy will be used:
+While completing the dungeon, the following stategy will be used:<br>
 ![Dungeon strategy](resx/dungeon-strategy.png)
 
 Every single encounters are fought.<br>
