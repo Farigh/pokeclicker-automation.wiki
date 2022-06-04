@@ -6,5 +6,5 @@
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Mining' feature](The-'Mining'-feature)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Farming' feature](The-'Farming'-feature)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Upgrades' features](The-'Upgrades'-features)<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Daily quests' features](The-'Daily-quests'-features)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [The 'Daily quests' features](The-'Daily-quests'-features)<br>
 └── [Useful tips](Useful-tips)<br>
