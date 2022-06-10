@@ -1,0 +1,22 @@
+Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
+![Farming buttons](resx/features-farming.png)
+
+### :large_orange_diamond: La fonctionnalité 'Farming'
+
+Activer cette fonctionnalité ramassera automatiquement les pousses qui sont mûres.<br>
+Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du jeu) sera plantée automatiquement sur chacune d'elles.
+
+### :large_orange_diamond: La fonctionnalité 'Auto unlock'
+
+Activer cette fonctionnalité modifie le comportement par défaut de la fonctionnalité 'Farming' :
+  - La baie sélectionnée n'est plus utilisée
+  - Les plantations se feront de façon à débloquer de nouveaux emplacements de la ferme en priorité
+  - Ensuite, l'accent sera mis sur le débloquage de nouvelles baies
+
+Le déblocages des baies suivantes est géré :
+  - Toutes les baies de la Gen 1
+  - Toutes les baies de la Gen 2
+  - Toutes les baies de la Gen 3
+  - Toutes les baies de la Gen 4
+  - Toutes les baies de la Gen 5
+  - La baie Enigma (requière l'association d'un compte discord)
