@@ -11,7 +11,7 @@ Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du je
 Activer cette fonctionnalité modifie le comportement par défaut de la fonctionnalité 'Farming' :
   - La baie sélectionnée n'est plus utilisée
   - Les plantations se feront de façon à débloquer de nouveaux emplacements de la ferme en priorité
-  - Ensuite, l'accent sera mis sur le débloquage de nouvelles baies
+  - Ensuite, l'accent sera mis sur le déblocage de nouvelles baies
 
 Le déblocages des baies suivantes est géré :
   - Toutes les baies de la Gen 1
