@@ -9,7 +9,7 @@ Vous pouvez rétracter chaque panneau sur lui-même via un simple clic sur son t
 ### :large_orange_diamond: Afficher des bulles d'aide
 
 Passer la souris sur un bouton, ou le texte qui le précède, quelques secondes permet l'affichage d'une bulle d'aide expliquant son fonctionnement :<br>
-![Automation menu](resx/tooltips.png)
+![Automation menu](resx/tooltip.png)
 
 Lorsqu'un bouton est désactivé (grisé), il affichera également la raison :<br>
 ![Automation menu](resx/tooltip-disabled.png)
