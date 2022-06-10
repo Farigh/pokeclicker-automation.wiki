@@ -4,11 +4,11 @@ This page is about the following features of the 'Automation' panel:<br>
 ### :large_orange_diamond: The 'Farming' feature
 
 Enabling this feature will automatically harvest crops as soon as they ripe.<br>
-If any slot is available, the selected barry (through the in-game menu) will be planted automatically.
+If any slot is available, the selected berry (through the in-game menu) will be planted automatically.
 
 ### :large_orange_diamond: The 'Auto unlock' feature
 
-Enabling this feature will change the default behaviour:
+Enabling this feature will change the default behavior:
   - It will not use the selected berry anymore
   - It aims at unlocking the farming plots in priority
   - Then it will focus on unlocking new berries
