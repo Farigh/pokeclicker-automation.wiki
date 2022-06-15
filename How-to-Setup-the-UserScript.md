@@ -3,7 +3,7 @@
 A UserScript can be automatically loaded on a set page.
 
 There are various browser extension that can be used to load such script,
-the most popular one being TamperMonkey:
+the most popular one being TamperMonkey:<br>
 ![TamperMonkey example](resx/TamperMonkey.png)
 
 ### :large_orange_diamond: The Automation-UserScript.js script

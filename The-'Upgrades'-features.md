@@ -10,6 +10,6 @@ Upgrades will happen provided the player has the necessary currency amount avail
 
 ### :large_orange_diamond: The 'Gems' upgrade feature
 
-Enabling this feature will automatically use the player's gems to upgrade the attack efficiency of pokemon type.
+Enabling this feature will automatically use the player's gems to upgrade the attack efficiency of pokemon type.<br>
 This is related to the in-game Gems menu:<br>
 ![In-game Gems menu](resx/in-game-gems.png)

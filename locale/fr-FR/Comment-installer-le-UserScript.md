@@ -2,7 +2,7 @@
 
 Un UserScript peut être chargé automatiquement lors de l'affichage d'une page donnée.
 
-Plusieurs extension navigateur permettent de faire cela, une des plus populaire étant TamperMonkey:
+Plusieurs extension navigateur permettent de faire cela, une des plus populaire étant TamperMonkey:<br>
 ![TamperMonkey example](resx/TamperMonkey.png)
 
 ### :large_orange_diamond: Le script Automation-UserScript.js
