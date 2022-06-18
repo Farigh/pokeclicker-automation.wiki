@@ -28,7 +28,7 @@ If the player does not have enough money to buy Ultraballs, the automation will 
 #### :large_blue_diamond: The 'Achievements' topic
 
 Enabling this focus topic will automatically target and complete achievements.<br>
-This can be usefull to increase the Achievements Bonus percentage (which improves the click attack, for example).
+This can be useful to increase the Achievements Bonus percentage (which improves the click attack, for example).
 
 The following achievement types are automated:
   - Route kill
