@@ -11,7 +11,8 @@ Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
 
 - [Comment installer le UserScript](Comment-installer-le-UserScript)
 - [Présentation du menu](Présentation-du-menu)
-  - [Les fonctionnalités 'Auto attack' et 'Best route'](Les-fonctionnalités-'Auto-attack'-et-'Best-route')
+  - [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack')
+  - [Les fonctionnalités 'Focus on'](Les-fonctionnalités-'Focus-on')
   - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery')
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining')
   - [Les fonctionnalités 'Farming'](Les-fonctionnalités-'Farming')

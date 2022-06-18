@@ -3,7 +3,8 @@ Choisissez votre langue : [[EN]](Home) | [[FR]](Accueil)
 [Accueil](Accueil)<br>
 ├── [Comment installer le UserScript](Comment-installer-le-UserScript)<br>
 ├── [Présentation du menu](Présentation-du-menu)<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités d'auto-clic](Les-fonctionnalités-'Auto-attack'-et-'Best-route')<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack')<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités 'Focus on'](Les-fonctionnalités-'Focus-on')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités 'Farming'](Les-fonctionnalités-'Farming')<br>

@@ -11,7 +11,8 @@ It will never perform actions that the game would not allow.
 
 - [How to Setup the UserScript](How-to-Setup-the-UserScript)
 - [Menu presentation](Menu-presentation)
-  - [The 'Auto attack' and 'Best route' features](The-'Auto-attack'-and-'Best-route'-features)
+  - [The 'Auto attack' feature](The-'Auto-attack'-feature)
+  - [The 'Focus on' features](The-'Focus-on'-features)
   - [The 'Hatchery' features](The-'Hatchery'-features)
   - [The 'Mining' feature](The-'Mining'-feature)
   - [The 'Farming' features](The-'Farming'-features)
