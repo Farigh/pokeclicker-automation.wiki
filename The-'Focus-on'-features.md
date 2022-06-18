@@ -33,7 +33,7 @@ This can be useful to increase the Achievements Bonus percentage (which improves
 The following achievement types are automated:
   - Route kill
   - Gym clear
-  - Dungeon clear (follows the same strategy as the ['Dungeon Tokens' topic](#large_blue_diamond-the-dungeon-tokens-topic), if the player does not have enougth dungeon tokens)
+  - Dungeon clear (follows the same strategy as the ['Dungeon Tokens' topic](#large_blue_diamond-the-dungeon-tokens-topic), if the player does not have enough dungeon tokens)
 
 They are prioritized by region (earlier region first), then following this order:
   - Route kill
