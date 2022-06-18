@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Auto attack and best route buttons](resx/features-click.png)
+![Auto attack and best route buttons](resx/features-focus.png)
 
 ### :large_orange_diamond: La fonctionnalité 'Focus on'
 
@@ -28,7 +28,7 @@ Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objecti
 
 ### :large_blue_diamond: L'objectif 'Achievements'
 
-Activer cet objectif sélectionera et complétera automatiquement les trophées disponibles.<br>
+Activer cet objectif sélectionnera et complétera automatiquement les trophées disponibles.<br>
 Cela peut être utile pour améliorer les pourcentages d'`Achievements Bonus` (qui influent sur l'attaque au clic, par exemple).
 
 Les trophées suivants sont pris en charge :
