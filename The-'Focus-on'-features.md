@@ -40,6 +40,6 @@ They are prioritized by region (earlier region first), then following this order
   - Gym clear
   - Dungeon clear
 
-#### :large_blue_diamond: The '<Type> Gems' topics
+#### :large_blue_diamond: The '\<Type\> Gems' topics
 
-Enabling a '<Type> Gems' focus topic will automatically move the player to the available route with best gems income of the given type per game tick (50ms).
+Enabling a '\<Type\> Gems' focus topic will automatically move the player to the available route with best gems income of the given type per game tick (50ms).
