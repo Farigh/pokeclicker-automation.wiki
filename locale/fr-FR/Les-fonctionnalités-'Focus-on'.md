@@ -41,6 +41,6 @@ Ils sont priorisé par région (la plus basse en premier), puis dans cet ordre :
   - Gym clear
   - Dungeon clear
 
-### :large_blue_diamond: Les objectifs '<Type> Gems'
+### :large_blue_diamond: Les objectifs '\<Type\> Gems'
 
 Activer cet objectif déplacera automatiquement le joueur sur la meilleure route disponible pour engranger des gemmes du type choisi.
