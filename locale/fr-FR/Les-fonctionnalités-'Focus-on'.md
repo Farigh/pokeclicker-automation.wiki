@@ -24,7 +24,7 @@ Activer cet objectif déplacera automatiquement le joueur sur la meilleure route
 
 Des Ultraballs seront automatiquement sélectionnées pour attraper des pokémons déjà capturés.<br>
 Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
-Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money']((#large_blue_diamond-l-objectif-money)) sera mise en oeuvre pour engranger l'argent suffisante.
+Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
 
 ### :large_blue_diamond: L'objectif 'Achievements'
 
@@ -34,7 +34,7 @@ Cela peut être utile pour améliorer les pourcentages d'`Achievements Bonus` (q
 Les trophées suivants sont pris en charge :
   - Route kill
   - Gym clear
-  - Dungeon clear (en suivant la même stratégie que pour l'[objectif 'Dungeon Tokens'](#large_blue_diamond-l-objectif-dungeon-tokens), si le joueur n'a pas suffisamment de dungeon tokens)
+  - Dungeon clear (en suivant la même stratégie que pour l'[objectif 'Dungeon Tokens'](#large_blue_diamond-lobjectif-dungeon-tokens), si le joueur n'a pas suffisamment de dungeon tokens)
 
 Ils sont priorisé par région (la plus basse en premier), puis dans cet ordre :
   - Route kill
