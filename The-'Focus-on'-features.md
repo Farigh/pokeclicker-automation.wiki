@@ -16,7 +16,7 @@ This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-to
 
 ### :large_orange_diamond: The 'Focus on' topics
 
-This fonctionality regroups multiple topics:<br>
+This functionality regroups multiple topics:<br>
 ![Auto attack and best route buttons](resx/features-focus-list.png)<br>
 Only one topic can be active at a time.
 
