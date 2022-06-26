@@ -41,6 +41,8 @@ Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objecti
 
 #### :large_blue_diamond: L'objectif 'Quests'
 
+:information_source: Cet objectif est caché tant que le panneau `Quests` de pokeclicker n'a pas été débloqué.
+
 Activer cet objectif réclamera automatiquement la récompense des quêtes complétées.<br>
 De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de priorité :
   - Les quêtes de type `Catch 1 shiny Pokémon.`
@@ -69,6 +71,8 @@ Leur bouton sera d'ailleurs grisé :<br>
 ![Disabled menus](resx/disabled-menu.png)
 
 #### :large_blue_diamond: L'objectif 'Achievements'
+
+:information_source: Cet objectif est caché tant que le panneau `Achievement Tracker` de pokeclicker n'a pas été débloqué.
 
 Activer cet objectif sélectionnera et complétera automatiquement les trophées disponibles.<br>
 Cela peut être utile pour améliorer les pourcentages d'`Achievements Bonus` (qui influent sur l'attaque au clic, par exemple).

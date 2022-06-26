@@ -40,6 +40,8 @@ If the player does not have enough money to buy Ultraballs, the automation will 
 
 #### :large_blue_diamond: The 'Quests' topic
 
+:information_source: This topic is hidden until the pokeclicker `Quests` panel is unlocked.
+
 Enabling this focus topic will automatically claim any completed quest.<br>
 New quests will be selected automatically, following those priorities:
   - `Catch 1 shiny Pokémon.` quests
@@ -67,6 +69,8 @@ Enabling this mode will automatically disable most of the other modes, greying t
 ![Disabled menus](resx/disabled-menu.png)
 
 #### :large_blue_diamond: The 'Achievements' topic
+
+:information_source: This topic is hidden until the pokeclicker `Achievement Tracker` panel is unlocked.
 
 Enabling this focus topic will automatically target and complete achievements.<br>
 This can be useful to increase the Achievements Bonus percentage (which improves the click attack, for example).
