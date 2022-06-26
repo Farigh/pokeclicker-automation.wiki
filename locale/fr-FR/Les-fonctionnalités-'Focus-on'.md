@@ -33,7 +33,7 @@ Des Ultraballs seront automatiquement sélectionnées pour attraper des pokémon
 Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
 Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
 
-### :large_orange_diamond: L'objectif 'Quests'
+### :large_blue_diamond: L'objectif 'Quests'
 
 Activer cet objectif réclamera automatiquement la récompense des quêtes complétées.<br>
 De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de priorité :

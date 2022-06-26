@@ -32,7 +32,7 @@ Ultraballs will automatically be selected to catch already caught pokemons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
 If the player does not have enough money to buy Ultraballs, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
 
-### :large_orange_diamond: The 'Quests' topic
+### :large_blue_diamond: The 'Quests' topic
 
 Enabling this focus topic will automatically claim any completed quest.<br>
 New quests will be selected automatically, following those priorities:
