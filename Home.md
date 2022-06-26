@@ -7,6 +7,8 @@ Pokeclicker-automation aims at automating some recurring tasks that can be a bit
 This script collection does not aim at cheating.<br>
 It will never perform actions that the game would not allow.
 
+**Last known compatible pokeclicker version:** 0.9.6
+
 ### Summary
 
 - [How to Setup the UserScript](How-to-Setup-the-UserScript)
@@ -17,5 +19,4 @@ It will never perform actions that the game would not allow.
   - [The 'Mining' feature](The-'Mining'-feature)
   - [The 'Farming' features](The-'Farming'-features)
   - [The 'Upgrades' features](The-'Upgrades'-features)
-  - [The 'Daily quests' features](The-'Daily-quests'-features)
 - [Useful tips](Useful-tips)

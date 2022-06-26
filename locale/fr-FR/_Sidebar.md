@@ -9,5 +9,4 @@ Choisissez votre langue : [[EN]](Home) | [[FR]](Accueil)
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités 'Farming'](Les-fonctionnalités-'Farming')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades')<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [Les fonctionnalités 'Daily quests'](Les-fonctionnalités-'Daily-quests')<br>
 └── [Quelques astuces utiles](Quelques-astuces-utiles)<br>

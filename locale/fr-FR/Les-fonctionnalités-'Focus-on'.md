@@ -1,6 +1,13 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 ![Auto attack and best route buttons](resx/features-focus.png)
 
+### :large_orange_diamond: La fonctionnalité 'Use/buy _Petite recharge_'
+
+![The 'Use/buy Small Restore' button](resx/focus-button-small-restore.png)
+
+Activer cette fonctionnalité achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
+Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
+
 ### :large_orange_diamond: La fonctionnalité 'Focus on'
 
 Cette fonctionnalité regroupe plusieurs objectifs possibles.<br>
@@ -25,6 +32,35 @@ Activer cet objectif déplacera automatiquement le joueur sur la meilleure route
 Des Ultraballs seront automatiquement sélectionnées pour attraper des pokémons déjà capturés.<br>
 Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
 Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
+
+### :large_orange_diamond: L'objectif 'Quests'
+
+Activer cet objectif réclamera automatiquement la récompense des quêtes complétées.<br>
+De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de priorité :
+  - Les quêtes de type `Catch 1 shiny Pokémon.`
+  - Les quêtes de type `Capture <nombre> <type> type Pokémon.`
+  - Les quêtes de type `Capture <nombre> Pokémon.`
+  - Les quêtes de type `Use <nombre> <type-de-ball>s.`
+  - Les quêtes de type `Gain <nombre> dungeon tokens.`
+  - Les quêtes de type `Equip the <oak-item> and <objectif>`
+  - Les quêtes de type `Gain <nombre> <type> gems.`
+  - Les quêtes de type `Defeat the <dungeon-name> dungeon in <nom-de-région> <nombre> times.`
+  - Les quêtes de type `Defeat <nom-d'arène> in <nom-de-région> <nombre> times.`
+  - Les quêtes de type `Defeat <nombre> Pokémon on <nom-de-route>.`
+  - Les quêtes de type `Gain <nombre> PokéDollars.`
+  - Les quêtes de type `Hatch <nombre> Eggs.`
+  - Les quêtes de type `Harvest <nombre> <nom-de-baie> berries at the farm.`
+  - Les quêtes de type `Gain <nombre> Farm Points.`
+  - Les quêtes de type `Mine <nombre> item(s) in the Underground.`
+  - Les quêtes de type `Mine <nombre> layer(s) in the Underground.`
+  - Any other quests
+
+Le set d'objet du professeur Chêne sera automatiquement mise à jour en fonction de la quête en cours.<br>
+Lors de quêtes visants à capturer des pokémons, des pokéballs seront automatiquement équipées, et si l'utilisateur n'en a plus, elles seront achetées.
+
+Le fait d'activer ce mode rendra impossible l'usage de la majorité des autres modes.<br>
+Leur bouton sera d'ailleurs grisé :<br>
+![Disabled menus](resx/disabled-menu.png)
 
 ### :large_blue_diamond: L'objectif 'Achievements'
 

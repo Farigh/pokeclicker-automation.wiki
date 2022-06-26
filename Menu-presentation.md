@@ -17,7 +17,6 @@ The 'Automation' panel is composed of the following features (click the links to
   - [The 'Mining' feature](The-'Mining'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Farming' feature](The-'Farming'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Upgrades' features](The-'Upgrades'-features) (only shown if the in-game feature is unlocked)
-  - [The 'Daily quests' features](The-'Daily-quests'-features) (only shown if the in-game feature is unlocked)
   - The automation notification (used to enable/disable automation in-game notifications)
 
 #### :large_blue_diamond: The 'Trivia' panel
@@ -57,7 +56,9 @@ This panel will only be shown if the player is currently in a dungeon location.
 Turning on the 'AutoFight' feature will automatically enter and complete the dungeon.<br>
 If you want an auto click-attack feature, use the one from the Automation panel.
 
-Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokemon in this dungeon are caught.
+Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokemon in this dungeon are caught.<br>
+Clicking on the pokeball will toggle from normal to shiny pokemon:<br>
+![Stop on Shiny caught enabled](resx/dungeon-fight-menu-stop-on-shiny.png)
 
 While completing the dungeon, the following stategy will be used:<br>
 ![Dungeon strategy](resx/dungeon-strategy.png)

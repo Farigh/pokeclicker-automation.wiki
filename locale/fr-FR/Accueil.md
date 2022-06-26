@@ -7,6 +7,8 @@ Pokeclicker-automation à pour but d'automatiser les tâches récurrentes qui pe
 Cette collection de scripts n'a pas pour but de tricher.<br>
 Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
 
+**Dernière version de pokeclicker compatible connue :** 0.9.6
+
 ### Sommaire
 
 - [Comment installer le UserScript](Comment-installer-le-UserScript)
@@ -17,5 +19,4 @@ Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining')
   - [Les fonctionnalités 'Farming'](Les-fonctionnalités-'Farming')
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades')
-  - [Les fonctionnalités 'Daily quests'](Les-fonctionnalités-'Daily-quests')
 - [Quelques astuces utiles](Quelques-astuces-utiles)

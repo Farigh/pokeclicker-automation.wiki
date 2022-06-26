@@ -1,5 +1,12 @@
 This page is about the following features of the 'Automation' panel:<br>
-![Auto attack and best route buttons](resx/features-focus.png)
+!['Focus on' list and buttons](resx/features-focus.png)
+
+### :large_orange_diamond: The 'Use/buy _Small Restore_' feature
+
+![The 'Use/buy Small Restore' button](resx/focus-button-small-restore.png)
+
+Enabling this feature will automatically buy and use small restore to refill the underground energy.<br>
+This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-topic) is enabled and an underground quest is active.
 
 ### :large_orange_diamond: The 'Focus on' feature
 
@@ -24,6 +31,34 @@ Enabling this focus topic will automatically move the player to the available ro
 Ultraballs will automatically be selected to catch already caught pokemons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
 If the player does not have enough money to buy Ultraballs, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
+
+### :large_orange_diamond: The 'Quests' topic
+
+Enabling this focus topic will automatically claim any completed quest.<br>
+New quests will be selected automatically, following those priorities:
+  - `Catch 1 shiny Pokémon.` quests
+  - `Capture <number> <type> type Pokémon.` quests
+  - `Capture <number> Pokémon.` quests
+  - `Use <number> <ball-type>s.` quests
+  - `Gain <number> dungeon tokens.` quests
+  - `Equip the <oak-item> and <objective>` quests
+  - `Gain <number> <type> gems.` quests
+  - `Defeat the <dungeon-name> dungeon in <region-name> <number> times.` quests
+  - `Defeat <gym-name> in <region-name> <number> times.` quests
+  - `Defeat <number> Pokémon on <route-name>.` quests
+  - `Gain <number> PokéDollars.` quests
+  - `Hatch <number> Eggs.` quests
+  - `Harvest <number> <berry-name> berries at the farm.` quests
+  - `Gain <number> Farm Points.` quests
+  - `Mine <number> item(s) in the Underground.` quests
+  - `Mine <number> layer(s) in the Underground.` quests
+  - Any other quests
+
+The oak items loadout will automatically be updated based on the currently focused quest.<br>
+Pokeballs will automatically be equipped and refilled for quests involving pokemon capture.
+
+Enabling this mode will automatically disable most of the other modes, greying their button:<br>
+![Disabled menus](resx/disabled-menu.png)
 
 #### :large_blue_diamond: The 'Achievements' topic
 
