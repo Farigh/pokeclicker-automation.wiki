@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Hatchery buttons](resx/features-hatchery.png)
+![Les boutons de la fonctionnalité 'Hatchery'](resx/features-hatchery.png)
 
 ### :large_orange_diamond: La fonctionnalité 'Hatchery'
 

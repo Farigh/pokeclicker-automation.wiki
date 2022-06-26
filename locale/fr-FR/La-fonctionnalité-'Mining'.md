@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Mining buttons](resx/features-mining.png)
+![Les boutons de la fonctionnalité 'Mining'](resx/features-mining.png)
 
 ### :large_orange_diamond: La fonctionnalité 'Mining'
 

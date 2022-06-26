@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Auto attack and best route buttons](resx/features-click.png)
+![Les boutons de la fonctionnalité 'Auto attack'](resx/features-click.png)
 
 ### :large_orange_diamond: La fonctionnalité 'Auto attack'
 

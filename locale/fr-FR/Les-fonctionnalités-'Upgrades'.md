@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Upgrades buttons](resx/features-upgrades.png)
+![Les boutons de la fonctionnalité 'Upgrades'](resx/features-upgrades.png)
 
 ### :large_orange_diamond: La fonctionnalité d'amélioration des 'Oak items'
 

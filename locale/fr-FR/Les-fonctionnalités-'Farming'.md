@@ -1,5 +1,5 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Farming buttons](resx/features-farming.png)
+![Les boutons de la fonctionnalité 'Farming'](resx/features-farming.png)
 
 ### :large_orange_diamond: La fonctionnalité 'Farming'
 

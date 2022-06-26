@@ -1,6 +1,12 @@
 This page is about the following features of the 'Automation' panel:<br>
 !['Focus on' list and buttons](resx/features-focus.png)
 
+### :large_orange_diamond: The 'Focus on' feature
+
+This feature regroups many topics the automation can focus on.<br>
+You can select a topic using the drop-down list.<br>
+Enabling this feature will automatically start the selected focus topic.
+
 ### :large_orange_diamond: The 'Use/buy _Small Restore_' feature
 
 ![The 'Use/buy Small Restore' button](resx/focus-button-small-restore.png)
@@ -8,11 +14,11 @@ This page is about the following features of the 'Automation' panel:<br>
 Enabling this feature will automatically buy and use small restore to refill the underground energy.<br>
 This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-topic) is enabled and an underground quest is active.
 
-### :large_orange_diamond: The 'Focus on' feature
+### :large_orange_diamond: The 'Focus on' topics
 
-This feature regroups many topics the automation can focus on.<br>
-You can select a topic using the drop-down list.<br>
-Enabling this feature will automatically start the selected focus topic.
+This fonctionality regroups multiple topics:<br>
+![Auto attack and best route buttons](resx/features-focus-list.png)<br>
+Only one topic can be active at a time.
 
 #### :large_blue_diamond: The 'Experience' topic
 

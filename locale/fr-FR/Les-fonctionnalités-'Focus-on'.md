@@ -1,5 +1,11 @@
 Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
-![Auto attack and best route buttons](resx/features-focus.png)
+![Les boutons de la fonctionnalité 'Focus on'](resx/features-focus.png)
+
+### :large_orange_diamond: La fonctionnalité 'Focus on'
+
+Cette fonctionnalité regroupe plusieurs objectifs possibles.<br>
+L'objectif peut être sélectionné via le menu déroulant associé au bouton.<br>
+Activer cette fonctionnalité démarrera le comportement associé à l'objectif choisi.
 
 ### :large_orange_diamond: La fonctionnalité 'Use/buy _Petite recharge_'
 
@@ -8,11 +14,11 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 Activer cette fonctionnalité achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
 Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
 
-### :large_orange_diamond: La fonctionnalité 'Focus on'
+### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 
-Cette fonctionnalité regroupe plusieurs objectifs possibles.<br>
-L'objectif peut être sélectionné via le menu déroulant associé au bouton.<br>
-Activer cette fonctionnalité démarrera le comportement associé à l'objectif choisi.
+Cette fonctionnalité regroupe de multiple objectifs possibles :<br>
+![Auto attack and best route buttons](resx/features-focus-list.png)<br>
+Seul un objectif peut être actif à la fois.
 
 #### :large_blue_diamond: L'objectif 'Experience'
 
