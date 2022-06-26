@@ -87,4 +87,5 @@ They are prioritized by region (earlier region first), then following this order
 
 #### :large_blue_diamond: The '\<Type\> Gems' topics
 
-Enabling a '\<Type\> Gems' focus topic will automatically move the player to the available route with best gems income of the given type per game tick (50ms).
+Enabling a '\<Type\> Gems' focus topic will automatically move the player to the available gym with the best gems income of the given type per game tick (50ms).<br>
+If no gym is available, the route with the best gems income of the given type will be used.
