@@ -9,7 +9,9 @@ You can collapse panels by clicking on their title:<br>
 ### :large_orange_diamond: Displaying some tooltips
 
 Hovering on any button, or their preceding text label, a couple of seconds will display a tooltip explaining their use:<br>
-![Automation menu](resx/tooltip.png)
+![Tooltip](resx/tooltip.png)
 
 When a button is disabled (greyed), it will display the reason as well:<br>
-![Automation menu](resx/tooltip-disabled.png)
+![Disabled button tooltip](resx/tooltip-disabled.png)<br>
+The same goes for disabled settings:<br>
+![Disabled toggle tooltip](resx/tooltip-toggle-disabled.png.png)

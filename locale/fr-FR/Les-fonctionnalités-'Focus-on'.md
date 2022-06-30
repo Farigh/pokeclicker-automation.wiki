@@ -9,7 +9,7 @@ Activer cette fonctionnalité démarrera le comportement associé à l'objectif 
 
 ### :large_orange_diamond: La fonctionnalité 'Use/buy _Petite recharge_'
 
-![The 'Use/buy Small Restore' button](resx/focus-button-small-restore.png)
+![Le bouton 'Use/buy Small Restore'](resx/focus-button-small-restore.png)
 
 Activer cette fonctionnalité achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
 Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
@@ -17,7 +17,7 @@ Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjecti
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 
 Cette fonctionnalité regroupe de multiple objectifs possibles :<br>
-![Auto attack and best route buttons](resx/features-focus-list.png)<br>
+![Les boutons et la liste déroulante](resx/features-focus-list.png)<br>
 Seul un objectif peut être actif à la fois.
 
 #### :large_blue_diamond: L'objectif 'Experience'
@@ -66,9 +66,9 @@ De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de
 Le set d'objet du professeur Chêne sera automatiquement mise à jour en fonction de la quête en cours.<br>
 Lors de quêtes visant à capturer des pokémons, des pokéballs seront automatiquement équipées, et si l'utilisateur n'en a plus, elles seront achetées.
 
-Le fait d'activer ce mode rendra impossible l'usage de la majorité des autres modes.<br>
-Leur bouton sera d'ailleurs grisé :<br>
-![Disabled menus](resx/disabled-menu.png)
+Le fait d'activer ce mode rendra impossible l'usage de la majorité des autres modes et certains de leurs paramètres.<br>
+Leur bouton sera d'ailleurs grisé et leurs paramètres désactivés barrés :<br>
+![Menu avec éléments désactivés](resx/disabled-menu.png)
 
 #### :large_blue_diamond: L'objectif 'Achievements'
 

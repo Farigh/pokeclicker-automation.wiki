@@ -17,7 +17,7 @@ This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-to
 ### :large_orange_diamond: The 'Focus on' topics
 
 This functionality regroups multiple topics:<br>
-![Auto attack and best route buttons](resx/features-focus-list.png)<br>
+!['Focus on' buttons and drop-down list](resx/features-focus-list.png)<br>
 Only one topic can be active at a time.
 
 #### :large_blue_diamond: The 'Experience' topic
@@ -65,7 +65,8 @@ New quests will be selected automatically, following those priorities:
 The oak items loadout will automatically be updated based on the currently focused quest.<br>
 Pokeballs will automatically be equipped and refilled for quests involving pokemon capture.
 
-Enabling this mode will automatically disable most of the other modes, greying their button:<br>
+Enabling this mode will automatically disable most of the other modes, and some of their settings.<br>
+Their button will be greyed and the disabled setings will be crossed out:<br>
 ![Disabled menus](resx/disabled-menu.png)
 
 #### :large_blue_diamond: The 'Achievements' topic
