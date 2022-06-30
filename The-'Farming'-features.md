@@ -6,9 +6,14 @@ This page is about the following features of the 'Automation' panel:<br>
 Enabling this feature will automatically harvest crops as soon as they ripe.<br>
 If any slot is available, the selected berry (through the in-game menu) will be planted automatically.
 
-### :large_orange_diamond: The 'Auto unlock' feature
+### :large_orange_diamond: The 'Farming' advanced settings
 
-Enabling this feature will change the default behavior:
+The advanced settings panel can be accessed clicking the ![arrow](resx/menu-settings-button.png) button.
+Access to any other settings panel will be forbidden as long as another panel is open.
+
+#### :large_blue_diamond: The 'Focus on unlocking plots and new berries' setting
+
+Enabling this setting will change the default behavior:
   - It will not use the selected berry anymore
   - It aims at unlocking the farming plots in priority
   - Then it will focus on unlocking new berries

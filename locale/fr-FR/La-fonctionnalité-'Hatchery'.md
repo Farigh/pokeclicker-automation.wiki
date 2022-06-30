@@ -9,19 +9,24 @@ Le pokémon ayant la plus haute valeur de 'breeding efficiency' sera utiliser en
 Afin de ne pas réduire inutilement la valeur d'attaque des pokémons, le fonctionnalité de fil d'attente n'est pas exploitée.<br>
 Cela permet également au joueur de placer lui-même des pokémons dans la file. Ces derniers seront ajouter à la couveuse en priorité.
 
-### :large_orange_diamond: La fonctionnalité 'Not shiny 1st'
+### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Hatchery'
 
-Activer cette fonctionnalité n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
-Ceci peut être utile si vous chercher à completer votre pokedex de pokémons chromatiques.
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
-### :large_orange_diamond: La fonctionnalité 'Fossil'
+#### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
 
-Activer cette fonctionnalité ajoutera des fossiles à la couveuse, avant d'ajouter des pokémons.<br>
-Uniquement des fossiles dont le pokémon associé n'a pas encore été capturé seront ajoutés.<br>
+Activer ce paramètre n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
+Ceci peut être utile si vous cherchez à completer votre pokedex de pokémons chromatiques.
+
+### :large_blue_diamond: Le paramètre 'Hatch Fossils'
+
+Activer ce paramètre ajoutera des fossiles à la couveuse, avant d'ajouter des pokémons.<br>
+Uniquement les fossiles dont le pokémon associé n'a pas encore été capturé seront ajoutés.<br>
 Uniquement un seul fossile du même type sera utilisé, étant donné qu'un fossile ne permet l'acquisition que d'un unique pokémon.
 
-### :large_orange_diamond: La fonctionnalité 'Eggs'
+### :large_blue_diamond: Le paramètre 'Hatch Eggs'
 
-Activer cette fonctionnalité ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
+Activer ce paramètre ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
 Uniquement des œufs dont au moins un pokémon associé n'a pas encore été capturé seront ajoutés.<br>
 Uniquement un seul œuf du même type sera utilisé simultanément, afin d'éviter tout gaspillage de ressource.

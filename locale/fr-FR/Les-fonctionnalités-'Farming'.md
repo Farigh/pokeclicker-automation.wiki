@@ -6,9 +6,14 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 Activer cette fonctionnalité ramassera automatiquement les pousses qui sont mûres.<br>
 Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du jeu) sera plantée automatiquement sur chacune d'elles.
 
-### :large_orange_diamond: La fonctionnalité 'Auto unlock'
+### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
 
-Activer cette fonctionnalité modifie le comportement par défaut de la fonctionnalité 'Farming' :
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
+
+#### :large_blue_diamond: Le paramètre 'Focus on unlocking plots and new berries'
+
+Activer ce paramètre modifie le comportement par défaut de la fonctionnalité 'Farming' :
   - La baie sélectionnée n'est plus utilisée
   - Les plantations se feront de façon à débloquer de nouveaux emplacements de la ferme en priorité
   - Ensuite, l'accent sera mis sur le déblocage de nouvelles baies
