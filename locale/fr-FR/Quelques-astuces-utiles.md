@@ -14,4 +14,4 @@ Passer la souris sur un bouton, ou le texte qui le précède, quelques secondes 
 Lorsqu'un bouton est désactivé (grisé), il affichera également la raison :<br>
 ![Bulle d'aide d'un bouton désactivé](resx/tooltip-disabled.png)<br>
 Il en va de même pour les switch de paramètres :<br>
-![Bulle d'aide d'un switch désactivé](resx/tooltip-toggle-disabled.png.png)
+![Bulle d'aide d'un switch désactivé](resx/tooltip-toggle-disabled.png)

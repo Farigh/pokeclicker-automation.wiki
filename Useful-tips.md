@@ -14,4 +14,4 @@ Hovering on any button, or their preceding text label, a couple of seconds will 
 When a button is disabled (greyed), it will display the reason as well:<br>
 ![Disabled button tooltip](resx/tooltip-disabled.png)<br>
 The same goes for disabled settings:<br>
-![Disabled toggle tooltip](resx/tooltip-toggle-disabled.png.png)
+![Disabled toggle tooltip](resx/tooltip-toggle-disabled.png)
