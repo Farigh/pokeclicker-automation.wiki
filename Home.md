@@ -18,5 +18,6 @@ It will never perform actions that the game would not allow.
   - [The 'Hatchery' features](The-'Hatchery'-features)
   - [The 'Mining' feature](The-'Mining'-feature)
   - [The 'Farming' features](The-'Farming'-features)
+  - [The 'Auto Shop' feature](The-'Auto-Shop'-feature)
   - [The 'Upgrades' features](The-'Upgrades'-features)
 - [Useful tips](Useful-tips)

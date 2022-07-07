@@ -11,7 +11,7 @@ This allows the player to add some pokemons manually into it. Those will be adde
 
 ### :large_orange_diamond: The 'Hatchery' advanced settings
 
-The advanced settings panel can be accessed clicking the ![arrow](resx/menu-settings-button.png) button.
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 #### :large_blue_diamond: The 'Consider shiny pokemons last' setting

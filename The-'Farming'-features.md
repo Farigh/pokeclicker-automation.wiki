@@ -8,7 +8,7 @@ If any slot is available, the selected berry (through the in-game menu) will be 
 
 ### :large_orange_diamond: The 'Farming' advanced settings
 
-The advanced settings panel can be accessed clicking the ![arrow](resx/menu-settings-button.png) button.
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 #### :large_blue_diamond: The 'Focus on unlocking plots and new berries' setting

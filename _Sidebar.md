@@ -8,5 +8,6 @@ Choose your language: [[EN]](Home) | [[FR]](Accueil)
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Hatchery' features](The-'Hatchery'-features)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Mining' feature](The-'Mining'-feature)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Farming' features](The-'Farming'-features)<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Auto Shop' feature](The-'Auto-Shop'-feature)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [The 'Upgrades' features](The-'Upgrades'-features)<br>
 └── [Useful tips](Useful-tips)<br>

@@ -16,6 +16,7 @@ The 'Automation' panel is composed of the following features (click the links to
   - [The 'Hatchery' features](The-'Hatchery'-features) (only shown if the in-game feature is unlocked)
   - [The 'Mining' feature](The-'Mining'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Farming' feature](The-'Farming'-feature) (only shown if the in-game feature is unlocked)
+  - [The 'Auto Shop' feature](The-'Auto-Shop'-feature) (only shown if the in-game Poké Mart is unlocked)
   - [The 'Upgrades' features](The-'Upgrades'-features) (only shown if the in-game feature is unlocked)
   - The automation notification (used to enable/disable automation in-game notifications)
 
