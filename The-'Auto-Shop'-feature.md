@@ -30,7 +30,7 @@ The automation will buy, every 10s, 100 pokéballs unless:
   - The player does not have enough pokédollars to buy 100 pokéballs
   - Buying 100 pokéballs would bring the player's pokédollars balance under the set threshold.
 
-##### :small_blue_diamond: The max base price
+##### :small_orange_diamond: The max base price
 
 The base price is the value displayed in the shop modal when buying one item at a time.<br>
 For most item, every time you buy one, the price raises slightly.<br>
@@ -42,7 +42,7 @@ Trying to enter a value lower than the minimum possible base price of an item wi
 ![Text turning red because of invalid value](resx/shopping-invalid-base-price-example.png)<br>
 If the user doesn't set a valid value, it will automatically be reset to the minimum possible one within 1s without any modification.
 
-##### :small_blue_diamond: The setting save process
+##### :small_orange_diamond: The setting save process
 
 The input values are automatically saved if no modification occurs for a set item within 3s.<br>
 The user gets informed that the save occurred by a green checkmark:<br>
