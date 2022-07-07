@@ -16,6 +16,7 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
   - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Farming'](La-fonctionnalité-'Farming') (uniquement visible une fois la fonctionnalité en jeu débloquée)
+  - [La fonctionnalité 'Auto Shop'](La-fonctionnalité-'Auto-Shop') (uniquement visible une fois le Poké Mart débloqué en jeu)
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - The automation notification (used to enable/disable automation in-game notifications)
 

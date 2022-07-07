@@ -18,5 +18,6 @@ Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
   - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery')
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining')
   - [Les fonctionnalités 'Farming'](Les-fonctionnalités-'Farming')
+  - [La fonctionnalité 'Auto Shop'](La-fonctionnalité-'Auto-Shop')
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades')
 - [Quelques astuces utiles](Quelques-astuces-utiles)
