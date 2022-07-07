@@ -44,6 +44,6 @@ If the user doesn't set a valid value, it will automatically be reset to the min
 
 ##### :small_blue_diamond: The setting save process
 
-The input values are automatically saved if no modification occurs for a set item within 2s.<br>
+The input values are automatically saved if no modification occurs for a set item within 3s.<br>
 The user gets informed that the save occurred by a green checkmark:<br>
 ![The checkmark is displayed at the end of the line](resx/shopping-save-checkmark-example.png)
