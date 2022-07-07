@@ -12,11 +12,11 @@ L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre pan
 
 #### :large_blue_diamond: Le paramètre 'Stop buying if the player has less than \<number\> pokédollars'
 
-La valeur définie dans ce champs éditable empêchera l'achat d'objets qui ferait passer le solde de pokédollars du joueur en desosus de ce seuil.
+La valeur définie dans ce champs éditable empêchera l'achat d'objets qui ferait passer le solde de pokédollars du joueur en dessous de ce seuil.
 
 #### :large_blue_diamond: Les paramètres 'Buy \<nombre\> \<objet\> until \<nombre\> at max \<nombre\> pokédollars'
 
-Pour chaque objet proposé dans le Poké Mart, l'utilisateur peut activer l'acaht automatique via le switch présent en debut de ligne.
+Pour chaque objet proposé dans le Poké Mart, l'utilisateur peut activer l'achat automatique via le switch présent en debut de ligne.
 
 Le premier champs éditable permet de définir le nombre d'objets à acheter à la fois.<br>
 Le deuxième champs éditable permet de définir le nombre d'objets en dessous duquel il faut en racheter.<br>
@@ -41,9 +41,9 @@ Le prix redescend chaque fois que le joueur bat un pokémon.
 
 Tenter d'entrer une valeur inférieur au prix unitaire minimum possible affichera le texte en rouge :<br>
 ![Texte devenu rouge à cause d'une valeur invalide](resx/shopping-invalid-base-price-example.png)<br>
-Si l'utilisateur défini une valeur invalide, et qu'il ne modifie pas cette dernière dans la seconde qui suite, la veleur sera automatiquement changé pour la valeur minimum possible.
+Si l'utilisateur défini une valeur invalide, et qu'il ne modifie pas cette dernière dans la seconde qui suite, la valeur sera automatiquement changé pour la valeur minimum possible.
 
-##### :small_orange_diamond: Le procéssus de sauvegarde des paramètres
+##### :small_orange_diamond: Le processus de sauvegarde des paramètres
 
 Les champs éditables sont automatiquement sauvegardés après que l'utilisateur n'ai pas touché à un champs d'un même objet dans les 3s.<br>
 L'utilisateur est informé de la sauvegarde de ses modifications via une coche verte :<br>
