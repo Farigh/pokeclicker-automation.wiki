@@ -74,8 +74,9 @@ The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-s
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 Those settings changes the dungeon completion strategy.<br>
-There are two settings available:
+There are two settings available:<br>
+![Dungeon fight advanced settings](resx/dungeon-fight-menu-settings.png)
   - `Complete as soon as the boss was found`<br>
-    This will pickup the chests (is not disabled) and fight the boss as soon as the boss tile was revealed.
+    This will pickup the chests (is not disabled) and fight the boss as soon as the boss tile is revealed.
   - `Skip chests pickup`<br>
     This will ignore any chests and fight the boss directly

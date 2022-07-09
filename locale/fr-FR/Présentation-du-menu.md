@@ -24,8 +24,8 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
 
 Le panneau 'Trivia' présente les informations suivantes :
   - 'Roamers' indique la route sur laquelle les pokémons errants ont le plus de chance d'apparaitre (n'est affiché que lorsqu'au moins un pokémon errant est présent)<br>
-    Passer la souris sur le texte quelques seconde affichera un panneau d'aide affichant quels sont les pokémons errants présents.<bt>
-    ![Roamers tooltip](resx/roamers-tooltips.png)
+    Passer la souris sur le texte quelques seconde affichera une bulle d'aide affichant quels sont les pokémons errants présents.<br>
+    ![Exemple d'info-bulle](resx/roamers-tooltips.png)
 
   - 'Possible evolution' affiche la liste des pierres d'évolutions qui permettent de faire évoluer des pokémons possédés vers une forme non-possédée.<br>
     (n'est affiché que si au moins une pierre est concernée)<br>
@@ -50,7 +50,7 @@ Si vous désirez activer l'attaque au clic automatique, il faudra utiliser l'opt
 ### :large_orange_diamond: Le menu 'Dungeon Fight'
 
 Ce menu ne présente qu'un seul panneau :<br>
-![Dungeon fight menu](resx/dungeon-fight-menu.png)
+![Le menu 'Dungeon Fight'](resx/dungeon-fight-menu.png)
 
 Ce dernier n'est affiché que lorsque le joueur se trouve à l'entré d'un donjon.<br>
 
@@ -62,7 +62,7 @@ Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture 
 ![Mode d'arrêt sur Shiny](resx/dungeon-fight-menu-stop-on-shiny.png)
 
 Pour completer le donjon, la stratégie suivante est utilisée:<br>
-![Dungeon strategy](resx/dungeon-strategy.png)
+![Explication de la stratégie de completion du donjon](resx/dungeon-strategy.png)
 
 L'intégralité des rencontres sera déclenchée.<br>
 Les coffres et le boss seront ignorées tant que tout le donjon n'a pas été exploré.<br>
@@ -74,8 +74,9 @@ Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/me
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 Ces paramètres influent sur la stratégie de complétion du donjon.<br>
-Il y a deux paramètres disponibles :
+Il y a deux paramètres disponibles :<br>
+![Dungeon fight menu](resx/dungeon-fight-menu-settings.png)
   - `Complete as soon as the boss was found`<br>
-    L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss des que la case de ce dernier sera révélée.
+    L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss dès que la case de ce dernier sera révélée.
   - `Skip chests pickup`<br>
     Activer cette dernière ignorera tous les coffres révélés et s'attaquera directement au boss.
