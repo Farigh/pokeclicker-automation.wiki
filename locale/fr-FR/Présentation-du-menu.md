@@ -67,3 +67,15 @@ Pour completer le donjon, la stratégie suivante est utilisée:<br>
 L'intégralité des rencontres sera déclenchée.<br>
 Les coffres et le boss seront ignorées tant que tout le donjon n'a pas été exploré.<br>
 Les coffres seront alors récupérés, juste avant d'aller affronter le boss.
+
+### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
+
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
+
+Ces paramètres influent sur la stratégie de complétion du donjon.<br>
+Il y a deux paramètres disponibles :
+  - `Complete as soon as the boss was found`<br>
+    L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss des que la case de ce dernier sera révélée.
+  - `Skip chests pickup`<br>
+    Activer cette dernière ignorera tous les coffres révélés et s'attaquera directement au boss.

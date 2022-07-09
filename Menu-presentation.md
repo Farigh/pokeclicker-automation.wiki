@@ -67,3 +67,15 @@ While completing the dungeon, the following stategy will be used:<br>
 Every single encounters are fought.<br>
 Chests and the boss are ignored until all tiles are revealed.<br>
 Chests are all picked right before fighting the boss.
+
+#### :large_blue_diamond: The 'Dungeon Fight' advanced settings
+
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
+Access to any other settings panel will be forbidden as long as another panel is open.
+
+Those settings changes the dungeon completion strategy.<br>
+There are two settings available:
+  - `Complete as soon as the boss was found`<br>
+    This will pickup the chests (is not disabled) and fight the boss as soon as the boss tile was revealed.
+  - `Skip chests pickup`<br>
+    This will ignore any chests and fight the boss directly
