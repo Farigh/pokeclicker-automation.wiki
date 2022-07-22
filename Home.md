@@ -7,7 +7,7 @@ Pokeclicker-automation aims at automating some recurring tasks that can be a bit
 This script collection does not aim at cheating.<br>
 It will never perform actions that the game would not allow.
 
-**Last known compatible pokeclicker version:** 0.9.8
+**Last known compatible pokeclicker version:** 0.9.9
 
 ### Summary
 
