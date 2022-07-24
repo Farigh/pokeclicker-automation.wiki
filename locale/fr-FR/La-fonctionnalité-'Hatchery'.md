@@ -30,3 +30,9 @@ Uniquement un seul fossile du même type sera utilisé, étant donné qu'un foss
 Activer ce paramètre ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
 Uniquement des œufs dont au moins un pokémon associé n'a pas encore été capturé seront ajoutés.<br>
 Uniquement un seul œuf du même type sera utilisé simultanément, afin d'éviter tout gaspillage de ressource.
+
+#### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
+
+Activer ce paramètre ajoutera en priorité des pokémons permettant de maximiser la contagion de nouveaux pokémons avec le Pokérus.<br>
+Les autres paramètres seront toujours pris en compte, cependant, les pokémons sains seront choisis en priorité, et par rapport aux pokémons contagieux déjà présents dans la couveuse.
+Si aucun pokémon contagieux n'est présent, l'automatisation en ajoutera un nouveau.

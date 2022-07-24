@@ -30,3 +30,9 @@ Only one fossil of a given type will be used, since a fossil can only hatch one 
 Enabling this setting will put eggs to the hatchery before trying to put pokemons or fossils.<br>
 Only eggs that can hatch a not-caught pokemon are used.<br>
 Only one egg of a given type will be used at once, to avoid wasting resources.
+
+#### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
+
+Enabling this setting will prioritize pokémon breeding to maximize the Pokérus speading.<br>
+Other settings will still be used, however Pokérus-free pokemons will be chosen first, based on the currently contagious breeding pokémons.
+If no contagious pokémon is breeding, the automation will breed a new one.
