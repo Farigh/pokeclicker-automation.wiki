@@ -34,7 +34,7 @@ In fact, Gyms gives way more money than routes.
 
 Enabling this focus topic will automatically move the player to the available route with the best dungeon tokens income per game tick (50ms).
 
-Ultraballs will automatically be selected to catch already caught pokemons.<br>
+Ultraballs will automatically be selected to catch already caught pokémons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
 If the player does not have enough money to buy Ultraballs, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
 
@@ -63,7 +63,7 @@ New quests will be selected automatically, following those priorities:
   - Any other quests
 
 The oak items loadout will automatically be updated based on the currently focused quest.<br>
-Pokeballs will automatically be equipped and refilled for quests involving pokemon capture.
+Pokeballs will automatically be equipped and refilled for quests involving pokémon capture.
 
 Enabling this mode will automatically disable most of the other modes, and some of their settings.<br>
 Their button will be greyed and the disabled setings will be crossed out:<br>

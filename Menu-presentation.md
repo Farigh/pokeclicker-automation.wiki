@@ -23,11 +23,11 @@ The 'Automation' panel is composed of the following features (click the links to
 #### :large_blue_diamond: The 'Trivia' panel
 
 The 'Trivia' panel presents the following information:
-  - The roaming routes (only shown if at least one roaming pokemon is present)<br>
-    Hovering the text will display a tooltip showing the currently roaming pokemons:<br>
+  - The roaming routes (only shown if at least one roaming pokémon is present)<br>
+    Hovering the text will display a tooltip showing the currently roaming pokémons:<br>
     ![Roamers tooltip](resx/roamers-tooltips.png)
 
-  - The possible evolution through stones (only shown if at least one pokemon can be caught this way)<br>
+  - The possible evolution through stones (only shown if at least one pokémon can be caught this way)<br>
     You can click on a stone to open the corresponding item page directly
 
   - The 'Go to' location:<br>
@@ -57,8 +57,8 @@ This panel will only be shown if the player is currently in a dungeon location.
 Turning on the 'AutoFight' feature will automatically enter and complete the dungeon.<br>
 If you want an auto click-attack feature, use the one from the Automation panel.
 
-Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokemon in this dungeon are caught.<br>
-Clicking on the pokeball will toggle from normal to shiny pokemon:<br>
+Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokémon in this dungeon are caught.<br>
+Clicking on the pokeball will toggle from normal to shiny pokémon:<br>
 ![Stop on Shiny caught enabled](resx/dungeon-fight-menu-stop-on-shiny.png)
 
 While completing the dungeon, the following stategy will be used:<br>
