@@ -2,6 +2,7 @@ Choisissez votre langue : [[EN]](Home) | [[FR]](Accueil)
 
 [Accueil](Accueil)<br>
 ├── [Comment installer le UserScript](Comment-installer-le-UserScript)<br>
+├── [Comment configurer Pokéclicker-Desktop](Comment-configurer-Pokéclicker-Desktop)<br>
 ├── [Présentation du menu](Présentation-du-menu)<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack')<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [Les fonctionnalités 'Focus on'](Les-fonctionnalités-'Focus-on')<br>

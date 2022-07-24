@@ -12,6 +12,7 @@ Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
 ### Sommaire
 
 - [Comment installer le UserScript](Comment-installer-le-UserScript)
+- [Comment configurer Pokéclicker-Desktop](Comment-configurer-Pokéclicker-Desktop)
 - [Présentation du menu](Présentation-du-menu)
   - [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack')
   - [Les fonctionnalités 'Focus on'](Les-fonctionnalités-'Focus-on')

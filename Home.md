@@ -12,6 +12,7 @@ It will never perform actions that the game would not allow.
 ### Summary
 
 - [How to Setup the UserScript](How-to-Setup-the-UserScript)
+- [How to Setup Pokecklicker-Desktop](How-to-Setup-Pokecklicker-Desktop)
 - [Menu presentation](Menu-presentation)
   - [The 'Auto attack' feature](The-'Auto-attack'-feature)
   - [The 'Focus on' features](The-'Focus-on'-features)
