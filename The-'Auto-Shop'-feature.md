@@ -7,7 +7,7 @@ Enabling this feature will automatically buy items every 10s according to the ad
 
 ### :large_orange_diamond: The 'Auto Shop' advanced settings
 
-The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 #### :large_blue_diamond: The 'Stop buying if the player has less than \<number\> pokédollars' setting

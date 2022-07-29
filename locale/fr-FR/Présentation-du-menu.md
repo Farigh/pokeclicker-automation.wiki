@@ -70,7 +70,7 @@ Les coffres seront alors récupérés, juste avant d'aller affronter le boss.
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
 
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 Ces paramètres influent sur la stratégie de complétion du donjon.<br>

@@ -7,11 +7,28 @@ This feature regroups many topics the automation can focus on.<br>
 You can select a topic using the drop-down list.<br>
 Enabling this feature will automatically start the selected focus topic.
 
-### :large_orange_diamond: The 'Use/buy _Small Restore_' feature
+### :large_orange_diamond: The 'Focus on' advanced settings
 
-![The 'Use/buy Small Restore' button](resx/focus-button-small-restore.png)
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
+Access to any other settings panel will be forbidden as long as another panel is open.
 
-Enabling this feature will automatically buy and use small restore to refill the underground energy.<br>
+#### :large_blue_diamond: The 'Pokeball to use for catching' setting
+
+This setting allows the player to choose which pokéball should be equipped when performing tasks that involves catching pokémon.<br>
+This setting will not be considered for quest requiring a specific pokéball.
+
+#### :large_blue_diamond: The 'Default value for caught pokémon pokéball' setting
+
+This setting allows the player to choose which pokéball should be equipped when performing tasks that does not involves catching pokémon.<br>
+This setting will also be used to reset the value when turning the feature off.
+
+#### :large_blue_diamond: The 'Optimize oak item loadout' setting
+
+Enabling this setting will automatically update the player's Oak items loadout to benefit the current task.
+
+#### :large_blue_diamond: The 'Automatically buy and use _Small Restore_' setting
+
+Enabling this setting will automatically buy and use small restore to refill the underground energy.<br>
 This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-topic) is enabled and an underground quest is active.
 
 ### :large_orange_diamond: The 'Focus on' topics

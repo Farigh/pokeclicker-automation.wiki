@@ -8,7 +8,7 @@ Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du je
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
 
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Focus on unlocking plots and new berries'
@@ -18,10 +18,15 @@ Activer ce paramètre modifie le comportement par défaut de la fonctionnalité 
   - Les plantations se feront de façon à débloquer de nouveaux emplacements de la ferme en priorité
   - Ensuite, l'accent sera mis sur le déblocage de nouvelles baies
 
-Le déblocages des baies suivantes est géré :
+Le déblocage des baies suivantes est géré :
   - Toutes les baies de la Gen 1
   - Toutes les baies de la Gen 2
   - Toutes les baies de la Gen 3
   - Toutes les baies de la Gen 4
   - Toutes les baies de la Gen 5
   - La baie Enigma (requière l'association d'un compte discord)
+
+#### :large_blue_diamond: Le paramètre 'Optimize oak item loadout'
+
+Activer ce paramètre mettra automatiquement à jour les objets du professeur Chêne équipés si le déverrouillage d'une baie requière un objet en particulier.<br>
+De même, si un objet équipé est susceptible de causer des mutations non-désirées, il sera automatiquement déséquipé.

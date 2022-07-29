@@ -70,7 +70,7 @@ Chests are all picked right before fighting the boss.
 
 #### :large_blue_diamond: The 'Dungeon Fight' advanced settings
 
-The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 Those settings changes the dungeon completion strategy.<br>

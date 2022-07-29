@@ -7,11 +7,28 @@ Cette fonctionnalité regroupe plusieurs objectifs possibles.<br>
 L'objectif peut être sélectionné via le menu déroulant associé au bouton.<br>
 Activer cette fonctionnalité démarrera le comportement associé à l'objectif choisi.
 
-### :large_orange_diamond: La fonctionnalité 'Use/buy _Petite recharge_'
+### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
 
-![Le bouton 'Use/buy Small Restore'](resx/focus-button-small-restore.png)
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
+L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
-Activer cette fonctionnalité achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
+#### :large_blue_diamond: Le paramètre 'Pokeball to use for catching'
+
+Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches impliquant la capture de pokémon.<br>
+Ce paramètre ne sera pas pris en compte pour les quêtes nécessitant une pokéball spécifique.
+
+#### :large_blue_diamond: Le paramètre 'Default value for caught pokémon pokéball'
+
+Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches n'impliquant pas de capture de pokémon.<br>
+Ce paramètre sera également utilisé comme valeur de restauration lors de la désactivation de la fonctionnalité 'Focus on'.
+
+#### :large_blue_diamond: Le paramètre 'Optimize oak item loadout'
+
+Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du professeur Chêne du joueur pour qu'ils bénéficient au mieux à la tâche en cours.
+
+#### :large_blue_diamond: Le paramètre 'Automatically buy and use _Petite recharge_'
+
+Activer ce paramètre achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
 Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
 
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'

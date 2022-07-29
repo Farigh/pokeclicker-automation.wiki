@@ -11,7 +11,7 @@ Cela permet également au joueur de placer lui-même des pokémons dans la file.
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Hatchery'
 
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'

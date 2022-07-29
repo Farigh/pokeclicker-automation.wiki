@@ -8,7 +8,7 @@ If any slot is available, the selected berry (through the in-game menu) will be 
 
 ### :large_orange_diamond: The 'Farming' advanced settings
 
-The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 #### :large_blue_diamond: The 'Focus on unlocking plots and new berries' setting
@@ -25,3 +25,8 @@ The following berries unlock are automated:
   - All Gen 4 berries
   - All Gen 5 berries
   - The Enigma berry (requires a linked discord account)
+
+#### :large_blue_diamond: The 'Optimize oak item loadout' setting
+
+Enabling this setting will automatically update the player's Oak items loadout if a berry unlock requires a specific item to be equipped.<br>
+It will also remove any item that would cause unwanted mutation in some setups.
