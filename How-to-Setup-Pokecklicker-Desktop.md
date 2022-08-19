@@ -19,7 +19,7 @@ The following are available:
 #### :large_blue_diamond: Installing the `app.asar` file in the legacy app
 
 To install the pokeclicker-automation to Pokéclicker-Desktop, process as follows:
-  - Download the modified version of the [app.asar](../raw/master/desktop/app.asar)
+  - Download the modified version of the [app.asar](https://github.com/Farigh/pokeclicker-automation-desktop/releases/latest/download/app.asar)
   - Replace the `app.asar` file in the Pokéclicker-Desktop installation `resources` directory with the modified one.
   - Run Pokéclicker-Desktop
 
