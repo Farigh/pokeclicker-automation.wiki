@@ -2,11 +2,21 @@
 
 A UserScript does not work in the official [Pokéclicker-Desktop](https://github.com/RedSparr0w/Pokeclicker-desktop) app.
 
-However, a custom `app.asar` file was repackaged to allow that.
+However, a custom `app.asar` file, as well as installers, were repackaged to allow that.
 
-For now, this modification always takes the latest available version of the script suite.
+Those versions always take the latest available version of the script suite.<br>
+Updates occurs on startup, if any.
 
-#### :large_blue_diamond: Installing the `app.asar` file
+#### :large_blue_diamond: Using the installer
+
+Installers can be found [here](https://github.com/Farigh/pokeclicker-automation-desktop/releases/).<br>
+The following are available:
+  - Windows 64bit installer
+  - Windows portable executable
+  - Linux x86 64bit packages for Debian (amd64.deb) and RedHat (x86_64.rpm)
+  - Linux arm 64bit packages for Debian (arm64.deb) and RedHat (aarch64.rpm)
+
+#### :large_blue_diamond: Installing the `app.asar` file in the legacy app
 
 To install the pokeclicker-automation to Pokéclicker-Desktop, process as follows:
   - Download the modified version of the [app.asar](../raw/master/desktop/app.asar)
