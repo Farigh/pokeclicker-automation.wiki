@@ -32,17 +32,17 @@ Ce paramètre est toujours en cours de développement, il n'est pas configurable
 
 #### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following region'
 
-Ce paramètre permet de déterminer la region à considerer en priorité lors de l'ajout de pokémon à la couveuse.
+Ce paramètre permet de déterminer la region à considérer en priorité lors de l'ajout de pokémon à la couveuse.
 
 #### :large_blue_diamond: Le paramètre 'Regional attack debuff to consider'
 
 Ce paramètre permet de définir le malus régionnal à prendre en compte.<br>
-Ce dernier est utilisé dans les calculs permettant de déterminer le pokémon le plus pertinant à incubé, en accord avec l'attibut de tri selectionné.
+Ce dernier est utilisé dans les calculs permettant de déterminer le pokémon le plus pertinent à incubé, en accord avec l'attribut de tri sélectionné.
 
 #### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
 
 Activer ce paramètre n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
-Ceci peut être utile si vous cherchez à completer votre pokedex de pokémons chromatiques.
+Ceci peut être utile si vous cherchez à completer votre pokédex de pokémons chromatiques.
 
 #### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
 

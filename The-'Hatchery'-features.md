@@ -41,7 +41,7 @@ This is used to determine the most efficient pokemon to breed according to the s
 
 #### :large_blue_diamond: The 'Consider shiny pokemons last' setting
 
-Enabling this setting will not put shinies pokémons in the hatchery, unless there are no non-shiny pokémon left.<br>
+Enabling this setting will not put shiny pokémons in the hatchery, unless there are no non-shiny pokémon left.<br>
 This can be a useful setting if you aim at unlocking new shinies.
 
 #### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
