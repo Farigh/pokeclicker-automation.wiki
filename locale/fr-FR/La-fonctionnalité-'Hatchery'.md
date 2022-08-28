@@ -14,22 +14,35 @@ Cela permet également au joueur de placer lui-même des pokémons dans la file.
 Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
-#### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
-
-Activer ce paramètre n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
-Ceci peut être utile si vous cherchez à completer votre pokedex de pokémons chromatiques.
-
-### :large_blue_diamond: Le paramètre 'Hatch Fossils'
+### :large_blue_diamond: Le paramètre 'Hatch Fossils that can breed an uncaught pokémon'
 
 Activer ce paramètre ajoutera des fossiles à la couveuse, avant d'ajouter des pokémons.<br>
 Uniquement les fossiles dont le pokémon associé n'a pas encore été capturé seront ajoutés.<br>
 Uniquement un seul fossile du même type sera utilisé, étant donné qu'un fossile ne permet l'acquisition que d'un unique pokémon.
 
-### :large_blue_diamond: Le paramètre 'Hatch Eggs'
+### :large_blue_diamond: Le paramètre 'Hatch Eggs that can breed an uncaught pokémon'
 
 Activer ce paramètre ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>
 Uniquement des œufs dont au moins un pokémon associé n'a pas encore été capturé seront ajoutés.<br>
 Uniquement un seul œuf du même type sera utilisé simultanément, afin d'éviter tout gaspillage de ressource.
+
+#### :large_blue_diamond: Le paramètre 'Sorting on attribute'
+
+Ce paramètre est toujours en cours de développement, il n'est pas configurable pour le moment.
+
+#### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following region'
+
+Ce paramètre permet de déterminer la region à considerer en priorité lors de l'ajout de pokémon à la couveuse.
+
+#### :large_blue_diamond: Le paramètre 'Regional attack debuff to consider'
+
+Ce paramètre permet de définir le malus régionnal à prendre en compte.<br>
+Ce dernier est utilisé dans les calculs permettant de déterminer le pokémon le plus pertinant à incubé, en accord avec l'attibut de tri selectionné.
+
+#### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
+
+Activer ce paramètre n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
+Ceci peut être utile si vous cherchez à completer votre pokedex de pokémons chromatiques.
 
 #### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
 

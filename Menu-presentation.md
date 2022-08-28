@@ -11,7 +11,7 @@ The main menu is composed of two panels:<br>
 #### :large_blue_diamond: The 'Automation' panel
 
 The 'Automation' panel is composed of the following features (click the links to go to their dedicated wiki page):
-  - [The 'Auto attack' feature](The-'Auto-attack'-feature)
+  - [The 'Auto attack' feature](The-'Auto-attack'-feature) (only shown if the no-click challenge is not active)
   - [The 'Focus on' features](The-'Focus-on'-features)
   - [The 'Hatchery' features](The-'Hatchery'-features) (only shown if the in-game feature is unlocked)
   - [The 'Mining' feature](The-'Mining'-feature) (only shown if the in-game feature is unlocked)

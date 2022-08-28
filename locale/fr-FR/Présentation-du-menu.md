@@ -11,7 +11,7 @@ Le menu principal est composé de deux panneaux :<br>
 #### :large_blue_diamond: Le panneau 'Automation'
 
 Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur les liens pour vous rendre sur la page du wiki qui leur est dédiée) :
-  - [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack')
+  - [La fonctionnalité 'Auto attack'](La-fonctionnalité-'Auto-attack') (uniquement visible si le challenge désactivant les clics n'est pas activé)
   - [Les fonctionnalités 'Focus on'](Les-fonctionnalités-'Focus-on')
   - [La fonctionnalité 'Hatchery'](La-fonctionnalité-'Hatchery') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Mining'](La-fonctionnalité-'Mining') (uniquement visible une fois la fonctionnalité en jeu débloquée)
