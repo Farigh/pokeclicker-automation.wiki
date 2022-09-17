@@ -40,7 +40,7 @@ Ce paramètre permet de déterminer le type à considérer en priorité lors de 
 
 #### :large_blue_diamond: Le paramètre 'Regional attack debuff to consider'
 
-Ce paramètre permet de définir le malus régionnal à prendre en compte.<br>
+Ce paramètre permet de définir le malus régional à prendre en compte.<br>
 Ce dernier est utilisé dans les calculs permettant de déterminer le pokémon le plus pertinent à incubé, en accord avec l'attribut de tri sélectionné.
 
 #### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
