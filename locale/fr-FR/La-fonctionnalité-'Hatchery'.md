@@ -34,6 +34,10 @@ Ce paramètre est toujours en cours de développement, il n'est pas configurable
 
 Ce paramètre permet de déterminer la region à considérer en priorité lors de l'ajout de pokémon à la couveuse.
 
+#### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following type'
+
+Ce paramètre permet de déterminer le type à considérer en priorité lors de l'ajout de pokémon à la couveuse.
+
 #### :large_blue_diamond: Le paramètre 'Regional attack debuff to consider'
 
 Ce paramètre permet de définir le malus régionnal à prendre en compte.<br>

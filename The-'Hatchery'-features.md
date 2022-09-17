@@ -34,6 +34,10 @@ This setting is still a work in progress, it's not configurable at the moment.
 
 This setting allows the player to choose a region to focus breeding on.
 
+#### :large_blue_diamond: The 'Prioritize pokémon from the following type' setting
+
+This setting allows the player to choose a type to focus breeding on.
+
 #### :large_blue_diamond: The 'Regional attack debuff to consider' setting
 
 This setting allows the player to set the regional debuff to consider.<br>
