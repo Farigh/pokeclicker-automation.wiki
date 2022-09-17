@@ -16,10 +16,10 @@ L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre pan
 
 #### :large_blue_diamond: Le paramètre 'Automatically use restore items'
 
-Activer ce paramètre consomera n'importe quel objet de restauration disponible, dès que l'énergie du joueur descend en dessous de dix.<br>
+Activer ce paramètre consommera n'importe quel objet de restauration disponible, dès que l'énergie du joueur descend en dessous de dix.<br>
 
 #### :large_blue_diamond: Le paramètre 'Only use restore items when a mining quest is active'
 
-Activer ce paramètre limitra la consomation d'objet de restauration.<br>
+Activer ce paramètre limitera la consommation d'objet de restauration.<br>
 Ces dernier ne seront utilisés que s'il y a au moins une quest impliquant le minage d'active.<br>
 Le fait qu'une telle quête ait été ajouté manuellement par le joueur, ou automatiquement par la fonctionnalité 'Focus on Quests' n'impacte pas ce comportement.
