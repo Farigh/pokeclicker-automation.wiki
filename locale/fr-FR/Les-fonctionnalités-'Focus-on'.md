@@ -13,8 +13,8 @@ Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/me
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 Les paramètres sont répartis en plusieurs onglets, en fonction de leur responsabilités.<br>
-L'onglet 'General' inclus les paramètres s'applicants à l'ensemble des objectifs.<br>
-L'onglet 'Quests' inclus les paramètres ne s'applicants qu'à l'objectif du même nom.
+L'onglet 'General' inclus les paramètres s'appliquant à l'ensemble des objectifs.<br>
+L'onglet 'Quests' inclus les paramètres ne s'appliquant qu'à l'objectif du même nom.
 
 #### :large_blue_diamond: Le paramètre Général 'Pokeball to use for catching'
 
