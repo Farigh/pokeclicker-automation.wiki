@@ -12,24 +12,39 @@ Activer cette fonctionnalité démarrera le comportement associé à l'objectif 
 Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
-#### :large_blue_diamond: Le paramètre 'Pokeball to use for catching'
+Les paramètres sont répartis en plusieurs onglets, en fonction de leur responsabilités.<br>
+L'onglet 'General' inclus les paramètres s'applicants à l'ensemble des objectifs.<br>
+L'onglet 'Quests' inclus les paramètres ne s'applicants qu'à l'objectif du même nom.
+
+#### :large_blue_diamond: Le paramètre Général 'Pokeball to use for catching'
 
 Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches impliquant la capture de pokémon.<br>
 Ce paramètre ne sera pas pris en compte pour les quêtes nécessitant une pokéball spécifique.
 
-#### :large_blue_diamond: Le paramètre 'Default value for caught pokémon pokéball'
+#### :large_blue_diamond: Le paramètre Général 'Default value for caught pokémon pokéball'
 
 Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches n'impliquant pas de capture de pokémon.<br>
 Ce paramètre sera également utilisé comme valeur de restauration lors de la désactivation de la fonctionnalité 'Focus on'.
 
-#### :large_blue_diamond: Le paramètre 'Optimize oak item loadout'
+#### :large_blue_diamond: Le paramètre Général 'Optimize oak item loadout'
 
 Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du professeur Chêne du joueur pour qu'ils bénéficient au mieux à la tâche en cours.
 
-#### :large_blue_diamond: Le paramètre 'Automatically buy and use _Petite recharge_'
+#### :large_blue_diamond: Le paramètre Général 'Automatically buy and use _Petite recharge_'
 
 Activer ce paramètre achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
 Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
+
+#### :large_blue_diamond: Les paramètres de quêtes 'Choose which quest should be performed, or skipped'
+
+!['Focus on' settings Quests tab](resx/features-focus-quests.png)
+
+Cet onglet liste l'ensemble des types de quête présents dans le jeu.<br>
+Il est possible de choisi quelle quête activer, et quelle quêtes ignorer.<br>
+Par défaut, toutes les quêtes sont activées.
+
+Si une quête est désactivée, elle ne sera pas automatisée, même si elle se trouve déjà dans la liste des quêtes actives.<br>
+Lorsque toutes les quêtes activées sont complétées, la liste des quêtes restantes sera automatiquement rafraîchie.
 
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 

@@ -12,24 +12,39 @@ Enabling this feature will automatically start the selected focus topic.
 The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
-#### :large_blue_diamond: The 'Pokeball to use for catching' setting
+Settings are divided into multiple tabs, based on their responsabilities.<br>
+The 'General' tab includes settings that are applied by every Focus topics.<br>
+The 'Quests' tab includes settings that only concerns the Quests topic.
+
+#### :large_blue_diamond: The 'Pokeball to use for catching' General setting
 
 This setting allows the player to choose which pokéball should be equipped when performing tasks that involves catching pokémon.<br>
 This setting will not be considered for quest requiring a specific pokéball.
 
-#### :large_blue_diamond: The 'Default value for caught pokémon pokéball' setting
+#### :large_blue_diamond: The 'Default value for caught pokémon pokéball' General setting
 
 This setting allows the player to choose which pokéball should be equipped when performing tasks that does not involves catching pokémon.<br>
 This setting will also be used to reset the value when turning the feature off.
 
-#### :large_blue_diamond: The 'Optimize oak item loadout' setting
+#### :large_blue_diamond: The 'Optimize oak item loadout' General setting
 
 Enabling this setting will automatically update the player's Oak items loadout to benefit the current task.
 
-#### :large_blue_diamond: The 'Automatically buy and use _Small Restore_' setting
+#### :large_blue_diamond: The 'Automatically buy and use _Small Restore_' General setting
 
 Enabling this setting will automatically buy and use small restore to refill the underground energy.<br>
 This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-topic) is enabled and an underground quest is active.
+
+#### :large_blue_diamond: The 'Choose which quest should be performed, or skipped' Quests settings
+
+!['Focus on' settings Quests tab](resx/features-focus-quests.png)
+
+This tab lists every possible quest types of the game.<br>
+The user can choose which one to enable and which one to skip.
+By default, every quests are enabled.
+
+If a quest is disabled, it will not be automated, even if it's already in the active list.<br>
+If every enabled quests are completed, the list will automatically be refreshed.
 
 ### :large_orange_diamond: The 'Focus on' topics
 
