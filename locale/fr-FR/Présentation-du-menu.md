@@ -18,7 +18,16 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
   - [La fonctionnalité 'Farming'](La-fonctionnalité-'Farming') (uniquement visible une fois la fonctionnalité en jeu débloquée)
   - [La fonctionnalité 'Auto Shop'](La-fonctionnalité-'Auto-Shop') (uniquement visible une fois le Poké Mart débloqué en jeu)
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades') (uniquement visible une fois la fonctionnalité en jeu débloquée)
-  - [Les options de notifications](#large_orange_diamond-Les-options-de-notifications)
+  - [Les options de notifications](#large_blue_diamond-Les-options-de-notifications)
+
+#### :large_blue_diamond: Les options de notifications
+
+Ce bouton permet d'activer/désactiver les notifications liées à l'automatisation.
+
+Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
+L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
+
+Les paramètres avancés permettent de configurer plus finement la désactivation de certaines notifications.
 
 #### :large_blue_diamond: Le panneau 'Trivia'
 
@@ -68,7 +77,7 @@ L'intégralité des rencontres sera déclenchée.<br>
 Les coffres et le boss seront ignorées tant que tout le donjon n'a pas été exploré.<br>
 Les coffres seront alors récupérés, juste avant d'aller affronter le boss.
 
-### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
+### :large_blue_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
 
 Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
@@ -80,12 +89,3 @@ Il y a deux paramètres disponibles :<br>
     L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss dès que la case de ce dernier sera révélée.
   - `Skip chests pickup`<br>
     Activer cette dernière ignorera tous les coffres révélés et s'attaquera directement au boss.
-
-### :large_orange_diamond: Les options de notifications
-
-Ce bouton permet d'activer/désactiver les notifications liées à l'automatisation.
-
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
-L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
-
-Les paramètres avancés permettent de configurer plus finement la désactivation de certaines notifications.
