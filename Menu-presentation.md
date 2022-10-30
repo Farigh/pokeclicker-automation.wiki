@@ -18,7 +18,7 @@ The 'Automation' panel is composed of the following features (click the links to
   - [The 'Farming' feature](The-'Farming'-feature) (only shown if the in-game feature is unlocked)
   - [The 'Auto Shop' feature](The-'Auto-Shop'-feature) (only shown if the in-game Poké Mart is unlocked)
   - [The 'Upgrades' features](The-'Upgrades'-features) (only shown if the in-game feature is unlocked)
-  - The automation notification (used to enable/disable automation in-game notifications)
+  - [The automation notification](#large_orange_diamond-The-automation-notification-setting)
 
 #### :large_blue_diamond: The 'Trivia' panel
 
@@ -80,3 +80,12 @@ There are two settings available:<br>
     This will pickup the chests (is not disabled) and fight the boss as soon as the boss tile is revealed.
   - `Skip chests pickup`<br>
     This will ignore any chests and fight the boss directly
+
+#### :large_blue_diamond: The automation notification setting
+
+This button can be used to enable/disable automation in-game notifications.
+
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
+Access to any other settings panel will be forbidden as long as another panel is open.
+
+The advanced settings can be used to enable/disable notifications of some modules independently.
