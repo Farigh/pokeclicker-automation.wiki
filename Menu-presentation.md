@@ -32,12 +32,17 @@ The advanced settings can be used to enable/disable notifications of some module
 #### :large_blue_diamond: The 'Trivia' panel
 
 The 'Trivia' panel presents the following information:
-  - The roaming routes (only shown if at least one roaming pokémon is present)<br>
-    Hovering the text will display a tooltip showing the currently roaming pokémons:<br>
+  - The roaming pokémons with a button to move to the corresponding route (only shown if at least one roaming pokémon is present)<br>
+    A caught status, similar to the one used by the game, is displayed.<br>
+    Hovering the text will display a tooltip showing the currently roaming pokémons and their caught status:<br>
     ![Roamers tooltip](resx/roamers-tooltips.png)
 
   - The possible evolution through stones (only shown if at least one pokémon can be caught this way)<br>
     You can click on a stone to open the corresponding item page directly
+
+  - The bulletin boards available quests (only shown if at least one quest available)<br>
+    Hovering the text will display a tooltip showing the currently available quest, and their location:<br>
+    ![Bulletin boards tooltip](resx/bulletin-board-tooltips.png)
 
   - The 'Go to' location:<br>
     Clicking the button will move the player to the selected location.<br>

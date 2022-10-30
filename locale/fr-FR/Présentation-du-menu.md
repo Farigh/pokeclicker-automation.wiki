@@ -32,13 +32,18 @@ Les paramètres avancés permettent de configurer plus finement la désactivatio
 #### :large_blue_diamond: Le panneau 'Trivia'
 
 Le panneau 'Trivia' présente les informations suivantes :
-  - 'Roamers' indique la route sur laquelle les pokémons errants ont le plus de chance d'apparaitre (n'est affiché que lorsqu'au moins un pokémon errant est présent)<br>
-    Passer la souris sur le texte quelques seconde affichera une bulle d'aide affichant quels sont les pokémons errants présents.<br>
+  - 'Roamers' indique que des pokémons errants sont présents, avec un bouton pour se rendre sur la route associée (n'est affiché que lorsqu'au moins un pokémon errant est présent)<br>
+    Un status de capture, similaire à celui utilisé par le jeu, est affiché.<br>
+    Passer la souris sur le texte quelques secondes affichera une bulle d'aide affichant quels sont les pokémons errants présents, ainsi que leut status de capture :<br>
     ![Exemple d'info-bulle](resx/roamers-tooltips.png)
 
   - 'Possible evolution' affiche la liste des pierres d'évolutions qui permettent de faire évoluer des pokémons possédés vers une forme non-possédée.<br>
     (n'est affiché que si au moins une pierre est concernée)<br>
     Il est possible de cliquer directement sur l'image de la pierre dans le menu pour être directement redirigé vers le menu associé.
+
+  - 'Quest available 📖' signifie que des panneau d'affichage proposent de nouvelles quêtes (n'est affiché que lorsqu'au moins une quête est disponible).<br>
+    Passer la souris sur le texte affichera une bulle d'aide détaillant les listes des panneaux ainsi que leur localisation :<br>
+    ![Exemple d'info-bulle](resx/bulletin-board-tooltips.png)
 
   - 'Go to' est un bouton qui permet de se déplacer directement à la position sélectionnée (via la liste déroulante).<br>
     La liste déroulante contient l'ensemble des destinations disponibles (et débloquées) sur la région actuelle.<br>
