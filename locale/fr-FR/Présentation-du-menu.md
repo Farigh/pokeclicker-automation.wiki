@@ -41,7 +41,7 @@ Le panneau 'Trivia' présente les informations suivantes :
     (n'est affiché que si au moins une pierre est concernée)<br>
     Il est possible de cliquer directement sur l'image de la pierre dans le menu pour être directement redirigé vers le menu associé.
 
-  - 'Quest available 📖' signifie que des panneau d'affichage proposent de nouvelles quêtes (n'est affiché que lorsqu'au moins une quête est disponible).<br>
+  - 'Quest available 📖' signifie que des panneaux d'affichage proposent de nouvelles quêtes (n'est affiché que lorsqu'au moins une quête est disponible).<br>
     Passer la souris sur le texte affichera une bulle d'aide détaillant les listes des panneaux ainsi que leur localisation :<br>
     ![Exemple d'info-bulle](resx/bulletin-board-tooltips.png)
 
