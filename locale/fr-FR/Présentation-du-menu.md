@@ -75,12 +75,17 @@ Activer le mode 'Stop on _pokeball colorée_' arrêtera automatiquement le lance
 Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture à l'arrêt sur shiny (et inversement).<br>
 ![Mode d'arrêt sur Shiny](resx/dungeon-fight-menu-stop-on-shiny.png)
 
-Pour completer le donjon, la stratégie suivante est utilisée:<br>
-![Explication de la stratégie de completion du donjon](resx/dungeon-strategy.png)
+#### :large_orange_diamond: Stratégie de complétion par défaut
 
-L'intégralité des rencontres sera déclenchée.<br>
-Les coffres et le boss seront ignorées tant que tout le donjon n'a pas été exploré.<br>
-Les coffres seront alors récupérés, juste avant d'aller affronter le boss.
+Pour completer le donjon, la stratégie suivante est utilisée, par défaut :<br>
+![Explication de la stratégie de complétion du donjon](resx/dungeon-strategy.png)
+
+#### :large_orange_diamond: Stratégie de complétion amélioré avec la lampe torche
+
+Après 200 complétion, le joueur débloque la lampe torche pour le donjon courant.<br>
+
+L'automatisation tire partie du champ de vision additionnel et se comporte plus intelligement :<br>
+![Explication de la stratégie de complétion du donjon avec une lampe torche](resx/dungeon-strategy-with-flashlight.gif)
 
 ### :large_blue_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
 
