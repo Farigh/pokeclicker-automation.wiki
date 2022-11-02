@@ -79,8 +79,7 @@ Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture 
 
 <details><summary>Cliquez pour afficher/masquer</summary>
 
-<br>
-Pour completer le donjon, la stratégie suivante est utilisée, par défaut :<br>
+<br>Pour completer le donjon, la stratégie suivante est utilisée, par défaut :<br>
 ![Explication de la stratégie de complétion du donjon](resx/dungeon-strategy-default.gif)<br>
 _(Chaque pose dans l'animation correspond à un combat inévitable)_
 
@@ -90,8 +89,7 @@ _(Chaque pose dans l'animation correspond à un combat inévitable)_
 
 <details><summary>Cliquez pour afficher/masquer</summary>
 
-<br>
-Après 200 complétion, le joueur débloque la lampe torche pour le donjon courant.<br>
+<br>Après 200 complétion, le joueur débloque la lampe torche pour le donjon courant.<br>
 
 L'automatisation tire partie du champ de vision additionnel et se comporte plus intelligemment :<br>
 ![Explication de la stratégie de complétion du donjon avec une lampe torche](resx/dungeon-strategy-with-flashlight.gif)<br>
