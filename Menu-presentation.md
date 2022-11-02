@@ -77,8 +77,9 @@ Clicking on the pokeball will toggle from normal to shiny pokémon:<br>
 
 #### :large_orange_diamond: Default completion strategy
 
-<details><summary>Click to expand</summary>
+<details><summary>Click to expand/collapse</summary>
 
+<br>
 While completing the dungeon, the following strategy will be used by default:<br>
 ![Dungeon strategy](resx/dungeon-strategy-default.gif)<br>
 _(Each pause in the animation correspond to an unskippable battle)_
@@ -87,8 +88,9 @@ _(Each pause in the animation correspond to an unskippable battle)_
 
 #### :large_orange_diamond: Flashlight enhanced completion strategy (more than 200 clears)
 
-<details><summary>Click to expand</summary>
+<details><summary>Click to expand/collapse</summary>
 
+<br>
 After 200 clears, the player unlocks the flashlight for the current dungeon.<br>
 
 The automation takes advantage of the additional field of view and behave in a smarter way:<br>
