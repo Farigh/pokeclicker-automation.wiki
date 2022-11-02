@@ -89,7 +89,7 @@ _(Chaque pose dans l'animation correspond à un combat inévitable)_
 
 <details><summary>Cliquez pour afficher/masquer</summary>
 
-<br>Après 200 complétion, le joueur débloque la lampe torche pour le donjon courant.<br>
+<br>Après 200 complétions, le joueur débloque la lampe torche pour le donjon courant.<br>
 
 L'automatisation tire partie du champ de vision additionnel et se comporte plus intelligemment :<br>
 ![Explication de la stratégie de complétion du donjon avec une lampe torche](resx/dungeon-strategy-with-flashlight.gif)<br>
