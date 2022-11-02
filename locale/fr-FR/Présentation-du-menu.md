@@ -84,8 +84,9 @@ Pour completer le donjon, la stratégie suivante est utilisée, par défaut :<br
 
 Après 200 complétion, le joueur débloque la lampe torche pour le donjon courant.<br>
 
-L'automatisation tire partie du champ de vision additionnel et se comporte plus intelligement :<br>
-![Explication de la stratégie de complétion du donjon avec une lampe torche](resx/dungeon-strategy-with-flashlight.gif)
+L'automatisation tire partie du champ de vision additionnel et se comporte plus intelligemment :<br>
+![Explication de la stratégie de complétion du donjon avec une lampe torche](resx/dungeon-strategy-with-flashlight.gif)<br>
+_(Chaque pose dans l'animation correspond à un combat inévitable)_
 
 ### :large_blue_diamond: Les paramètres avancés de la fonctionnalité 'Auto Fight'
 
@@ -95,7 +96,9 @@ L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre pan
 Ces paramètres influent sur la stratégie de complétion du donjon.<br>
 Il y a deux paramètres disponibles :<br>
 ![Dungeon fight menu](resx/dungeon-fight-menu-settings.png)
-  - `Complete as soon as the boss was found`<br>
+  - `Skip as many fights as possible`<br>
     L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss dès que la case de ce dernier sera révélée.
   - `Skip chests pickup`<br>
     Activer cette dernière ignorera tous les coffres révélés et s'attaquera directement au boss.
+  - `Skip the boss fight`<br>
+    Activer cette option entrainera une sortie du donjon, dès que les autres objectifs seront complétés, sans combattre le boss.
