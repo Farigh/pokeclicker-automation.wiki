@@ -78,7 +78,8 @@ Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture 
 #### :large_orange_diamond: Stratégie de complétion par défaut
 
 Pour completer le donjon, la stratégie suivante est utilisée, par défaut :<br>
-![Explication de la stratégie de complétion du donjon](resx/dungeon-strategy.png)
+![Explication de la stratégie de complétion du donjon](resx/dungeon-strategy.gif)<br>
+_(Chaque pose dans l'animation correspond à un combat inévitable)_
 
 #### :large_orange_diamond: Stratégie de complétion amélioré avec la lampe torche
 
