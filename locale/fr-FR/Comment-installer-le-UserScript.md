@@ -15,5 +15,10 @@ Si vous utiliser une extension navigateur, il est déjà configuré pour s’ex�
 Il est également conçu pour charger la dernière version disponible.<br>
 Si vous ne désirez pas qu'il prenne automatiquement la dernière version, vous pouvez définir en valeur de `releaseLabel` un tag ou un sha1 de commit de ce référentiel git, au lieu de master.
 
+#### :large_blue_diamond: Configurer le comportement par défaut
+
 Certaines fonctionnalités sont activées par défaut.<br>
 Ce comportement peut être modifié en changeant la valeur `var disableFeaturesByDefault = false;` en `var disableFeaturesByDefault = true;`, ce qui désactivera par défaut toutes les fonctionnalités.
+
+Certains paramètres de fonctionnalités sont également activés par défaut.<br>
+Ce comportement peut être modifié en changeant la valeur `var disableSettingsByDefault = false;` en `var disableSettingsByDefault = true;`, ce qui désactivera par défaut tous les paramètres des fonctionnalités.
