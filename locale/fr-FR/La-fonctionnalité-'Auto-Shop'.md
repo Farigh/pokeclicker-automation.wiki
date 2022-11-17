@@ -10,11 +10,19 @@ Activer cette fonctionnalité achètera automatiquement, toutes les 10s, les ite
 Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
-#### :large_blue_diamond: Le paramètre 'Stop buying if the player has less than \<number\> pokédollars'
+Les paramètres sont répartis en plusieurs onglets, en fonction du type d'objet à acheter :
+  - `Pokédollars` pour les objets achetable en boutique avec des pokédollars
+  - `Eggs` pour les différents oeufs
+  - `Farm tools` pour les outils de culture de baies
 
-La valeur définie dans ce champ éditable empêchera l'achat d'objets qui ferait passer le solde de pokédollars du joueur en dessous de ce seuil.
+:warning: Les différents onglets ne sont affichés que lorsqu'au moins un élément qui s'y rattache est achetable.<br>
+Il en va de même pour les objets en eux-même.
 
-#### :large_blue_diamond: Les paramètres 'Buy \<nombre\> \<objet\> until \<nombre\> at max \<nombre\> pokédollars'
+#### :large_blue_diamond: Le paramètre 'Stop buying if the player has less than \<number\> \<devise\>'
+
+La valeur définie dans ce champ éditable empêchera l'achat d'objets qui ferait passer le solde du joueur de la devise concernée en dessous de ce seuil.
+
+#### :large_blue_diamond: Les paramètres 'Buy \<nombre\> \<objet\> until \<nombre\> at max \<nombre\> \<devise\>'
 
 Pour chaque objet proposé dans le Poké Mart, l'utilisateur peut activer l'achat automatique via le switch présent en debut de ligne.
 
@@ -29,6 +37,9 @@ Un achat de 100 pokéballs sera automatiquement réalisé toutes les 10s, à moi
   - Le prix unitaire de base des pokéballs dépasse 1000 pokéballs
   - Le joueur n'ait pas assez pour acheter 100 pokéballs
   - Acheter 100 pokéballs ferait passer le solde du joueur en dessous de la valeur minimum définie.
+
+:warning: Certains objets ne voient jamais leur prix diminuer suite à une augmentation.<br>
+Dans ce cas, le champ `at max \<nombre\> \<devise\>` n'est pas présent.
 
 ##### :small_orange_diamond: La notion de 'max base price'
 

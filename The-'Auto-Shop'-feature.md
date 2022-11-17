@@ -10,11 +10,16 @@ Enabling this feature will automatically buy items every 10s according to the ad
 The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
-#### :large_blue_diamond: The 'Stop buying if the player has less than \<number\> pokédollars' setting
+Settings are split in multiple tabs, based on items' type:
+  - `Pokédollars` for items that can be bought using pokédollars
+  - `Eggs` for eggs
+  - `Farm tools` for berry farming tools
 
-The value set will prevent the script from buying anything that would bring the player's pokédollars under this value.
+#### :large_blue_diamond: The 'Stop buying if the player has less than \<number\> \<currency\>' setting
 
-#### :large_blue_diamond: The 'Buy \<number\> \<item\> until \<number\> at max \<number\> pokédollars' settings
+The value set will prevent the script from buying anything that would bring the player's balance for this currency under this value.
+
+#### :large_blue_diamond: The 'Buy \<number\> \<item\> until \<number\> at max \<number\> \<currency\>' settings
 
 For each item available in the Poké Mart, the player can enable the item purchase automation using the switch button.<br>
 
@@ -29,6 +34,9 @@ The automation will buy, every 10s, 100 pokéballs unless:
   - The pokéball base price is over 1000
   - The player does not have enough pokédollars to buy 100 pokéballs
   - Buying 100 pokéballs would bring the player's pokédollars balance under the set threshold.
+
+:warning: Some items never have their value decrease after an increase.<br>
+In those cas, the `at max \<number\> \<currency\>` field will not be displayed.
 
 ##### :small_orange_diamond: The max base price
 
