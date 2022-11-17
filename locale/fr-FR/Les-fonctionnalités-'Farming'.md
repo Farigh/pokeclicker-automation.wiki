@@ -8,7 +8,7 @@ Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du je
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
 
-Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Focus on unlocking plots and new berries'

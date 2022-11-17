@@ -24,7 +24,7 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
 
 Ce bouton permet d'activer/désactiver les notifications liées à l'automatisation.
 
-Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 Les paramètres avancés permettent de configurer plus finement la désactivation de certaines notifications.

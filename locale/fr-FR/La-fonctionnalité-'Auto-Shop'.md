@@ -7,7 +7,7 @@ Activer cette fonctionnalité achètera automatiquement, toutes les 10s, les ite
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Auto Shop'
 
-Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 Les paramètres sont répartis en plusieurs onglets, en fonction du type d'objet à acheter :

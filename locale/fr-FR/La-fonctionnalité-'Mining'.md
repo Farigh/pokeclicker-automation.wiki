@@ -11,7 +11,7 @@ La stratégie de minage suivante est utilisée :
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Mining'
 
-Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Automatically use restore items'
