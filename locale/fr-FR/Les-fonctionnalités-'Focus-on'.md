@@ -104,8 +104,6 @@ Leur bouton sera d'ailleurs grisé et leurs paramètres désactivés barrés :<b
 
 #### :large_blue_diamond: L'objectif 'Achievements'
 
-:information_source: Cet objectif est caché tant que le panneau `Achievement Tracker` de pokeclicker n'a pas été débloqué.
-
 Activer cet objectif sélectionnera et complétera automatiquement les trophées disponibles.<br>
 Cela peut être utile pour améliorer les pourcentages d'`Achievements Bonus` (qui influent sur l'attaque au clic, par exemple).
 

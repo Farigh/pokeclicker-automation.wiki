@@ -103,8 +103,6 @@ Their button will be greyed and the disabled setings will be crossed out:<br>
 
 #### :large_blue_diamond: The 'Achievements' topic
 
-:information_source: This topic is hidden until the pokeclicker `Achievement Tracker` panel is unlocked.
-
 Enabling this focus topic will automatically target and complete achievements.<br>
 This can be useful to increase the Achievements Bonus percentage (which improves the click attack, for example).
 
