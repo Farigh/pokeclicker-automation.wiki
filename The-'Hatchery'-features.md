@@ -50,6 +50,11 @@ This is used to determine the most efficient pokémon to breed according to the 
 Enabling this setting will not put shiny pokémons in the hatchery, unless there are no non-shiny pokémon left.<br>
 This can be a useful setting if you aim at unlocking new shinies.
 
+#### :large_blue_diamond: The 'Consider alternate forms last' setting
+
+Enabling this setting will not put alternale form pokémons in the hatchery, unless there are no non-alternate form pokémon left.<br>
+This can be a useful setting if you aim at unlocking shiny-based achievements, alternate form not being considered for those.
+
 #### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
 
 Enabling this setting will prioritize pokémon breeding to maximize the Pokérus spreading.<br>

@@ -7,8 +7,8 @@ Activer cette fonctionnalité achètera automatiquement, toutes les 10s, les ite
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Auto Shop'
 
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
-L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
+Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Stop buying if the player has less than \<number\> pokédollars'
 

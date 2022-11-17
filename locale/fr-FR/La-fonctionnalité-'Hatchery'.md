@@ -11,8 +11,8 @@ Cela permet également au joueur de placer lui-même des pokémons dans la file.
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Hatchery'
 
-Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/menu-settings-button.png).<br>
-L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
+Le panneau de paramètres avancés est accessible via le bouton ![flèché](resx/menu-settings-button.png).<br>
+L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 #### :large_blue_diamond: Le paramètre 'Hatch Fossils that can breed an uncaught pokémon'
 
@@ -29,12 +29,12 @@ Uniquement un seul œuf du même type sera utilisé simultanément, afin d'évit
 #### :large_blue_diamond: Le paramètre 'Sorting on attribute'
 
 Ce paramètre permet de modifier l'attribut sur lequel le tri est effectué.<br>
-Les même paramètres que ceux de l'application pokéclicker sont disponible.<br>
+Les mêmes paramètres que ceux de l'application pokéclicker sont disponible.<br>
 Cependant, le paramètre `Breeding efficiency` prend également en compte le malus régional, s'il est sélectionné via le paramètre dédié.
 
 #### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following region'
 
-Ce paramètre permet de déterminer la region à considérer en priorité lors de l'ajout de pokémon à la couveuse.
+Ce paramètre permet de déterminer la région à considérer en priorité lors de l'ajout de pokémon à la couveuse.
 
 #### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following type'
 
@@ -48,7 +48,12 @@ Ce dernier est utilisé dans les calculs permettant de déterminer le pokémon l
 #### :large_blue_diamond: Le paramètre 'Consider shiny pokemons last'
 
 Activer ce paramètre n'ajoutera pas de pokémons chromatiques à la couveuse, à moins qu'aucun pokémon non-chromatique ne soit disponible.<br>
-Ceci peut être utile si vous cherchez à completer votre pokédex de pokémons chromatiques.
+Ceci peut être utile si vous cherchez à compléter votre pokédex de pokémons chromatiques.
+
+#### :large_blue_diamond: Le paramètre 'Consider alternate forms last'
+
+Activer ce paramètre n'ajoutera pas de forme de pokémon alternatives à la couveuse, à moins qu'aucune forme non-alternative de pokémon ne soit disponible.<br>
+Ceci peut être utile si vous cherchez à compléter les trophées des pokémons chromatiques, les formes alternatives ne rentrant pas en compte pour ces derniers.
 
 #### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
 
