@@ -28,7 +28,9 @@ Only one egg of a given type will be used at once, to avoid wasting resources.
 
 #### :large_blue_diamond: The 'Sorting on attribute' setting
 
-This setting is still a work in progress, it's not configurable at the moment.
+This setting allows the player to choose the sorting attribute.<br>
+The same attribute as the pokéclicker app are available.<br>
+However, the `Breeding efficiency` one includes the regional debuff if set in the associated setting.
 
 #### :large_blue_diamond: The 'Prioritize pokémon from the following region' setting
 

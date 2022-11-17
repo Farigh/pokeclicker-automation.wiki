@@ -28,7 +28,9 @@ Uniquement un seul œuf du même type sera utilisé simultanément, afin d'évit
 
 #### :large_blue_diamond: Le paramètre 'Sorting on attribute'
 
-Ce paramètre est toujours en cours de développement, il n'est pas configurable pour le moment.
+Ce paramètre permet de modifier l'attibut sur lequel le tri est effectué.<br>
+Les même paramètres que ceux de l'application pokéclicker sont disponible.<br>
+Cependant, le paramètre `Breeding efficiency` prend également en compte le malus régional, s'il est séléctionné via le paramètre dédié.
 
 #### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following region'
 
