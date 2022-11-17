@@ -6,7 +6,7 @@ This page is about the following features of the 'Automation' panel:<br>
 Enabling this feature will automatically put pokémon at max level (100) to the hatchery.<br>
 The pokémon with the best breeding efficiency are added first.
 
-To avoid unnecessary pokémon attack reduction, the in-game hatechy queue feature is not used ny the automation.<br>
+To avoid unnecessary pokémon attack reduction, the in-game hatechy queue feature is not used by the automation.<br>
 This allows the player to add some pokémons manually into it. Those will be added to the hatchery first.
 
 ### :large_orange_diamond: The 'Hatchery' advanced settings
@@ -43,9 +43,9 @@ This setting allows the player to choose a type to focus breeding on.
 #### :large_blue_diamond: The 'Regional attack debuff to consider' setting
 
 This setting allows the player to set the regional debuff to consider.<br>
-This is used to determine the most efficient pokemon to breed according to the selected sorting attribute.
+This is used to determine the most efficient pokémon to breed according to the selected sorting attribute.
 
-#### :large_blue_diamond: The 'Consider shiny pokemons last' setting
+#### :large_blue_diamond: The 'Consider shiny pokémons last' setting
 
 Enabling this setting will not put shiny pokémons in the hatchery, unless there are no non-shiny pokémon left.<br>
 This can be a useful setting if you aim at unlocking new shinies.
