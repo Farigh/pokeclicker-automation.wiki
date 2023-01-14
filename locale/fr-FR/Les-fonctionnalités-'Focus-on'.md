@@ -9,7 +9,7 @@ Activer cette fonctionnalité démarrera le comportement associé à l'objectif 
 
 ### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
 
-Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![flèche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 Les paramètres sont répartis en plusieurs onglets, en fonction de leur responsabilités.<br>

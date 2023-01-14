@@ -24,7 +24,7 @@ Le panneau 'Automation' est composé des fonctionnalités suivantes (cliquez sur
 
 Ce bouton permet d'activer/désactiver les notifications liées à l'automatisation.
 
-Le panneau de paramètres avancés est accessible via le bouton ![fléche](resx/menu-settings-button.png).<br>
+Le panneau de paramètres avancés est accessible via le bouton ![flèche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
 Les paramètres avancés permettent de configurer plus finement la désactivation de certaines notifications.
@@ -34,7 +34,7 @@ Les paramètres avancés permettent de configurer plus finement la désactivatio
 Le panneau 'Trivia' présente les informations suivantes :
   - 'Roamers' indique que des pokémons errants sont présents, avec un bouton pour se rendre sur la route associée (n'est affiché que lorsqu'au moins un pokémon errant est présent)<br>
     Un status de capture, similaire à celui utilisé par le jeu, est affiché.<br>
-    Passer la souris sur le texte quelques secondes affichera une bulle d'aide affichant quels sont les pokémons errants présents, ainsi que leut status de capture :<br>
+    Passer la souris sur le texte quelques secondes affichera une bulle d'aide affichant quels sont les pokémons errants présents, ainsi que leur status de capture :<br>
     ![Exemple d'info-bulle](resx/roamers-tooltips.png)
 
   - 'Possible evolution' affiche la liste des pierres d'évolutions qui permettent de faire évoluer des pokémons possédés vers une forme non-possédée.<br>
@@ -110,7 +110,7 @@ Il y a quelques paramètres disponibles :<br>
     La pokéball qui était équipé avant le combat sera automatiquement restaurée après l'animation de capture du boss.<br>
     Si l'option `None` est choisi, la pokéball définie en jeu sera utilisée, aucun changement n'aura lieu.
   - `Skip as many fights as possible`<br>
-    L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss dès que la case de ce dernier sera révélée.
+    L'activer récupérera les coffres (sauf activation de l'autre option) et combattra le boss dès que la case de ce dernier sera révélée.
   - `Skip chests pickup`<br>
     Activer cette dernière ignorera tous les coffres révélés et s'attaquera directement au boss.
   - `Skip the boss fight`<br>

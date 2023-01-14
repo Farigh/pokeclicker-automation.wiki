@@ -55,7 +55,7 @@ The 'Trivia' panel presents the following information:
 This menu ony has one panel:<br>
 ![Gym fight menu](resx/gym-fight-menu.png)
 
-This panel will only be shown if the player is currently in a town location that has at least one gym ulocked.<br>
+This panel will only be shown if the player is currently in a town location that has at least one gym unlocked.<br>
 In case of multiple available gyms (the league for example), the drop-down list can be used to choose the contestant to fight.
 
 Turning on the 'AutoFight' feature will automatically enter the gym.<br>
@@ -106,7 +106,7 @@ Those settings changes the dungeon completion strategy.<br>
 There are a few settings available:<br>
 ![Dungeon fight advanced settings](resx/dungeon-fight-menu-settings.png)<br><br>
   - `Pokéball to equip for the boss`<br>
-    This will equipe the selected pokéball right before entering the boss fight.<br>
+    This will equip the selected pokéball right before entering the boss fight.<br>
     The previously equipped pokéball will automatically be restored after the boss catch animation.<br>
     If `None` is selected, the in-game user-defined pokéball will be used, no switch will be performed.
   - `Skip as many fights as possible`<br>
