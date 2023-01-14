@@ -103,8 +103,12 @@ Le panneau de paramètres avancés est accessible via le bouton ![arrow](resx/me
 L'accès aux autres panneaux de paramètres sera impossible tant qu'un autre panneau est ouvert.
 
 Ces paramètres influent sur la stratégie de complétion du donjon.<br>
-Il y a deux paramètres disponibles :<br>
-![Dungeon fight menu](resx/dungeon-fight-menu-settings.png)
+Il y a quelques paramètres disponibles :<br>
+![Dungeon fight menu](resx/dungeon-fight-menu-settings.png)<br><br>
+  - `Pokéball to equip for the boss`<br>
+    Cette liste déroulante permet de choisir la pokéball à équiper avant de démarrer la bataille contre le boss du donjon.<br>
+    La pokéball qui était équipé avant le combat sera automatiquement restaurée après l'animation de capture du boss.<br>
+    Si l'option `None` est choisi, la pokéball définie en jeu sera utilisée, aucun changement n'aura lieu.
   - `Skip as many fights as possible`<br>
     L'activer récupérera les coffres (sauf activation de l'autre option) et combattera le boss dès que la case de ce dernier sera révélée.
   - `Skip chests pickup`<br>

@@ -103,8 +103,12 @@ The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-s
 Access to any other settings panel will be forbidden as long as another panel is open.
 
 Those settings changes the dungeon completion strategy.<br>
-There are two settings available:<br>
-![Dungeon fight advanced settings](resx/dungeon-fight-menu-settings.png)
+There are a few settings available:<br>
+![Dungeon fight advanced settings](resx/dungeon-fight-menu-settings.png)<br><br>
+  - `Pokéball to equip for the boss`<br>
+    This will equipe the selected pokéball right before entering the boss fight.<br>
+    The previously equipped pokéball will automatically be restored after the boss catch animation.<br>
+    If `None` is selected, the in-game user-defined pokéball will be used, no switch will be performed.
   - `Skip as many fights as possible`<br>
     This will pickup the chests (if not disabled) and fight the boss as soon as the boss tile is revealed, avoiding any encounter that can be ignored.
   - `Skip chests pickup`<br>
