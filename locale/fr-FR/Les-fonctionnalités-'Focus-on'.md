@@ -67,7 +67,7 @@ En effet, les arènes donnent bien plus d'argent que les routes.
 
 Activer cet objectif déplacera automatiquement le joueur sur la meilleure route disponible pour engranger des Dungeon tokens.
 
-Des Ultraballs seront automatiquement sélectionnées pour attraper des pokémons déjà capturés.<br>
+Les pokéballs définie via l'option `Pokeball to use for catching` seront automatiquement sélectionnées pour attraper des pokémons déjà capturés.<br>
 Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
 Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
 
@@ -116,6 +116,14 @@ Ils sont priorisé par région (la plus basse en premier), puis dans cet ordre :
   - Route kill
   - Gym clear
   - Dungeon clear
+
+#### :large_blue_diamond: L'objectif 'Pokérus cure'
+
+Activer cet objectif déplacera automatiquement le joueur sur une route présentant des pokémons contagieux.
+
+Les pokéballs définie via l'option `Pokeball to use for catching` seront automatiquement sélectionnées pour attraper des pokémons déjà capturés contagieux.<br>
+Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
+Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
 
 #### :large_blue_diamond: Les objectifs '\<Type\> Gems'
 
