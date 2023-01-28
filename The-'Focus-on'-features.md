@@ -68,7 +68,7 @@ Enabling this focus topic will automatically move the player to the available ro
 
 The selected `Pokeball to use for catching` will automatically be selected to catch already caught pokémons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
-If the player does not have enough money to buy Ultraballs, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
+If the player does not have enough money to buy some, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
 
 #### :large_blue_diamond: The 'Quests' topic
 
@@ -123,7 +123,7 @@ A infected pokémon becomes cured past 50 EVs.
 
 The selected `Pokeball to use for catching` will automatically be selected to catch already caught contagious pokémons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
-If the player does not have enough money to buy Ultraballs, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
+If the player does not have enough money to buy some, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
 
 #### :large_blue_diamond: The '\<Type\> Gems' topics
 
