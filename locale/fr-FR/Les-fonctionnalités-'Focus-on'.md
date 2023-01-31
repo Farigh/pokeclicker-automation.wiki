@@ -37,7 +37,7 @@ Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjecti
 
 #### :large_blue_diamond: Les paramètres de quêtes 'Choose which quest should be performed, or skipped'
 
-!['Focus on' settings Quests tab](resx/features-focus-quests.png)
+![Onglet de paramètres 'Focus on' Quests](resx/features-focus-quests.png)
 
 Cet onglet liste l'ensemble des types de quête présents dans le jeu.<br>
 Il est possible de choisi quelle quête activer, et quelle quêtes ignorer.<br>
@@ -45,6 +45,15 @@ Par défaut, toutes les quêtes sont activées.
 
 Si une quête est désactivée, elle ne sera pas automatisée, même si elle se trouve déjà dans la liste des quêtes actives.<br>
 Lorsque toutes les quêtes activées sont complétées, la liste des quêtes restantes sera automatiquement rafraîchie.
+
+#### :large_blue_diamond: Les paramètres de trophées
+
+!['Onglet de paramètres 'Focus on' Achievements](resx/features-focus-achievements.png)
+
+Cet onglet liste l'ensemble des paramètres liés à l'objectif `Achievements`.<br>
+
+Activer l'option `Complete Magikarp Jump achievements last` dépriorisera la région Magikarp Jump.<br>
+Les trophées liés à cette région seront alors complétés en dernier.
 
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 

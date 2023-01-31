@@ -46,6 +46,15 @@ By default, every quests are enabled.
 If a quest is disabled, it will not be automated, even if it's already in the active list.<br>
 If every enabled quests are completed, the list will automatically be refreshed.
 
+#### :large_blue_diamond: The 'Achievements' settings
+
+!['Focus on' settings Achievements tab](resx/features-focus-achievements.png)
+
+This tab lists settings tied to the Achievements focus topic.<br>
+
+Toggling the `Complete Magikarp Jump achievements last` setting will deprioritize the Magikarp Jump region.<br>
+Achievements from this region will be completed last.
+
 ### :large_orange_diamond: The 'Focus on' topics
 
 This functionality regroups multiple topics:<br>
