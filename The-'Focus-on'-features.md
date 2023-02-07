@@ -14,7 +14,7 @@ Access to any other settings panel will be forbidden as long as another panel is
 
 Settings are divided into multiple tabs, based on their responsabilities.<br>
 The 'General' tab includes settings that are applied by every Focus topics.<br>
-The 'Quests' tab includes settings that only concerns the Quests topic.
+The other tabs includes settings that only concerns their corresponding topic.
 
 #### :large_blue_diamond: The 'Pokeball to use for catching' General setting
 
