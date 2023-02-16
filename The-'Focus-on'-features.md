@@ -55,6 +55,15 @@ This tab lists settings tied to the Achievements focus topic.<br>
 Toggling the `Complete Magikarp Jump achievements last` setting will deprioritize the Magikarp Jump region.<br>
 Achievements from this region will be completed last.
 
+#### :large_blue_diamond: The 'Pokérus Cure' settings
+
+!['Focus on' settings Pokérus Cure tab](resx/features-focus-pokerus-cure.png)
+
+This tab lists settings tied to the Pokérus Cure focus topic.<br>
+
+Toggling the `Use Beastballs to catch UltraBeast pokémons` setting will allow the automation to use Beastballs to catch UltraBeast pokémons.<br>
+If you disable this feature or don't have any Beastballs, the focus will ignore UltraBeast pokémons.
+
 ### :large_orange_diamond: The 'Focus on' topics
 
 This functionality regroups multiple topics:<br>

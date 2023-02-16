@@ -55,6 +55,15 @@ Cet onglet liste l'ensemble des paramètres liés à l'objectif `Achievements`.<
 Activer l'option `Complete Magikarp Jump achievements last` dépriorisera la région Magikarp Jump.<br>
 Les trophées liés à cette région seront alors complétés en dernier.
 
+#### :large_blue_diamond: Les paramètres de guérison du Pokérus
+
+!['Onglet de paramètres 'Focus on' Pokérus Cure](resx/features-focus-pokerus-cure.png)
+
+Cet onglet liste l'ensemble des paramètres liés à l'objectif `Pokérus Cure`.<br>
+
+Activer l'option `Use Beastballs to catch UltraBeast pokémons` permettra à l'automatisation d'utiliser des Beastballs pour capturer des pokémons Ultra-Chimère.<br>
+Si vous désactivez l'option, ou que vous ne possédez pas de Beastballs, l'automatisation ignorera simplement ce type de pokémon.
+
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 
 Cette fonctionnalité regroupe de multiple objectifs possibles :<br>
