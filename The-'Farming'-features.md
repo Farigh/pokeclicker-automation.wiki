@@ -33,7 +33,7 @@ It will also remove any item that would cause unwanted mutation in some setups.
 
 #### :large_blue_diamond: The 'Harvest berries as late as possible' setting
 
-By défaut, the automation harvests berries as soon as they ripe.<br>
+By default, the automation harvests berries as soon as they ripe.<br>
 Enabling this setting will harvest them right before they die.<br>
 This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
 

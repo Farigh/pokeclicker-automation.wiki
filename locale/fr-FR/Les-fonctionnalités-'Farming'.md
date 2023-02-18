@@ -39,5 +39,5 @@ Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new 
 
 #### :large_blue_diamond: Le paramètre 'Berry to farm'
 
-Cette liste déroulante permet de selectionner quelle baie doit être cultivée.<br>
+Cette liste déroulante permet de sélectionner quelle baie doit être cultivée.<br>
 Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
