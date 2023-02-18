@@ -30,3 +30,14 @@ The following berries unlock are automated:
 
 Enabling this setting will automatically update the player's Oak items loadout if a berry unlock requires a specific item to be equipped.<br>
 It will also remove any item that would cause unwanted mutation in some setups.
+
+#### :large_blue_diamond: The 'Harvest berries as late as possible' setting
+
+By défaut, the automation harvests berries as soon as they ripe.<br>
+Enabling this setting will harvest them right before they die.<br>
+This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
+
+#### :large_blue_diamond: The 'Berry to farm' setting
+
+This drop-down list allows you to choose which berry must be harvested.<br>
+This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.

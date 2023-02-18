@@ -30,3 +30,14 @@ Le déblocage des baies suivantes est géré :
 
 Activer ce paramètre mettra automatiquement à jour les objets du professeur Chêne équipés si le déverrouillage d'une baie requière un objet en particulier.<br>
 De même, si un objet équipé est susceptible de causer des mutations non-désirées, il sera automatiquement déséquipé.
+
+#### :large_blue_diamond: Le paramètre 'Harvest berries as late as possible'
+
+Par défaut, l'automatisation récolte les baies dès qu'elles arrivent à maturité.<br>
+Activer ce paramètre permet de les récolter juste avant qu'elles ne périssent.<br>
+Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
+
+#### :large_blue_diamond: Le paramètre 'Berry to farm'
+
+Cette liste déroulante permet de selectionner quelle baie doit être cultivée.<br>
+Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
