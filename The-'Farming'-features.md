@@ -26,7 +26,7 @@ The following berries unlock are automated:
   - All Gen 5 berries
   - The Enigma berry (requires a linked discord account)
 
-#### :large_blue_diamond: The 'Optimize oak item loadout' setting
+#### :large_blue_diamond: The 'Update oak item loadout when needed' setting
 
 Enabling this setting will automatically update the player's Oak items loadout if a berry unlock requires a specific item to be equipped.<br>
 It will also remove any item that would cause unwanted mutation in some setups.
@@ -36,6 +36,11 @@ It will also remove any item that would cause unwanted mutation in some setups.
 By default, the automation harvests berries as soon as they ripe.<br>
 Enabling this setting will harvest them right before they die.<br>
 This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
+
+#### :large_blue_diamond: The 'Apply rich mulch before harvesting' setting
+
+Enabling this setting will apply rich mulch to the plot right before harvesting the berry.<br>
+Mulch will only be applied if the player has some in stock and the plot does not already have some mulch applied.
 
 #### :large_blue_diamond: The 'Berry to farm' setting
 
