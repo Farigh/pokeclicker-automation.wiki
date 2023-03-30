@@ -15,6 +15,9 @@ Settings are split in multiple tabs, based on items' type:
   - `Eggs` for eggs
   - `Farm tools` for berry farming tools
 
+:information_source: The tabs are only displayed when at least one of their item is avaible for purchase.<br>
+Same goes for the items.
+
 #### :large_blue_diamond: The 'Stop buying if the player has less than \<number\> \<currency\>' setting
 
 The value set will prevent the script from buying anything that would bring the player's balance for this currency under this value.
@@ -35,7 +38,7 @@ The automation will buy, every 10s, 100 pokéballs unless:
   - The player does not have enough pokédollars to buy 100 pokéballs
   - Buying 100 pokéballs would bring the player's pokédollars balance under the set threshold.
 
-:warning: Some items never have their value decrease after an increase.<br>
+:information_source: Some items never have their value decrease after an increase.<br>
 In those cas, the `at max \<number\> \<currency\>` field will not be displayed.
 
 ##### :small_orange_diamond: The max base price

@@ -60,3 +60,14 @@ This can be a useful setting if you aim at unlocking shiny-based achievements, a
 Enabling this setting will prioritize pokémon breeding to maximize the Pokérus spreading.<br>
 Other settings will still be used, however Pokérus-free pokémons will be chosen first, based on the currently contagious breeding pokémons.
 If no contagious pokémon is breeding, the automation will breed a new one.
+
+#### :large_blue_diamond: The 'Focus on mega evolution requirements unlock' setting
+
+Enabling this setting will prioritize pokémon that need to reach a set amount of attack before being able to mega-evolve.
+
+#### :large_blue_diamond: The 'Don't consider already unlocked mega evolutions' setting
+
+:information_source: This setting is only shown when the 'Real evolution' challenge is enabled.
+
+In real evolution mode, base pokémon looses their stats when evolving.<br>
+In order to facilitate mego-evolution unlock, enabling this setting will keep the automation from selecting a base pokémon that already have its mega-evolution unlocked, while the [](#large_blue_diamond-the-don-t-consider-already-unlocked-mega-evolutions-setting) setting is enabled.

@@ -15,7 +15,7 @@ Les paramètres sont répartis en plusieurs onglets, en fonction du type d'objet
   - `Eggs` pour les différents oeufs
   - `Farm tools` pour les outils de culture de baies
 
-:warning: Les différents onglets ne sont affichés que lorsqu'au moins un élément qui s'y rattache est achetable.<br>
+:information_source: Les différents onglets ne sont affichés que lorsqu'au moins un élément qui s'y rattache est achetable.<br>
 Il en va de même pour les objets en eux-même.
 
 #### :large_blue_diamond: Le paramètre 'Stop buying if the player has less than \<number\> \<devise\>'
@@ -38,7 +38,7 @@ Un achat de 100 pokéballs sera automatiquement réalisé toutes les 10s, à moi
   - Le joueur n'ait pas assez pour acheter 100 pokéballs
   - Acheter 100 pokéballs ferait passer le solde du joueur en dessous de la valeur minimum définie.
 
-:warning: Certains objets ne voient jamais leur prix diminuer suite à une augmentation.<br>
+:information_source: Certains objets ne voient jamais leur prix diminuer suite à une augmentation.<br>
 Dans ce cas, le champ `at max \<nombre\> \<devise\>` n'est pas présent.
 
 ##### :small_orange_diamond: La notion de 'max base price'

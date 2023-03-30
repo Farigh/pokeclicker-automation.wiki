@@ -55,8 +55,19 @@ Ceci peut être utile si vous cherchez à compléter votre pokédex de pokémons
 Activer ce paramètre n'ajoutera pas de forme de pokémon alternatives à la couveuse, à moins qu'aucune forme non-alternative de pokémon ne soit disponible.<br>
 Ceci peut être utile si vous cherchez à compléter les trophées des pokémons chromatiques, les formes alternatives ne rentrant pas en compte pour ces derniers.
 
-#### :large_blue_diamond: The 'Focus on spreading the Pokérus' setting
+#### :large_blue_diamond: Le paramètre 'Focus on spreading the Pokérus'
 
 Activer ce paramètre ajoutera en priorité des pokémons permettant de maximiser la contagion de nouveaux pokémons avec le Pokérus.<br>
 Les autres paramètres seront toujours pris en compte, cependant, les pokémons sains seront choisis en priorité, et par rapport aux pokémons contagieux déjà présents dans la couveuse.
 Si aucun pokémon contagieux n'est présent, l'automatisation en ajoutera un nouveau.
+
+#### :large_blue_diamond: Le paramètre 'Focus on mega evolution requirements unlock'
+
+Activer ce paramètre ajoutera en priorité des pokémons nécessitant d'atteindre un certain montant d'attaque pour pouvoir accéder à une méga-évolution.
+
+#### :large_blue_diamond: Le paramètre 'Don't consider already unlocked mega evolutions'
+
+:information_source: Ce paramètre n'est présent que lorsque le challenge 'évolution réelles' est activé.
+
+En mode évolution réelle, les pokémons de base perdent leur stats lorsqu'ils évoluent.<br>
+Afin de faciliter le déblocages des méga-évolutions, activer ce paramètre empèchera l'automatisation de sélectionner un pokémon de base dont la méga-évolution est déjà disponible, lorsque le paramètre [](#large_blue_diamond-le-paramètre-don-t-consider-already-unlocked-mega-evolutions) est activé.
