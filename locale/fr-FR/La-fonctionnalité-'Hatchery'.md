@@ -70,4 +70,4 @@ Activer ce paramètre ajoutera en priorité des pokémons nécessitant d'atteind
 :information_source: Ce paramètre n'est présent que lorsque le challenge 'évolution réelles' est activé.
 
 En mode évolution réelle, les pokémons de base perdent leur stats lorsqu'ils évoluent.<br>
-Afin de faciliter le déblocages des méga-évolutions, activer ce paramètre empêchera l'automatisation de sélectionner un pokémon de base dont la méga-évolution est déjà disponible, lorsque le paramètre [Focus on mega evolution requirements unlock](#large_blue_diamond-le-paramètre-don-t-consider-already-unlocked-mega-evolutions) est activé.
+Afin de faciliter le déblocages des méga-évolutions, activer ce paramètre empêchera l'automatisation de sélectionner un pokémon de base dont la méga-évolution est déjà disponible, lorsque le paramètre [Focus on mega evolution requirements unlock](#large_blue_diamond-le-paramètre-focus-on-mega-evolution-requirements-unlock) est activé.

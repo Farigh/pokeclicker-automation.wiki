@@ -70,4 +70,4 @@ Enabling this setting will prioritize pokémon that need to reach a set amount o
 :information_source: This setting is only shown when the 'Real evolution' challenge is enabled.
 
 In real evolution mode, base pokémon looses their stats when evolving.<br>
-In order to facilitate mego-evolution unlock, enabling this setting will keep the automation from selecting a base pokémon that already have its mega-evolution unlocked, while the [Focus on mega evolution requirements unlock](#large_blue_diamond-the-don-t-consider-already-unlocked-mega-evolutions-setting) setting is enabled.
+In order to facilitate mego-evolution unlock, enabling this setting will keep the automation from selecting a base pokémon that already have its mega-evolution unlocked, while the [Focus on mega evolution requirements unlock](#large_blue_diamond-the-focus-on-mega-evolution-requirements-unlock-setting) setting is enabled.
