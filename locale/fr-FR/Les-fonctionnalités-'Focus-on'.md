@@ -25,11 +25,6 @@ Ce paramètre ne sera pas pris en compte pour les quêtes nécessitant une poké
 
 Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du professeur Chêne du joueur pour qu'ils bénéficient au mieux à la tâche en cours.
 
-#### :large_blue_diamond: Le paramètre Général 'Automatically buy and use _Petite recharge_'
-
-Activer ce paramètre achètera et utilisera automatiquement des petites recharges pour restaurer l'énergie de la mine.<br>
-Ceci ne sera fait que lorsque l'[objectif 'Quests'](#large_blue_diamond-lobjectif-quests) est activé et qu'une quête active concerne cette fonctionnalité.
-
 #### :large_blue_diamond: Les paramètres de quêtes 'Choose which quest should be performed, or skipped'
 
 ![Onglet de paramètres 'Focus on' Quests](resx/features-focus-quests.png)

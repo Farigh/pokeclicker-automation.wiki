@@ -12,7 +12,7 @@ Enabling this feature will automatically start the selected focus topic.
 The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
-Settings are divided into multiple tabs, based on their responsabilities.<br>
+Settings are divided into multiple tabs, based on their responsibilities.<br>
 The 'General' tab includes settings that are applied by every Focus topics.<br>
 The other tabs includes settings that only concerns their corresponding topic.
 
@@ -24,11 +24,6 @@ This setting will not be considered for quest requiring a specific pokéball.
 #### :large_blue_diamond: The 'Optimize oak item loadout' General setting
 
 Enabling this setting will automatically update the player's Oak items loadout to benefit the current task.
-
-#### :large_blue_diamond: The 'Automatically buy and use _Small Restore_' General setting
-
-Enabling this setting will automatically buy and use small restore to refill the underground energy.<br>
-This will only be used if the ['Quests' topic](#large_blue_diamond-the-quests-topic) is enabled and an underground quest is active.
 
 #### :large_blue_diamond: The 'Choose which quest should be performed, or skipped' Quests settings
 
