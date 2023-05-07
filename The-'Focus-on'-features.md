@@ -21,11 +21,6 @@ The other tabs includes settings that only concerns their corresponding topic.
 This setting allows the player to choose which pokéball should be equipped when performing tasks that involves catching pokémon.<br>
 This setting will not be considered for quest requiring a specific pokéball.
 
-#### :large_blue_diamond: The 'Default value for caught pokémon pokéball' General setting
-
-This setting allows the player to choose which pokéball should be equipped when performing tasks that does not involves catching pokémon.<br>
-This setting will also be used to reset the value when turning the feature off.
-
 #### :large_blue_diamond: The 'Optimize oak item loadout' General setting
 
 Enabling this setting will automatically update the player's Oak items loadout to benefit the current task.
@@ -63,6 +58,9 @@ This tab lists settings tied to the Pokérus Cure focus topic.<br>
 
 Toggling the `Use Beastballs to catch UltraBeast pokémons` setting will allow the automation to use Beastballs to catch UltraBeast pokémons.<br>
 If you disable this feature or don't have any Beastballs, the focus will ignore UltraBeast pokémons.
+
+Toggling the `Skip Alternate form pokémons` setting will skip any Contagious pokémon alternate form.<br>
+For instance, Bulbasaur will be caught but its clone alternate form will be ignored.
 
 ### :large_orange_diamond: The 'Focus on' topics
 

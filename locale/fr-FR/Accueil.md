@@ -7,7 +7,7 @@ Pokeclicker-automation à pour but d'automatiser les tâches récurrentes qui pe
 Cette collection de scripts n'a pas pour but de tricher.<br>
 Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
 
-**Dernière version de pokeclicker compatible connue :** 0.10.10
+**Dernière version de pokeclicker compatible connue :** 0.10.11
 
 ### Sommaire
 

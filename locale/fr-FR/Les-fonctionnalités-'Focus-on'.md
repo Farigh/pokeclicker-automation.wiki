@@ -21,11 +21,6 @@ Les autres onglets incluent les paramètres ne s'appliquant qu'à l'objectif du 
 Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches impliquant la capture de pokémon.<br>
 Ce paramètre ne sera pas pris en compte pour les quêtes nécessitant une pokéball spécifique.
 
-#### :large_blue_diamond: Le paramètre Général 'Default value for caught pokémon pokéball'
-
-Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches n'impliquant pas de capture de pokémon.<br>
-Ce paramètre sera également utilisé comme valeur de restauration lors de la désactivation de la fonctionnalité 'Focus on'.
-
 #### :large_blue_diamond: Le paramètre Général 'Optimize oak item loadout'
 
 Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du professeur Chêne du joueur pour qu'ils bénéficient au mieux à la tâche en cours.
@@ -63,6 +58,9 @@ Cet onglet liste l'ensemble des paramètres liés à l'objectif `Pokérus Cure`.
 
 Activer l'option `Use Beastballs to catch UltraBeast pokémons` permettra à l'automatisation d'utiliser des Beastballs pour capturer des pokémons Ultra-Chimère.<br>
 Si vous désactivez l'option, ou que vous ne possédez pas de Beastballs, l'automatisation ignorera simplement ce type de pokémon.
+
+Activer l'option `Skip Alternate form pokémons` ne considérera que les formes standards des pokémons et ignorera leur forme alternatives.<br>
+Par exemple, Bulbizarre sera capturée, mais sa forme clone sera ignorée.
 
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 
