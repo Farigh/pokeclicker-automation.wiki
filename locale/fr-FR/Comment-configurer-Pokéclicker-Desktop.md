@@ -2,12 +2,9 @@
 
 Le UserScript ne fonctionne pas dans l'application officielle [Pokéclicker-Desktop](https://github.com/RedSparr0w/Pokeclicker-desktop).
 
-Cependant, une version modifiée du fichier `app.asar` et des installeurs ont été repackagées pour le permettre.
+Une version repackagée de l'application permet l'usage facilité de scripts.
 
-Ces versions prennent toujours la dernière version disponible de la suite de scripts.<br>
-Les mises à jour s'effectuent au demarrage de l'application, s'il y en a.
-
-#### :large_blue_diamond: Utiliser un installeur
+#### :large_blue_diamond: Télécharger l'installeur de la version avec support des scripts de l'app
 
 Les installeurs sont disponibles [sur cette page](https://github.com/Farigh/pokeclicker-automation-desktop/releases/).<br>
 Il existe les versions suivantes :
@@ -16,14 +13,10 @@ Il existe les versions suivantes :
   - Paquet Linux x86 64bit pour Debian (amd64.deb) et RedHat (x86_64.rpm)
   - Paquet Linux arm 64bit pour Debian (arm64.deb) et RedHat (aarch64.rpm)
 
-#### :large_blue_diamond: Installer le fichier `app.asar` dans l'application d'origine
-
-Pour installer pokeclicker-automation dans Pokéclicker-Desktop, procéder comme ceci :
-  - Télécharger la version modifier du fichier [app.asar](https://github.com/Farigh/pokeclicker-automation-desktop/releases/latest/download/app.asar)
-  - Remplacer le fichier `app.asar` dans le dossier d'installation `resources` de l'application Pokéclicker-Desktop par la version modifiée.
-  - Démarrer Pokéclicker-Desktop
-
 Le menu de pokeclicker-automation devrait apparaitre automatiquement :
 ![Pokeclicker-automation running in the desktop app](resx/desktop-version.png)
 
-Note: Ceci n'a été testé que sur la v1.1.0 de Pokéclicker-Desktop pour Windows-x64.
+Ces applications prennent toujours la dernière version disponible de la suite de scripts.<br>
+Les mises à jour s'effectuent au demarrage de l'application, s'il y en a.
+
+Note: Ceci n'a été testé que sur la version pour Windows-x64.
