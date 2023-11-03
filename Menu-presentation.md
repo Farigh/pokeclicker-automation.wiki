@@ -72,8 +72,8 @@ Turning on the 'AutoFight' feature will automatically enter and complete the dun
 If you want an auto click-attack feature, use the one from the Automation panel.
 
 Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokémon in this dungeon are caught.<br>
-Clicking on the pokeball will toggle from normal to shiny pokémon:<br>
-![Stop on Shiny caught enabled](resx/dungeon-fight-menu-stop-on-shiny.png)
+Clicking on the pokeball will switch from normal to shiny to shadow to shadow shiny pokémon:<br>
+![Stop on states](resx/dungeon-fight-menu-stop-on-states.png)
 
 #### :large_orange_diamond: Default completion strategy
 

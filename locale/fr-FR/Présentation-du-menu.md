@@ -72,8 +72,8 @@ Activer le mode 'AutoFight' lancera automatiquement le donjon et le mènera à b
 Si vous désirez activer l'attaque au clic automatique, il faudra utiliser l'option présente dans le menu Automation.
 
 Activer le mode 'Stop on _pokeball colorée_' arrêtera automatiquement le lancement de donjon lorsque tous les pokémons de ce dernier auront été attrapés.<br>
-Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture à l'arrêt sur shiny (et inversement).<br>
-![Mode d'arrêt sur Shiny](resx/dungeon-fight-menu-stop-on-shiny.png)
+Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture à l'arrêt sur chromatique puis sur obscur et enfin sur chromatique obscur.<br>
+![Modes d'arrêt](resx/dungeon-fight-menu-stop-on-states.png)
 
 #### :large_orange_diamond: Stratégie de complétion par défaut
 
