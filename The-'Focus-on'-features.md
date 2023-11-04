@@ -129,6 +129,8 @@ They are prioritized by region (earlier region first), then following this order
 
 #### :large_blue_diamond: The 'Pokérus cure' topic
 
+:information_source: This topic is hidden until the pokeclicker feature is unlocked.
+
 Enabling this focus topic will automatically move to routes or dungeons where infected pokémons can be caught.
 An infected pokémon becomes cured past 50 EVs.
 
@@ -138,6 +140,8 @@ If the player does not have enough money to buy some, the automation will fallba
 The same goes for Dungeon Tokens when needed.
 
 #### :large_blue_diamond: The 'Shadow purify' topic
+
+:information_source: This topic is hidden until the pokeclicker feature is unlocked.
 
 Enabling this focus topic will automatically move to dungeons where Shadow pokémons can be caught.
 
@@ -150,6 +154,8 @@ The Purify Chamber will be used as soon as its flow is maxed-out.<br>
 If the player is in a dungeon, it will wait for the dungeon to end before doing so.
 
 #### :large_blue_diamond: The '\<Type\> Gems' topics
+
+:information_source: This topic is hidden until the pokeclicker feature is unlocked.
 
 Enabling a '\<Type\> Gems' focus topic will automatically move the player to the available gym with the best gems income of the given type per game tick (50ms).<br>
 If no gym is available, the route with the best gems income of the given type will be used.
