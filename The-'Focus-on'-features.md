@@ -129,12 +129,25 @@ They are prioritized by region (earlier region first), then following this order
 
 #### :large_blue_diamond: The 'Pokérus cure' topic
 
-Enabling this focus topic will automatically move to routes where infected pokémons can be caught.
-A infected pokémon becomes cured past 50 EVs.
+Enabling this focus topic will automatically move to routes or dungeons where infected pokémons can be caught.
+An infected pokémon becomes cured past 50 EVs.
 
 The selected `Pokeball to use for catching` will automatically be selected to catch already caught contagious pokémons.<br>
 If the player does not have any, the automation will automatically buy some.<br>
-If the player does not have enough money to buy some, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)
+If the player does not have enough money to buy some, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)<br>
+The same goes for Dungeon Tokens when needed.
+
+#### :large_blue_diamond: The 'Shadow purify' topic
+
+Enabling this focus topic will automatically move to dungeons where Shadow pokémons can be caught.
+
+The selected `Pokeball to use for catching` will automatically be selected to catch an uncaught Shadow pokémons.<br>
+If the player does not have any, the automation will automatically buy some.<br>
+If the player does not have enough money to buy some, the automation will fallback to farm money using the same strategy as the ['Money' topic](#large_blue_diamond-the-money-topic)<br>
+The same goes for Dungeon Tokens when needed.
+
+The Purify Chamber will be used as soon as its flow is maxed-out.<br>
+If the player is in a dungeon, it will wait for the dungeon to end before doing so.
 
 #### :large_blue_diamond: The '\<Type\> Gems' topics
 

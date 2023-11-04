@@ -130,11 +130,25 @@ Ils sont priorisé par région (la plus basse en premier), puis dans cet ordre :
 
 #### :large_blue_diamond: L'objectif 'Pokérus cure'
 
-Activer cet objectif déplacera automatiquement le joueur sur une route présentant des pokémons contagieux.
+Activer cet objectif déplacera automatiquement le joueur sur une route ou un donjon présentant des pokémons contagieux.
+Un pokémon infecté devient guéri dès qu'il dépasse les 50 EVs.
 
 Les pokéballs définie via l'option `Pokeball to use for catching` seront automatiquement sélectionnées pour attraper des pokémons déjà capturés contagieux.<br>
 Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
-Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.
+Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.<br>
+Il en va de même si le joueur n'as pas assez de jeton de donjon alors qu'un donjon doit être réalisé.
+
+#### :large_blue_diamond: L'objectif 'Shadow purify'
+
+Activer cet objectif déplacera automatiquement le joueur sur un donjon présentant des pokémons Obscur.
+
+Les pokéballs définie via l'option `Pokeball to use for catching` seront automatiquement sélectionnées pour attraper des pokémons Obscur non capturés.<br>
+Si le joueur n'en a pas, elles seront automatiquement achetées.<br>
+Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objectif 'Money'](#large_blue_diamond-lobjectif-money) sera mise en oeuvre pour engranger l'argent suffisante.<br>
+Il en va de même si le joueur n'as pas assez de jeton de donjon alors qu'un donjon doit être réalisé.
+
+La Chambre de Purification sera automatiquement utilisée dès que sont flot sera au maximum.<br>
+Si le joueur est dans un donjon a ce moment la, l'utilisation se fera à la fin de ce dernier.
 
 #### :large_blue_diamond: Les objectifs '\<Type\> Gems'
 
