@@ -84,7 +84,7 @@ Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objecti
 
 #### :large_blue_diamond: L'objectif 'Quests'
 
-:information_source: Cet objectif est caché tant que le panneau `Quests` de pokeclicker n'a pas été débloqué.
+:information_source: _Cet objectif est caché tant que le panneau `Quests` de pokeclicker n'a pas été débloqué._
 
 Activer cet objectif réclamera automatiquement la récompense des quêtes complétées.<br>
 De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de priorité :
@@ -130,7 +130,7 @@ Ils sont priorisé par région (la plus basse en premier), puis dans cet ordre :
 
 #### :large_blue_diamond: L'objectif 'Pokérus cure'
 
-:information_source: Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée.
+:information_source: _Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée._
 
 Activer cet objectif déplacera automatiquement le joueur sur une route ou un donjon présentant des pokémons contagieux.
 Un pokémon infecté devient guéri dès qu'il dépasse les 50 EVs.
@@ -142,7 +142,7 @@ Il en va de même si le joueur n'as pas assez de jeton de donjon alors qu'un don
 
 #### :large_blue_diamond: L'objectif 'Shadow purify'
 
-:information_source: Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée.
+:information_source: _Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée._
 
 Activer cet objectif déplacera automatiquement le joueur sur un donjon présentant des pokémons Obscur.
 
@@ -156,7 +156,7 @@ Si le joueur est dans un donjon a ce moment la, l'utilisation se fera à la fin 
 
 #### :large_blue_diamond: Les objectifs '\<Type\> Gems'
 
-:information_source: Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée.
+:information_source: _Cet objectif est caché tant que la fonctionnalité de pokeclicker n'a pas été débloquée._
 
 Activer cet objectif déplacera automatiquement le joueur dans la meilleure arène disponible pour engranger des gemmes du type choisi.<br>
 Si aucune arène n'est disponible, le joueur sera déplacé sur la meilleure route disponible.

@@ -83,7 +83,7 @@ If the player does not have enough money to buy some, the automation will fallba
 
 #### :large_blue_diamond: The 'Quests' topic
 
-:information_source: This topic is hidden until the pokeclicker `Quests` panel is unlocked.
+:information_source: _This topic is hidden until the pokeclicker `Quests` panel is unlocked._
 
 Enabling this focus topic will automatically claim any completed quest.<br>
 New quests will be selected automatically, following those priorities:
@@ -129,7 +129,7 @@ They are prioritized by region (earlier region first), then following this order
 
 #### :large_blue_diamond: The 'Pokérus cure' topic
 
-:information_source: This topic is hidden until the pokeclicker feature is unlocked.
+:information_source: _This topic is hidden until the pokeclicker feature is unlocked._
 
 Enabling this focus topic will automatically move to routes or dungeons where infected pokémons can be caught.
 An infected pokémon becomes cured past 50 EVs.
@@ -141,7 +141,7 @@ The same goes for Dungeon Tokens when needed.
 
 #### :large_blue_diamond: The 'Shadow purify' topic
 
-:information_source: This topic is hidden until the pokeclicker feature is unlocked.
+:information_source: _This topic is hidden until the pokeclicker feature is unlocked._
 
 Enabling this focus topic will automatically move to dungeons where Shadow pokémons can be caught.
 
@@ -155,7 +155,7 @@ If the player is in a dungeon, it will wait for the dungeon to end before doing 
 
 #### :large_blue_diamond: The '\<Type\> Gems' topics
 
-:information_source: This topic is hidden until the pokeclicker feature is unlocked.
+:information_source: _This topic is hidden until the pokeclicker feature is unlocked._
 
 Enabling a '\<Type\> Gems' focus topic will automatically move the player to the available gym with the best gems income of the given type per game tick (50ms).<br>
 If no gym is available, the route with the best gems income of the given type will be used.
