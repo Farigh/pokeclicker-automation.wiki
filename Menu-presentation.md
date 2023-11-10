@@ -54,5 +54,7 @@ The 'Trivia' panel presents the following information:
 
 Some panels are only displayed when appropriate:
   - [The 'Battle Café' contextual panel](The-'Battle-Café'-contextual-panel)
+  - [The 'Battle Frontier' contextual panel](The-'Battle-Frontier'-contextual-panel)
   - [The 'Dungeon Fight' contextual panel](The-'Dungeon-Fight'-contextual-panel)
   - [The 'Gym Fight' contextual panel](The-'Gym-Fight'-contextual-panel)
+  - [The 'Safari' contextual panel](The-'Safari'-contextual-panel)

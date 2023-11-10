@@ -23,6 +23,8 @@ Ils ne réaliseront donc jamais d'actions que le jeu n'aurait pas permises.
   - [Les fonctionnalités 'Upgrades'](Les-fonctionnalités-'Upgrades')
   - Panneaux contextuels :
     - [Le panneau contextuel 'Battle Café'](Le-panneau-contextuel-'Battle-Café')
+    - [Le panneau contextuel 'Battle Frontier'](Le-panneau-contextuel-'Battle-Frontier')
     - [Le panneau contextuel 'Dungeon Fight'](Le-panneau-contextuel-'Dungeon-Fight')
     - [Le panneau contextuel 'Gym Fight'](Le-panneau-contextuel-'Gym-Fight')
+    - [Le panneau contextuel 'Safari'](Le-panneau-contextuel-'Safari')
 - [Quelques astuces utiles](Quelques-astuces-utiles)

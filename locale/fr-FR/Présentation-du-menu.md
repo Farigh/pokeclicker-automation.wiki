@@ -54,5 +54,7 @@ Le panneau 'Trivia' présente les informations suivantes :
 
 Certains panneaux ne sont affichés que lorsque cela est pertinant :
   - [Le panneau contextuel 'Battle Café'](Le-panneau-contextuel-'Battle-Café')
+  - [Le panneau contextuel 'Battle Frontier'](Le-panneau-contextuel-'Battle-Frontier')
   - [Le panneau contextuel 'Dungeon Fight'](Le-panneau-contextuel-'Dungeon-Fight')
   - [Le panneau contextuel 'Gym Fight'](Le-panneau-contextuel-'Gym-Fight')
+  - [Le panneau contextuel 'Safari'](Le-panneau-contextuel-'Safari')

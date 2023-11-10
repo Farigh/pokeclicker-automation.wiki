@@ -1,4 +1,4 @@
-This menu ony has one panel:<br>
+This menu only has one panel:<br>
 ![Gym fight menu](resx/gym-fight-menu.png)
 
 This panel will only be shown if the player is currently in a town location that has at least one gym unlocked.<br>

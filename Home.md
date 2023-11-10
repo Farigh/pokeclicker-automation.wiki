@@ -23,6 +23,8 @@ It will never perform actions that the game would not allow.
   - [The 'Upgrades' features](The-'Upgrades'-features)
   - Contextual panels:
     - [The 'Battle Café' contextual panel](The-'Battle-Café'-contextual-panel)
+    - [The 'Battle Frontier' contextual panel](The-'Battle-Frontier'-contextual-panel)
     - [The 'Dungeon Fight' contextual panel](The-'Dungeon-Fight'-contextual-panel)
     - [The 'Gym Fight' contextual panel](The-'Gym-Fight'-contextual-panel)
+    - [The 'Safari' contextual panel](The-'Safari'-contextual-panel)
 - [Useful tips](Useful-tips)

@@ -1,0 +1,12 @@
+This menu only has one floating panel:<br>
+![Safari panel](resx/safari-panel.png)
+
+This panel will only be shown if the player is currently in a Safari Zone location.
+
+Turning on the 'Auto Hunt' feature will automatically enter the Safari Zone, if the player has enough Quest points.
+
+The automation will first seek two neighbor Grass or Water tiles, and moves the player to the first one.<br>
+It will then alternate between both, until an encounter occurs.<br>
+When an encounter occurs, the automation will throw a rock at the pokémon and then try to catch it with a pokéball.
+
+Leaving the Safari Zone will automatically turn off the feature.
