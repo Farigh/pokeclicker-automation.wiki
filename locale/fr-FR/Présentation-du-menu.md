@@ -53,5 +53,6 @@ Le panneau 'Trivia' présente les informations suivantes :
 ### :large_orange_diamond: Les panneaux contextuels
 
 Certains panneaux ne sont affichés que lorsque cela est pertinant :
+  - [Le panneau contextuel 'Battle Café'](Le-panneau-contextuel-'Battle-Café')
   - [Le panneau contextuel 'Dungeon Fight'](Le-panneau-contextuel-'Dungeon-Fight')
   - [Le panneau contextuel 'Gym Fight'](Le-panneau-contextuel-'Gym-Fight')

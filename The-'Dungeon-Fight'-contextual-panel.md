@@ -10,7 +10,7 @@ Turning on the 'Stop on _filled pokeball_' feature will automatically stop the a
 Clicking on the pokeball will switch from normal to shiny to shadow to shadow shiny pokémon:<br>
 ![Stop on states](resx/dungeon-fight-menu-stop-on-states.png)
 
-#### :large_orange_diamond: Default completion strategy
+#### :large_blue_diamond: Default completion strategy
 
 <details><summary>Click to expand/collapse</summary>
 
@@ -20,7 +20,7 @@ _(Each pause in the animation correspond to an unskippable battle)_
 
 </details>
 
-#### :large_orange_diamond: Flashlight enhanced completion strategy (more than 200 clears)
+#### :large_blue_diamond: Flashlight enhanced completion strategy (more than 200 clears)
 
 <details><summary>Click to expand/collapse</summary>
 

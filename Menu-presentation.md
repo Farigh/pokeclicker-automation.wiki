@@ -53,5 +53,6 @@ The 'Trivia' panel presents the following information:
 ### :large_orange_diamond: Contextual panels
 
 Some panels are only displayed when appropriate:
+  - [The 'Battle Café' contextual panel](The-'Battle-Café'-contextual-panel)
   - [The 'Dungeon Fight' contextual panel](The-'Dungeon-Fight'-contextual-panel)
   - [The 'Gym Fight' contextual panel](The-'Gym-Fight'-contextual-panel)

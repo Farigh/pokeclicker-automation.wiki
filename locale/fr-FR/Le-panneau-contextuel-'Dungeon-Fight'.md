@@ -1,5 +1,5 @@
 Ce menu ne présente qu'un seul panneau :<br>
-![Le menu 'Dungeon Fight'](resx/dungeon-fight-menu.png)
+![Le panneau 'Dungeon Fight'](resx/dungeon-fight-menu.png)
 
 Ce dernier n'est affiché que lorsque le joueur se trouve à l'entré d'un donjon.<br>
 
@@ -10,7 +10,7 @@ Activer le mode 'Stop on _pokeball colorée_' arrêtera automatiquement le lance
 Il est possible de cliquer sur la pokéball pour passer de l'arrêt sur capture à l'arrêt sur chromatique puis sur obscur et enfin sur chromatique obscur.<br>
 ![Modes d'arrêt](resx/dungeon-fight-menu-stop-on-states.png)
 
-#### :large_orange_diamond: Stratégie de complétion par défaut
+#### :large_blue_diamond: Stratégie de complétion par défaut
 
 <details><summary>Cliquez pour afficher/masquer</summary>
 
@@ -20,7 +20,7 @@ _(Chaque pose dans l'animation correspond à un combat inévitable)_
 
 </details>
 
-#### :large_orange_diamond: Stratégie de complétion amélioré avec la lampe torche
+#### :large_blue_diamond: Stratégie de complétion amélioré avec la lampe torche
 
 <details><summary>Cliquez pour afficher/masquer</summary>
 
