@@ -1,7 +1,8 @@
 This menu only has one floating panel:<br>
 ![Safari panel](resx/safari-panel.png)
 
-This panel will only be shown if the player is currently in a Safari Zone location.
+This panel will only be shown if the player is currently in a Safari Zone location.<br>
+It will be displayed right next to the in-game Safari Zone modal.
 
 Turning on the 'Auto Hunt' feature will automatically enter the Safari Zone, if the player has enough Quest points.
 
