@@ -3,7 +3,7 @@ Ce menu ne présente qu'un seul panneau :<br>
 
 Ce dernier n'est affiché que lorsque le joueur se trouve à l'entré d'un donjon.<br>
 
-Activer le mode 'AutoFight' lancera automatiquement le donjon et le mènera à bien.<br>
+Activer le mode 'Auto Fight' lancera automatiquement le donjon et le mènera à bien.<br>
 Si vous désirez activer l'attaque au clic automatique, il faudra utiliser l'option présente dans le menu Automation.
 
 Activer le mode 'Stop on _pokeball colorée_' arrêtera automatiquement le lancement de donjon lorsque tous les pokémons de ce dernier auront été attrapés.<br>

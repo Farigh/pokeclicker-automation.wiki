@@ -3,7 +3,7 @@ This menu only has one panel:<br>
 
 This panel will only be shown if the player is currently in a dungeon location.
 
-Turning on the 'AutoFight' feature will automatically enter and complete the dungeon.<br>
+Turning on the 'Auto Fight' feature will automatically enter and complete the dungeon.<br>
 If you want an auto click-attack feature, use the one from the Automation panel.
 
 Turning on the 'Stop on _filled pokeball_' feature will automatically stop the automation once all pokémon in this dungeon are caught.<br>
