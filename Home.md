@@ -21,4 +21,8 @@ It will never perform actions that the game would not allow.
   - [The 'Farming' features](The-'Farming'-features)
   - [The 'Auto Shop' feature](The-'Auto-Shop'-feature)
   - [The 'Upgrades' features](The-'Upgrades'-features)
+  - Contextual panels:
+    - [The 'Battle Café' contextual panel](The-'Battle-Café'-contextual-panel)
+    - [The 'Dungeon Fight' contextual panel](The-'Dungeon-Fight'-contextual-panel)
+    - [The 'Gym Fight' contextual panel](The-'Gym-Fight'-contextual-panel)
 - [Useful tips](Useful-tips)
