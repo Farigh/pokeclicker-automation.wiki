@@ -1,5 +1,5 @@
 Ce menu ne présente qu'un seul panneau :<br>
-![Le panneau Battle frontier](resx/battle-frontier-menu.png)
+![Le panneau Battle frontier](resx/safari-panel.png)
 
 Ce dernier n'est affiché que lorsque le joueur se trouve dans une Zone Safari.
 
