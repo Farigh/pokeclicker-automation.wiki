@@ -14,6 +14,6 @@ Quitter la Zone Safari désactivera automatiquement la fonctionnalité.
 
 #### :large_blue_diamond: Les modes de répétition
 
-Il est possible de switcher entre ces deux modes en cliquant sur l'icon :
-  - [1](resx/safari-single-run.png) : Complète le safari une fois, puis désactive l'automatisation.
-  - [∞](resx/safari-infinit-runs.png) : Relance le safari indefiniment, jusqu'à ce que le joueur ne puisse plus payer les frais d'entrée.
+Il est possible de switcher entre ces deux modes en cliquant sur l'icône :
+  - ![1](resx/safari-single-run.png) : Complète le safari une fois, puis désactive l'automatisation.
+  - ![∞](resx/safari-infinit-runs.png) : Relance le safari indéfiniment, jusqu'à ce que le joueur ne puisse plus payer les frais d'entrée.
