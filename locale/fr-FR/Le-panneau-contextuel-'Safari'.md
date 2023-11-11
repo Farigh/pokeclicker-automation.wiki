@@ -11,3 +11,9 @@ Ensuite, il alternera entre les deux, jusqu'à ce qu'un pokémon apparaisse.<br>
 Pour capturer les pokémons, l'automatisation lancera d'abord une pierre, puis tentera de capturer le pokémon.
 
 Quitter la Zone Safari désactivera automatiquement la fonctionnalité.
+
+#### :large_blue_diamond: Les modes de répétition
+
+Il est possible de switcher entre ces deux modes en cliquant sur l'icon :
+  - [1](resx/safari-single-run.png) : Complète le safari une fois, puis désactive l'automatisation.
+  - [∞](resx/safari-infinit-runs.png) : Relance le safari indefiniment, jusqu'à ce que le joueur ne puisse plus payer les frais d'entrée.

@@ -11,3 +11,9 @@ It will then alternate between both, until an encounter occurs.<br>
 When an encounter occurs, the automation will throw a rock at the pokémon and then try to catch it with a pokéball.
 
 Leaving the Safari Zone will automatically turn off the feature.
+
+#### :large_blue_diamond: The repeat modes
+
+You can switch between two repeat modes by clicking on the icon:
+  - [1](resx/safari-single-run.png) : Run the safari once, then turn off the automation.
+  - [∞](resx/safari-infinit-runs.png) : Run the safari indefinitly, until the player cannot afford the entrance fee.
