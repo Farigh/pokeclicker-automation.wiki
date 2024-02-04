@@ -95,8 +95,10 @@ New quests will be selected automatically, following those priorities:
   - `Equip the <oak-item> and <objective>` quests
   - `Gain <number> <type> gems.` quests
   - `Defeat the <dungeon-name> dungeon in <region-name> <number> times.` quests
+  - `Capture <number> Shadow Pokémon.` quests
   - `Defeat <gym-name> in <region-name> <number> times.` quests
   - `Defeat <number> Pokémon on <route-name>.` quests
+  - `Clear <number> stages in Battle Frontier.` quests
   - `Gain <number> PokéDollars.` quests
   - `Hatch <number> Eggs.` quests
   - `Harvest <number> <berry-name> berries at the farm.` quests

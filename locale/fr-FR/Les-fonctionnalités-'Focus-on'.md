@@ -96,8 +96,10 @@ De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de
   - Les quêtes de type `Equip the <oak-item> and <objectif>`
   - Les quêtes de type `Gain <nombre> <type> gems.`
   - Les quêtes de type `Defeat the <dungeon-name> dungeon in <nom-de-région> <nombre> times.`
+  - Les quêtes de type `Capture <nombre> Shadow Pokémon.`
   - Les quêtes de type `Defeat <nom-d'arène> in <nom-de-région> <nombre> times.`
   - Les quêtes de type `Defeat <nombre> Pokémon on <nom-de-route>.`
+  - Les quêtes de type `Clear <number> stages in Battle Frontier.`
   - Les quêtes de type `Gain <nombre> PokéDollars.`
   - Les quêtes de type `Hatch <nombre> Eggs.`
   - Les quêtes de type `Harvest <nombre> <nom-de-baie> berries at the farm.`
