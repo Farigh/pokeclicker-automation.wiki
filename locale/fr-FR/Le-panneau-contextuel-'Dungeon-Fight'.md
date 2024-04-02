@@ -46,7 +46,7 @@ Il y a quelques paramètres disponibles :<br>
     Si l'option `None` est choisi, la pokéball définie en jeu sera utilisée, aucun changement n'aura lieu.
   - `Lowest chest rarity to pick up`<br>
     Cette liste déroulante permet de choisir la rareté minimum de coffre que l'automatisation doit ramasser.<br>
-    Toute rareté inferieure à celle sélectionnée sera ignorée.<br>
+    Toute rareté inférieure à celle sélectionnée sera ignorée.<br>
     Si l'option `Skip all` est choisi, tous les coffres seront ignorés et l'automatisation s'attaquera directement au boss.
   - `Skip as many fights as possible`<br>
     L'activer récupérera les coffres (sauf activation de l'autre option) et combattra le boss dès que la case de ce dernier sera révélée.
