@@ -44,9 +44,10 @@ There are a few settings available:<br>
     This will equip the selected pokéball right before entering the boss fight.<br>
     The previously equipped pokéball will automatically be restored after the boss catch animation.<br>
     If `None` is selected, the in-game user-defined pokéball will be used, no switch will be performed.
+  - `Lowest chest rarity to pick up`<br>
+    Any chest with a rarity lower than the selected one will be ignore.<br>
+    If `Skip all` is selected, it will ignore any chests and fight the boss directly.
   - `Skip as many fights as possible`<br>
     This will pickup the chests (if not disabled) and fight the boss as soon as the boss tile is revealed, avoiding any encounter that can be ignored.
-  - `Skip chests pickup`<br>
-    This will ignore any chests and fight the boss directly.
   - `Skip the boss fight`<br>
     This will exit the dungeon once all other conditions are met, without fighting the boss.
