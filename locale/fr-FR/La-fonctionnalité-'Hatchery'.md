@@ -32,11 +32,15 @@ Ce paramètre permet de modifier l'attribut sur lequel le tri est effectué.<br>
 Les mêmes paramètres que ceux de l'application pokéclicker sont disponible.<br>
 Cependant, le paramètre `Breeding efficiency` prend également en compte le malus régional, s'il est sélectionné via le paramètre dédié.
 
+#### :large_blue_diamond: Le paramètre 'Prioritize pokémon of the following category'
+
+Ce paramètre permet de déterminer la catégory à considérer en priorité lors de l'ajout de pokémon à la couveuse.
+
 #### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following region'
 
 Ce paramètre permet de déterminer la région à considérer en priorité lors de l'ajout de pokémon à la couveuse.
 
-#### :large_blue_diamond: Le paramètre 'Prioritize pokémon from the following type'
+#### :large_blue_diamond: Le paramètre 'Prioritize pokémon of the following type'
 
 Ce paramètre permet de déterminer le type à considérer en priorité lors de l'ajout de pokémon à la couveuse.
 

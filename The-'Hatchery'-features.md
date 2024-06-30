@@ -32,11 +32,15 @@ This setting allows the player to choose the sorting attribute.<br>
 The same attributes as the pokéclicker app are available.<br>
 However, the `Breeding efficiency` one includes the regional debuff if set in the associated setting.
 
+#### :large_blue_diamond: The 'Prioritize pokémon of the following type' setting
+
+This setting allows the player to choose a category to focus breeding on.
+
 #### :large_blue_diamond: The 'Prioritize pokémon from the following region' setting
 
 This setting allows the player to choose a region to focus breeding on.
 
-#### :large_blue_diamond: The 'Prioritize pokémon from the following type' setting
+#### :large_blue_diamond: The 'Prioritize pokémon of the following type' setting
 
 This setting allows the player to choose a type to focus breeding on.
 
