@@ -13,10 +13,10 @@ L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre pa
 
 #### :large_blue_diamond: Le paramètre 'Catch wandering pokémons'
 
-Depuis la version 0.10.20 du jeu, les pokémons hérants ne sont plus automatiquement capturés.<br>
-Il est, depuis, nécessaire d'intéragir avec l'emplacement de la ferme pour tenter de capturer le pokémon qui s'y trouve.
+Depuis la version 0.10.20 du jeu, les pokémons errants ne sont plus automatiquement capturés.<br>
+Il est, depuis, nécessaire d'interagir avec l'emplacement de la ferme pour tenter de capturer le pokémon qui s'y trouve.
 
-Activer ce paramètre clickera automatiquement sur un emplacement possédant un pokémon hérant.<br>
+Activer ce paramètre cliquera automatiquement sur un emplacement possédant un pokémon errant.<br>
 Les filtres de capture en jeu seront alors utilisés pour définir la pokéball à utiliser.<br>
 :warning: Si aucun filtre ne correspond au pokémon présent, il fuira et ne sera donc pas capturé.
 
