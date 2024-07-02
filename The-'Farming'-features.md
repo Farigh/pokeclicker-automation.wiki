@@ -11,6 +11,15 @@ If any slot is available, the selected berry (through the in-game menu) will be 
 The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
+#### :large_blue_diamond: The 'Catch wandering pokémons' setting
+
+Since version 0.10.20 of the game, wandering pokémons are not automatically caugth anymore.<br>
+The player needs to click on the farming plot to try to capture the pokémon on it.
+
+Enabling this setting will automatically click on any plot containing a wandering pokémon.<br>
+The in-game catching filters will then be used to choose which ball to use.<br>
+:warning: If no filter matches the pokémon, it will flee and won't be captured.
+
 #### :large_blue_diamond: The 'Focus on unlocking plots and new berries' setting
 
 Enabling this setting will change the default behavior:

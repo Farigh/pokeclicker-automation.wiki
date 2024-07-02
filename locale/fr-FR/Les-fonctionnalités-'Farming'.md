@@ -11,6 +11,15 @@ Si des emplacements sont disponibles, la baie sélectionnée (dans le menu du je
 Le panneau de paramètres avancés est accessible via le bouton ![flèche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
+#### :large_blue_diamond: Le paramètre 'Catch wandering pokémons'
+
+Depuis la version 0.10.20 du jeu, les pokémons hérants ne sont plus automatiquement capturés.<br>
+Il est, depuis, nécessaire d'intéragir avec l'emplacement de la ferme pour tenter de capturer le pokémon qui s'y trouve.
+
+Activer ce paramètre clickera automatiquement sur un emplacement possédant un pokémon hérant.<br>
+Les filtres de capture en jeu seront alors utilisés pour définir la pokéball à utiliser.<br>
+:warning: Si aucun filtre ne correspond au pokémon présent, il fuira et ne sera donc pas capturé.
+
 #### :large_blue_diamond: Le paramètre 'Focus on unlocking plots and new berries'
 
 Activer ce paramètre modifie le comportement par défaut de la fonctionnalité 'Farming' :
