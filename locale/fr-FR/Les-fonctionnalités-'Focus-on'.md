@@ -32,7 +32,7 @@ Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du 
 ![Onglet de paramètres 'Focus on' Quests](resx/features-focus-quests.png)
 
 Cet onglet liste l'ensemble des types de quête présents dans le jeu.<br>
-Il est possible de choisi quelle quête activer, et quelle quêtes ignorer.<br>
+Il est possible de choisir quelle quête activer, et quelle quêtes ignorer.<br>
 Par défaut, toutes les quêtes sont activées.
 
 Si une quête est désactivée, elle ne sera pas automatisée, même si elle se trouve déjà dans la liste des quêtes actives.<br>
@@ -48,7 +48,7 @@ Activer l'option `Complete Magikarp Jump achievements last` dépriorisera la ré
 Les trophées liés à cette région seront alors complétés en dernier.
 
 Il liste également l'ensemble des types de trophées automatisables.<br>
-Il est possible de choisi quel trophée activer, et quel trophée ignorer.<br>
+Il est possible de choisir quel trophée activer, et quel trophée ignorer.<br>
 Par défaut, toutes les trophées sont activées.
 
 #### :large_blue_diamond: L'onglet de paramètres 'Pokérus Cure'
