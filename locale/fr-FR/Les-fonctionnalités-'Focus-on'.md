@@ -7,7 +7,7 @@ Cette fonctionnalité regroupe plusieurs objectifs possibles.<br>
 L'objectif peut être sélectionné via le menu déroulant associé au bouton.<br>
 Activer cette fonctionnalité démarrera le comportement associé à l'objectif choisi.
 
-### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Farming'
+### :large_orange_diamond: Les paramètres avancés de la fonctionnalité 'Focus on'
 
 Le panneau de paramètres avancés est accessible via le bouton ![flèche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
@@ -16,16 +16,18 @@ Les paramètres sont répartis en plusieurs onglets, en fonction de leur respons
 L'onglet 'General' inclut les paramètres s'appliquant à l'ensemble des objectifs.<br>
 Les autres onglets incluent les paramètres ne s'appliquant qu'à l'objectif du même nom.
 
-#### :large_blue_diamond: Le paramètre Général 'Pokeball to use for catching'
+#### :large_blue_diamond: L'onglet de paramètres 'General'
+
+**Le paramètre 'Pokeball to use for catching' :**
 
 Ce paramètre permet au joueur de choisir quelle pokéball équiper pour réaliser des tâches impliquant la capture de pokémon.<br>
 Ce paramètre ne sera pas pris en compte pour les quêtes nécessitant une pokéball spécifique.
 
-#### :large_blue_diamond: Le paramètre Général 'Optimize oak item loadout'
+**Le paramètre 'Optimize oak item loadout'**
 
 Activer ce paramètre mettra automatiquement à jour l'inventaire des objets du professeur Chêne du joueur pour qu'ils bénéficient au mieux à la tâche en cours.
 
-#### :large_blue_diamond: Les paramètres de quêtes 'Choose which quest should be performed, or skipped'
+#### :large_blue_diamond: L'onglet de paramètres 'Quests'
 
 ![Onglet de paramètres 'Focus on' Quests](resx/features-focus-quests.png)
 
@@ -36,20 +38,24 @@ Par défaut, toutes les quêtes sont activées.
 Si une quête est désactivée, elle ne sera pas automatisée, même si elle se trouve déjà dans la liste des quêtes actives.<br>
 Lorsque toutes les quêtes activées sont complétées, la liste des quêtes restantes sera automatiquement rafraîchie.
 
-#### :large_blue_diamond: Les paramètres de trophées
+#### :large_blue_diamond: L'onglet de paramètres 'Achievements'
 
 !['Onglet de paramètres 'Focus on' Achievements](resx/features-focus-achievements.png)
 
-Cet onglet liste l'ensemble des paramètres liés à l'objectif `Achievements`.<br>
+Cet onglet liste l'ensemble des paramètres liés à l'objectif des trophées.<br>
 
 Activer l'option `Complete Magikarp Jump achievements last` dépriorisera la région Magikarp Jump.<br>
 Les trophées liés à cette région seront alors complétés en dernier.
 
-#### :large_blue_diamond: Les paramètres de guérison du Pokérus
+Il liste également l'ensemble des types de trophées automatisables.<br>
+Il est possible de choisi quel trophée activer, et quel trophée ignorer.<br>
+Par défaut, toutes les trophées sont activées.
+
+#### :large_blue_diamond: L'onglet de paramètres 'Pokérus Cure'
 
 !['Onglet de paramètres 'Focus on' Pokérus Cure](resx/features-focus-pokerus-cure.png)
 
-Cet onglet liste l'ensemble des paramètres liés à l'objectif `Pokérus Cure`.<br>
+Cet onglet liste l'ensemble des paramètres liés à l'objectif de guérison du Pokérus.<br>
 
 Activer l'option `Use Beastballs to catch UltraBeast pokémons` permettra à l'automatisation d'utiliser des Beastballs pour capturer des pokémons Ultra-Chimère.<br>
 Si vous désactivez l'option, ou que vous ne possédez pas de Beastballs, l'automatisation ignorera simplement ce type de pokémon.
@@ -89,23 +95,23 @@ Si le joueur n'a pas assez d'argent pour en acheter, la stratégie de l'[objecti
 Activer cet objectif réclamera automatiquement la récompense des quêtes complétées.<br>
 De nouvelles quêtes seront ajoutées automatiquement, en suivant cette ordre de priorité :
   - Les quêtes de type `Catch 1 shiny Pokémon.`
-  - Les quêtes de type `Capture <nombre> <type> type Pokémon.`
-  - Les quêtes de type `Capture <nombre> Pokémon.`
-  - Les quêtes de type `Use <nombre> <type-de-ball>s.`
-  - Les quêtes de type `Gain <nombre> dungeon tokens.`
-  - Les quêtes de type `Equip the <oak-item> and <objectif>`
-  - Les quêtes de type `Gain <nombre> <type> gems.`
-  - Les quêtes de type `Defeat the <dungeon-name> dungeon in <nom-de-région> <nombre> times.`
-  - Les quêtes de type `Capture <nombre> Shadow Pokémon.`
-  - Les quêtes de type `Defeat <nom-d'arène> in <nom-de-région> <nombre> times.`
-  - Les quêtes de type `Defeat <nombre> Pokémon on <nom-de-route>.`
+  - Les quêtes de type `Capture or hatch <number> <type> type Pokémon.`
+  - Les quêtes de type `Capture or hatch <number> Pokémon.`
+  - Les quêtes de type `Use <number> <ball-type>s.`
+  - Les quêtes de type `Gain <number> dungeon tokens.`
+  - Les quêtes de type `Equip the <oak-item> and <objective>`
+  - Les quêtes de type `Gain <number> <type> gems.`
+  - Les quêtes de type `Defeat the <dungeon-name> dungeon in <region-name> <number> times.`
+  - Les quêtes de type `Capture <number> Shadow Pokémon.`
+  - Les quêtes de type `Defeat <gym-name> in <region-name> <number> times.`
+  - Les quêtes de type `Defeat <number> Pokémon on <route-name>.`
   - Les quêtes de type `Clear <number> stages in Battle Frontier.`
-  - Les quêtes de type `Gain <nombre> PokéDollars.`
-  - Les quêtes de type `Hatch <nombre> Eggs.`
-  - Les quêtes de type `Harvest <nombre> <nom-de-baie> berries at the farm.`
-  - Les quêtes de type `Gain <nombre> Farm Points.`
-  - Les quêtes de type `Mine <nombre> item(s) in the Underground.`
-  - Les quêtes de type `Mine <nombre> layer(s) in the Underground.`
+  - Les quêtes de type `Gain <number> PokéDollars.`
+  - Les quêtes de type `Hatch <number> Eggs.`
+  - Les quêtes de type `Harvest <number> <berry-name> berries at the farm.`
+  - Les quêtes de type `Gain <number> Farm Points.`
+  - Les quêtes de type `Mine <number> item(s) in the Underground.`
+  - Les quêtes de type `Mine <number> layer(s) in the Underground.`
   - Any other quests
 
 Le set d'objet du professeur Chêne sera automatiquement mise à jour en fonction de la quête en cours.<br>

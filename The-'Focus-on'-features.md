@@ -16,16 +16,18 @@ Settings are divided into multiple tabs, based on their responsibilities.<br>
 The 'General' tab includes settings that are applied by every Focus topics.<br>
 The other tabs includes settings that only concerns their corresponding topic.
 
-#### :large_blue_diamond: The 'Pokeball to use for catching' General setting
+#### :large_blue_diamond: The 'General' settings tab
+
+**The 'Pokeball to use for catching' setting:**
 
 This setting allows the player to choose which pokéball should be equipped when performing tasks that involves catching pokémon.<br>
 This setting will not be considered for quest requiring a specific pokéball.
 
-#### :large_blue_diamond: The 'Optimize oak item loadout' General setting
+**The 'Optimize oak item loadout' setting:**
 
 Enabling this setting will automatically update the player's Oak items loadout to benefit the current task.
 
-#### :large_blue_diamond: The 'Choose which quest should be performed, or skipped' Quests settings
+#### :large_blue_diamond: The 'Quests' settings tab
 
 !['Focus on' settings Quests tab](resx/features-focus-quests.png)
 
@@ -36,7 +38,7 @@ By default, every quests are enabled.
 If a quest is disabled, it will not be automated, even if it's already in the active list.<br>
 If every enabled quests are completed, the list will automatically be refreshed.
 
-#### :large_blue_diamond: The 'Achievements' settings
+#### :large_blue_diamond: The 'Achievements' settings tab
 
 !['Focus on' settings Achievements tab](resx/features-focus-achievements.png)
 
@@ -45,7 +47,11 @@ This tab lists settings tied to the Achievements focus topic.<br>
 Toggling the `Complete Magikarp Jump achievements last` setting will deprioritize the Magikarp Jump region.<br>
 Achievements from this region will be completed last.
 
-#### :large_blue_diamond: The 'Pokérus Cure' settings
+It also lists every automatable achievement types.<br>
+The user can choose which one to enable and which one to skip.
+By default, every achievements are enabled.
+
+#### :large_blue_diamond: The 'Pokérus Cure' settings tab
 
 !['Focus on' settings Pokérus Cure tab](resx/features-focus-pokerus-cure.png)
 
@@ -88,8 +94,8 @@ If the player does not have enough money to buy some, the automation will fallba
 Enabling this focus topic will automatically claim any completed quest.<br>
 New quests will be selected automatically, following those priorities:
   - `Catch 1 shiny Pokémon.` quests
-  - `Capture <number> <type> type Pokémon.` quests
-  - `Capture <number> Pokémon.` quests
+  - `Capture or hatch <number> <type> type Pokémon.` quests
+  - `Capture or hatch <number> Pokémon.` quests
   - `Use <number> <ball-type>s.` quests
   - `Gain <number> dungeon tokens.` quests
   - `Equip the <oak-item> and <objective>` quests
