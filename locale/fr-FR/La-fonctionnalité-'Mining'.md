@@ -5,8 +5,8 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 
 Activer cette fonctionnalité minera automatiquement dans le mode Underground, si le joueur possède assez d'énergie.<br>
 La stratégie de minage suivante est utilisée :
-  - Le scaner sera utilisé dès que possible
+  - Le scanner sera utilisé dès que possible
   - Si elle est équipé, la fonction décharge de la batterie sera utilisé dès que chargée
   - Les bombes sont utilisées dès que possible
 
-Une version plus élaborée sera implémenté plus tard.
+Une version plus élaborée sera implémentée plus tard.
