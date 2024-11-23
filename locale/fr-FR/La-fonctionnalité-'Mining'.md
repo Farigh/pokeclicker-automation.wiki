@@ -3,6 +3,10 @@ Cette page traite des fonctionnalités suivantes du panneau 'Automation' :<br>
 
 ### :large_orange_diamond: La fonctionnalité 'Mining'
 
-:warning: Cette fonctionnalité a été désactivée pour le moment.
+Activer cette fonctionnalité minera automatiquement dans le mode Underground, si le joueur possède assez d'énergie.<br>
+La stratégie de minage suivante est utilisée :
+  - Le scaner sera utilisé dès que possible
+  - Si elle est équipé, la fonction décharge de la batterie sera utilisé dès que chargée
+  - Les bombes sont utilisées dès que possible
 
-La version 0.10.23 de pokeclicker ayant refondu intégralement la fonctionnalité de minage, l'implémentation de l'automatisation doit complètement être revue.
+Une version plus élaborée sera implémenté plus tard.
