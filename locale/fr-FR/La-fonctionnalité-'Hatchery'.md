@@ -14,12 +14,6 @@ Cela permet également au joueur de placer lui-même des pokémons dans la file.
 Le panneau de paramètres avancés est accessible via le bouton ![flèche](resx/menu-settings-button.png).<br>
 L'accès aux autres panneaux de paramètres sera impossible, tant qu'un autre panneau est ouvert.
 
-#### :large_blue_diamond: Le paramètre 'Hatch Fossils that can breed an uncaught pokémon'
-
-Activer ce paramètre ajoutera des fossiles à la couveuse, avant d'ajouter des pokémons.<br>
-Uniquement les fossiles dont le pokémon associé n'a pas encore été capturé seront ajoutés.<br>
-Uniquement un seul fossile du même type sera utilisé, étant donné qu'un fossile ne permet l'acquisition que d'un unique pokémon.
-
 #### :large_blue_diamond: Le paramètre 'Hatch Eggs that can breed an uncaught pokémon'
 
 Activer ce paramètre ajoutera des œufs à la couveuse, avant d'ajouter des fossiles ou des pokémons.<br>

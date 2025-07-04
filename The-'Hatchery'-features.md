@@ -14,12 +14,6 @@ This allows the player to add some pokémons manually into it. Those will be add
 The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
 Access to any other settings panel will be forbidden as long as another panel is open.
 
-#### :large_blue_diamond: The 'Hatch Fossils that can breed an uncaught pokémon' setting
-
-Enabling this setting will put fossils to the hatchery before trying to put pokémons.<br>
-Only fossils that can hatch a not-caught pokémon are used.<br>
-Only one fossil of a given type will be used, since a fossil can only hatch one specific pokémon.
-
 #### :large_blue_diamond: The 'Hatch Eggs that can breed an uncaught pokémon' setting
 
 Enabling this setting will put eggs to the hatchery before trying to put pokémons or fossils.<br>
