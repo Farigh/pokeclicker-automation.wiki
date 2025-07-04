@@ -12,3 +12,15 @@ The following strategy is used, in that order:
   - Then it tries to use the best possible tool to:
     - Complete a partially found item
     - Find a hidden item
+
+### :large_orange_diamond: The 'Mining' advanced settings
+
+The advanced settings panel can be accessed by clicking the ![arrow](resx/menu-settings-button.png) button.<br>
+Access to any other settings panel will be forbidden as long as another panel is open.
+
+#### :large_blue_diamond: The 'Only use bombs when no item is visible' setting
+
+Enabling this setting will prevent using bombs if any uncollected item is visible.
+
+The bomb has a high destruction rate when hitting a tile with a visible item.<br>
+Enable at your own risks.
