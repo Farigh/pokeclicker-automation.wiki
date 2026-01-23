@@ -44,14 +44,19 @@ De même, si un objet équipé est susceptible de causer des mutations non-dési
 
 Par défaut, l'automatisation récolte les baies dès qu'elles arrivent à maturité.<br>
 Activer ce paramètre permet de les récolter juste avant qu'elles ne périssent.<br>
-Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
+:information_source: Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
 
 #### :large_blue_diamond: Le paramètre 'Apply rich mulch before harvesting'
 
 Activer ce paramètre appliquera de l'engrais Fertibondance sur l'emplacement juste avant de récolter une baie.<br>
-L'engrais ne sera appliqué que si le joueur en possède dans son inventaire et qu'aucun engrais n'a encore été appliqué à l'emplacement.
+:information_source: L'engrais ne sera appliqué que si le joueur en possède dans son inventaire et qu'aucun engrais n'a encore été appliqué à l'emplacement.
+
+#### :large_blue_diamond: Le paramètre 'Use shovels to remove unwanted berries'
+
+Activer ce paramètre utilisera une pelle pour retirer toute baie ne correspondant pas à la stratégie en cours.<br>
+:information_source: La pelle ne sera utilisée que si le joueur en possède dans son inventaire et que la baie en position ne peux pas encore être récoltée.
 
 #### :large_blue_diamond: Le paramètre 'Berry to farm'
 
 Cette liste déroulante permet de sélectionner quelle baie doit être cultivée.<br>
-Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.
+:information_source: Ce paramètre n'a pas d'effet lorsque le mode `Focus on unlocking plots and new berries` est activé.

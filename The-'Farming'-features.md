@@ -44,14 +44,19 @@ It will also remove any item that would cause unwanted mutation in some setups.
 
 By default, the automation harvests berries as soon as they ripe.<br>
 Enabling this setting will harvest them right before they die.<br>
-This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
+:information_source: This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
 
 #### :large_blue_diamond: The 'Apply rich mulch before harvesting' setting
 
 Enabling this setting will apply rich mulch to the plot right before harvesting the berry.<br>
-Mulch will only be applied if the player has some in stock and the plot does not already have some mulch applied.
+:information_source: Mulch will only be applied if the player has some in stock and the plot does not already have some mulch applied.
+
+#### :large_blue_diamond: The 'Use shovels to remove unwanted berries' setting
+
+Enabling this setting will use a shovel on any berry that is not expected in the current strategy.<br>
+:information_source: A shovel will only be used if the player has some in stock and the berry is not ready for harvest yet.
 
 #### :large_blue_diamond: The 'Berry to farm' setting
 
 This drop-down list allows you to choose which berry must be harvested.<br>
-This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
+:information_source: This setting does have any effect when the `Focus on unlocking plots and new berries` setting is enabled.
