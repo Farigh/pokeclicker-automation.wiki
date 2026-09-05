@@ -63,6 +63,9 @@ If you disable this feature or don't have any Beastballs, the focus will ignore 
 Toggling the `Skip Alternate form pokémons` setting will skip any Contagious pokémon alternate form.<br>
 For instance, Bulbasaur will be caught but its clone alternate form will be ignored.
 
+Toggling the `Include mimic pokémons from dungeon chests` setting will include mimic pokémon hidding in chests.<br>
+This will force chest opening in dungeons.
+
 ### :large_orange_diamond: The 'Focus on' topics
 
 This functionality regroups multiple topics:<br>

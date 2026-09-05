@@ -63,6 +63,9 @@ Si vous désactivez l'option, ou que vous ne possédez pas de Beastballs, l'auto
 Activer l'option `Skip Alternate form pokémons` ne considérera que les formes standards des pokémons et ignorera leur forme alternatives.<br>
 Par exemple, Bulbizarre sera capturée, mais sa forme clone sera ignorée.
 
+Activer l'option `Include mimic pokémons from dungeon chests` incluera les pokémons mimic qui se cachent dans les coffres.<br>
+Cela forcera également forcera l'ouverture des coffres dans les donjons.
+
 ### :large_orange_diamond: Les objectifs de la fonctionnalité 'Focus on'
 
 Cette fonctionnalité regroupe de multiple objectifs possibles :<br>
